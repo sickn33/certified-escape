@@ -1,0 +1,6 @@
+# The checksums cover exact file bytes, including archived logs.
+* -text
+*.pdf binary
+*.gz binary
+*.zip binary
+*.ttf binary

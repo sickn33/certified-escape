@@ -1,0 +1,46 @@
+{
+  "contact": {
+    "lower_y": 7.674304140111479,
+    "nodes": 1076,
+    "outside": 353,
+    "rate_max": -0.0013812066647117364,
+    "roots": 360,
+    "tested_leaves": 365
+  },
+  "excess_ppm": 226,
+  "gap_um_s": 225615,
+  "lower_microdays": 302158145,
+  "sha256": "0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f",
+  "shifted": {
+    "integer_nodes": 146,
+    "mm_s": 1730001,
+    "mpfr_nodes": 1920,
+    "nm_s": [
+      1730000002780,
+      1730000002781
+    ]
+  },
+  "spare_ug": 458328000,
+  "strict": {
+    "integer_nodes": 144,
+    "mm_s": 1730118,
+    "mpfr_nodes": 1920,
+    "nm_s": [
+      1730117544849,
+      1730117544850
+    ]
+  },
+  "tag": "c18",
+  "target_nm_s": 1729775385000,
+  "upper_microdays": 302273596,
+  "wet": {
+    "integer_nodes": 138,
+    "mm_s": 1729776,
+    "mpfr_nodes": 1920,
+    "nm_s": [
+      1729775207227,
+      1729775207228
+    ]
+  },
+  "width_seconds_upper": 9975
+}

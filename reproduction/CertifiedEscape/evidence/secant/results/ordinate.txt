@@ -1,0 +1,1 @@
+TENSOR_SLOPE 1275 strict_surplus_ppb 597092

@@ -1,0 +1,197 @@
+INPUTS e697e9b5549092d9c7d35720bfce73b7d5a6f942e262cb046423e10ecb643c54 4e2b4db29004175d052fdc5791df4a89f0e1f6f2214c1d7fa07f716aea7f86fe 59072f1b82c4e364142bc5eddce023b54b6d15a469de7d44fc4eae6cb827019a bf3dc445deecc58c251dddd52f3abea66cb782fecacd63b866dcd2e6e4ffa4c2
+README.md: OK
+a13.csv: OK
+a13.dense: OK
+a15.dense: OK
+a16.local: OK
+a17.csv: OK
+a17.dense: OK
+a27.csv: OK
+a27.dense: OK
+a3.dense: OK
+a30.dense: OK
+a30.net: OK
+a31.csv: OK
+a31.dense: OK
+a5.dense: OK
+a9.csv: OK
+a9.dense: OK
+adaptive.py: OK
+b01.csv: OK
+b01.dense: OK
+b01.net: OK
+b01.pts: OK
+b02.counter: OK
+b02.csv: OK
+b02.dense: OK
+b02.net: OK
+b02.pts: OK
+b02.py: OK
+b03.csv: OK
+b03.dense: OK
+b03.net: OK
+b03.pts: OK
+b03.py: OK
+b04.counter: OK
+b04.csv: OK
+b04.dense: OK
+b04.net: OK
+b04.pts: OK
+b04.py: OK
+b05.csv: OK
+b05.dense: OK
+b05.net: OK
+b05.pts: OK
+b05.py: OK
+b06.counter: OK
+b06.csv: OK
+b06.dense: OK
+b06.net: OK
+b06.pts: OK
+b06.py: OK
+b07.csv: OK
+b07.dense: OK
+b07.net: OK
+b07.pts: OK
+b07.py: OK
+b08.csv: OK
+b08.dense: OK
+b08.net: OK
+b08.pts: OK
+b08.py: OK
+b09.counter: OK
+b09.csv: OK
+b09.dense: OK
+b09.net: OK
+b09.pts: OK
+b09.py: OK
+baseline.py: OK
+best.json: OK
+build.sh: OK
+cert.py: OK
+certified.csv: OK
+check.cpp: OK
+cloud_read.py: OK
+cloud_worker.py: OK
+curvature.h: OK
+dense.py: OK
+dense_probe.py: OK
+descent.py: OK
+descent25.py: OK
+diagnose.py: OK
+double.py: OK
+double64.py: OK
+embed.py: OK
+grid.in: OK
+grid.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+model.py: OK
+mp.h: OK
+multi.py: OK
+neural.h: OK
+path.dat: OK
+proof.py: OK
+r0.net: OK
+r0.pts: OK
+refute.py: OK
+release.py: OK
+replay.py: OK
+results/adaptive.log: OK
+results/b01.cells: OK
+results/b01.log: OK
+results/b01.seed: OK
+results/b01.sharp: OK
+results/b01.trace: OK
+results/b01.train: OK
+results/b02.log: OK
+results/b02.margin: OK
+results/b02.sharp: OK
+results/b02.trace: OK
+results/b02.train: OK
+results/b03.cells: OK
+results/b03.log: OK
+results/b03.seed: OK
+results/b03.sharp: OK
+results/b03.trace: OK
+results/b03.train: OK
+results/b04.log: OK
+results/b04.margin: OK
+results/b04.sharp: OK
+results/b04.trace: OK
+results/b04.train: OK
+results/b05.cells: OK
+results/b05.log: OK
+results/b05.seed: OK
+results/b05.sharp: OK
+results/b05.trace: OK
+results/b05.train: OK
+results/b06.log: OK
+results/b06.margin: OK
+results/b06.seed: OK
+results/b06.sharp: OK
+results/b06.trace: OK
+results/b06.train: OK
+results/b07.cells: OK
+results/b07.log: OK
+results/b07.sharp: OK
+results/b07.trace: OK
+results/b07.train: OK
+results/b08.cells: OK
+results/b08.log: OK
+results/b08.roots: OK
+results/b08.sharp: OK
+results/b08.trace: OK
+results/b08.train: OK
+results/b09.log: OK
+results/b09.margin: OK
+results/b09.sharp: OK
+results/b09.trace: OK
+results/b09.train: OK
+results/base-replay.log: OK
+results/cross12.log: OK
+results/diagnose.log: OK
+results/double.log: OK
+results/double64.log: OK
+results/shootb01.log: OK
+results/shootb03.log: OK
+results/shootb05.log: OK
+results/shootb06.log: OK
+run.sh: OK
+sharp.cpp: OK
+shoot.py: OK
+start.dense: OK
+start.net: OK
+trace.cpp: OK
+trace_replay.py: OK
+train.py: OK
+validate_improved.py: OK
+b04 WITNESS 17 6 1 0.76104532333922581 -0.30036727670892116 0.33759811710518717 -0.00090620923522166663 -0.00090461998121327269
+b06 WITNESS 17 5 1 0.72214034946023409 1 0.33527495482945313 -0.00097760991551165688 -0.00097611361884553105
+b09 WITNESS 17 7 1 0.63824798208631983 -0.47457442131733252 0.34167894322967007 -0.00071393675079534091 -0.0007118135174124518
+b02 WITNESS 17 8 1 0.99999999999999734 -0.35396678926721403 0.36139990216355361 0.00023064637988667869 0.00023438734439551467
+negative controls passed
+SECTIONS b08 1733795415501 1733795415502 1733796 1733795415501 1733795415502 1733796
+SECTIONS b10 1734105231253 1734105231254 1734106 1733791219218 1733791219219 1733792
+MATCHED_CUBE b08 1d53776eb406f2f48282d8ea1ac04df09ac54abe6934dcd3ff17fd0005184c2c 6159 273
+MATCHED_CUBE b10 4e2b4db29004175d052fdc5791df4a89f0e1f6f2214c1d7fa07f716aea7f86fe 6411 277
+ROW 12 96070 13616 15296 6972 788 188 136 142 134 102 182 282 156 84 110 264 996 2902 12202 39034 2484
+ROW 10 300138 12932 17928 21994 9512 3350 302 252 224 202 226 286 250 278 4400 10088 16588 38024 153098 7772 2432
+ROW 13 110682 13650 17560 7456 666 306 230 178 144 96 164 278 154 92 102 158 486 3346 11908 51638 2070
+ROW 9 477636 14044 16634 30872 15796 24232 1312 180 244 226 390 448 268 196 15124 15352 34338 134012 166984 5296 1688
+ROW 11 398042 21538 16618 8558 3482 630 260 346 436 324 402 484 306 212 334 1674 16040 27466 98066 191902 8964
+ROW 14 84544 14920 20278 12000 4204 562 168 106 136 160 226 1200 1520 230 108 52 74 1064 2680 22738 2118
+ROW 15 179536 9324 36204 100174 10110 372 380 186 166 108 210 1200 1338 316 102 40 46 460 1006 13026 4768
+ROW 3 35468 1244 364 360 334 346 354 386 1262 2802 7428 11156 3854 1628 1072 442 382 390 400 736 528
+ROW 2 6710 464 150 160 142 158 172 184 288 470 1070 1144 556 344 306 168 164 190 174 294 112
+ROW 1 2860 174 18 80 72 84 90 90 126 202 528 468 226 124 194 92 78 36 14 70 94
+ROW 0 2666 96 102 86 84 84 46 36 80 208 540 380 178 82 128 106 140 96 122 44 28
+ROW 4 334110 388 158 130 266 508 604 362 712 2166 19316 43814 16814 223538 6460 988 604 820 2366 1218 12878
+ROW 16 292058 9016 7892 151524 81328 11990 1150 332 1126 2460 3066 5232 578 416 202 32 34 80 350 4960 10290
+ROW 17 991838 19772 10358 6358 166192 131982 237414 146246 228104 18906 16818 654 232 266 498 26 26 128 422 3206 4230
+ROW 7 1022554 108 166 2828 16586 172690 48896 15310 7780 1288 7814 10626 1888 92652 218318 236280 160632 12884 10998 4038 772
+ROW 8 1710066 17216 36524 68816 357110 69200 41006 2238 2820 1078 2110 3126 1602 18052 45298 42562 337006 596558 55536 9304 2904
+ROW 6 1932330 258 934 1468 2882 10982 62454 118662 139176 4992 15550 21994 19676 512162 926824 54488 20042 6848 9928 1490 1520
+ROW 5 3638576 290 156 124 278 2030 6170 8622 178664 192798 376534 927326 1038700 357592 498212 14144 11250 6662 10022 994 8008
+B10_REPLAY 4e2b4db29004175d052fdc5791df4a89f0e1f6f2214c1d7fa07f716aea7f86fe 11615884 1734106 1733792

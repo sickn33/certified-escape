@@ -1,0 +1,11 @@
+{
+  "test": "curvature_floor",
+  "mass_h_min": "3602879701896397/36028797018963968",
+  "mass_h_max": "3602879701896397/36028797018963968",
+  "start": 2842,
+  "launch_segments": 14336,
+  "outgoing_segments": 1254,
+  "high_paths": 7,
+  "trace_floor_nm_s": 1730313305687,
+  "threshold_um_s": 1730313305
+}

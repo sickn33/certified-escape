@@ -1,0 +1,30 @@
+{
+  "flights": {
+    "0": {
+      "arc_pieces": 4096,
+      "sha256": "13046fd4327c2236ef96d5c70c755344eda34381d286cbddea3ee5b41f65f8d7",
+      "wait_floor_microtime": 365299
+    },
+    "5": {
+      "arc_pieces": 768,
+      "sha256": "68ae771fc5d6c26918e605def561cf8bb55f7f5a0db7cad2360bb2bd89dd72af",
+      "wait_floor_microtime": 1214383
+    },
+    "8": {
+      "arc_pieces": 768,
+      "sha256": "601477cb736991e023bfb22f1db98b2d21fdbe5fe6adb2b583daea3dd8296b72",
+      "wait_floor_microtime": 1107829
+    },
+    "10": {
+      "arc_pieces": 768,
+      "sha256": "c625abe5cde2e5e3b142183c8a128060c65b627ce6c31e5dda4f016797f8c7bc",
+      "wait_floor_microtime": 1042756
+    },
+    "12": {
+      "arc_pieces": 768,
+      "sha256": "6a0066caa8c665f22f952c8487a39aa28420c729a69af7170162760970cf11fa",
+      "wait_floor_microtime": 980654
+    }
+  },
+  "full_days_exact": "82179727/271872"
+}

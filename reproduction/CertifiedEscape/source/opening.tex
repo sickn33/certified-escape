@@ -1,0 +1,18 @@
+\noindent{\small\color{slate} RESEARCH ARTICLE\hfill OPTIMAL CONTROL \enspace / \enspace ASTRODYNAMICS}
+\par\smallskip\hrule\vspace{6mm}
+{\raggedright\LARGE\bfseries\color{navy}\noindent A verified neural barrier beyond a mass-interpolation limit for low-thrust escape\par}
+\vspace{3mm}
+\noindent{\small\itshape Anonymous manuscript for review}\par\medskip
+\noindent{\bfseries\color{navy} Abstract.}\enspace
+We enclose the supremum of two-body escape speed for a low-thrust spacecraft between $1729.775385$ and $\BestV\ms$. A feasible flight and a Hamilton--Jacobi barrier give a certified gap of $\GapV\ms$. The barrier combines a neural correction to a fixed spatial grid with an analytic bound on inward motion. A GPU searches for coefficients. An independent interval calculation checks the continuous state domain, including the mass tail. We also prove a limitation of mass interpolation. With three affine mass intervals and a constant tail, the full outward dry trace must exceed $1729.888986\ms$ for any fixed breakpoints and any spatial resolution. At a prescribed strict margin the floor rises to $1730.122527\ms$. The learned graph attains $\StrictV\ms$ at that margin. A mass translation and a local angular correction give the sharper bound. For all mission deadlines of at least 300 days we obtain a uniform width below $\BandWidth\ms$. With a fourth coordinate measuring time on the final outward leg, we enclose a continuous range of duration limits to $0.410\ms$ and four individual horizons to $\MaxTimedGap\ms$ or better.
+
+\sectiontitle{What limits a certificate?}
+A low-thrust trajectory gives one attainable exit speed. How much could a different steering law gain? The published Case 319 ceiling is $1736.935\ms$~\cite{case}. The finer grid supplied here reduces it to $1735.461\ms$. Deciding whether another refinement could close the gap requires separating two questions. How fast can a spacecraft fly, and how low a ceiling can a particular family of certificates report?
+
+For the second question we compare several energies along one geometric path. Auxiliary curves test the powered inequality at selected masses. These tests need not be flights. They impose a lower bound on the maximum of the graph over its dry exit section, even when the spatial coefficients are arbitrary. We then construct a graph outside the restricted family that crosses this bound.
+
+\para{What the network contributes}
+On the original contact set, a network with two hidden layers improves the reference ceiling by $1.665\ms$, or $1.669\ms$ with mass normalization. A second experiment adds a restriction on incoming contacts. With that restriction, replacing the network by any affine function of radius, direction cosine and compactified mass forces a trace above $1732.350\ms$ under the same positivity and coverage tests. Two calculations exclude the four real coefficients by necessary contact inequalities (\file{affine/}). The learned correction achieves $\StrictV\ms$ before the final deductions.
+
+\para{Scope}
+The performance measure is the two-body hyperbolic excess speed inferred at a prescribed sphere. Flight time is unrestricted in the main problem. The independent variables in the extension include a clock for the last outward leg. The results are conditional on the stated dynamics and do not establish the performance of a particular feedback law.

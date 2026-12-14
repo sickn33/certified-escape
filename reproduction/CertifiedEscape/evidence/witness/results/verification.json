@@ -1,0 +1,26 @@
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}

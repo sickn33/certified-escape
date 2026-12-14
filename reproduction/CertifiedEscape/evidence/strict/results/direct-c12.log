@@ -1,0 +1,200 @@
+Archive clearance-c12.zip 8490993e4f25a693f1ffc6ea6b661ca5af137a2a993a2c6e96df9761c89b3b95 1797213135.9576046
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c12.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c12.csv: OK
+c12.dense: OK
+c12.negative: OK
+c12.net: OK
+c12.outside: OK
+c12.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c12.cells: OK
+results/c12.collection: OK
+results/c12.diagnose: OK
+results/c12.expected: OK
+results/c12.independent: OK
+results/c12.log: OK
+results/c12.normal: OK
+results/c12.roots: OK
+results/c12.seam: OK
+results/c12.sharp: OK
+results/c12.trace: OK
+results/c12.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Exact Bernstein and negative controls passed
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Independent Bernstein check passed for 4096 pieces
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c12 {"dominated": 21384, "elapsed_s": 1953.71, "leaves": 1699812, "nodes": 3398184, "rejected_mutations": 10, "roots": 1440}
+c12 physical_nm_s 1730697173682 1730697173683 74 shell_nm_s 1730697692305 1730697692306 80
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.59619406022813148 0.59619562832917428
+Perturbed candidate rejected WITNESS 6 13 2 -0.05043073454497593 -0.57865299207267895 1 0.011185696046303928 0.011186423596191819
+REPLAY c12 2 d84bb271ecf622042c12b60926dd676e72969e0496312140309b28cdda9a8e93 74225a8684d38c6f0a952de0b6cddd9386a9b3b33733a6076e88bd4f89a8bbbb
+ROW 6 635866 True 1797216811.46726
+ROW 5 926746 True 1797218747.0992093
+ROW 7 564918 True 1797220626.4316442
+ROW 9 184012 True 1797221931.9112556
+ROW 8 557826 True 1797222695.170397
+ROW 11 176674 True 1797223165.361603
+ROW 10 97472 True 1797223383.8262796
+ROW 13 32080 True 1797223620.1884055
+ROW 12 27474 True 1797223811.5422535
+ROW 4 96474 True 1797223841.3172793
+ROW 14 22002 True 1797223971.1847239
+ROW 17 20092 True 1797223982.4543667
+ROW 16 17734 True 1797224095.056401
+ROW 3 17602 True 1797224104.016489
+ROW 2 3676 True 1797224125.8252676
+ROW 1 1406 True 1797224131.6831243
+ROW 0 1142 True 1797224136.9142604
+ROW 15 14988 True 1797224170.8071542
+FULL DIRECT CHECK c12 74225a8684d38c6f0a952de0b6cddd9386a9b3b33733a6076e88bd4f89a8bbbb 3398184 1730697692305 1730697692306 1730698 922615 1730698 identical_counts True
+{
+  "id": "c12",
+  "sha256": "74225a8684d38c6f0a952de0b6cddd9386a9b3b33733a6076e88bd4f89a8bbbb",
+  "strip_boxes": 2286,
+  "lower_V": 3.027183184145342,
+  "lower_A": 2.6739242850049343,
+  "lower_B": 2.8971832233170556,
+  "upper_derivative": 1.0019996511395208,
+  "upper_cost": 0.000999995651837242,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730580229270,
+  "trace_hi_nm_s": 1730580229271,
+  "ceiling_mm_s": 1730581,
+  "gap_um_s": 805615,
+  "integer_shell": [
+    1730580229270,
+    1730580229271,
+    164
+  ],
+  "integer_physical": [
+    1730579710626,
+    1730579710627,
+    156
+  ],
+  "premise_sha256": "6581972ddf9a2c6d0b0aa17f78e4ef5bc3595d8966b89796e72d5ee2624f364b",
+  "strict_boxes": 3398184,
+  "strict_ceiling_mm_s": 1730698,
+  "total_differential_boxes": 3400470
+}
+PASS c12 8490993e4f25a693f1ffc6ea6b661ca5af137a2a993a2c6e96df9761c89b3b95 1797224189.6630917

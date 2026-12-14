@@ -1,0 +1,40 @@
+\pagesec{Four-dimensional contact tests and results}\label{sec:clock}
+Along a flight $dr/dq=-T^2(1-q)\dot P_r/L_t$ and $dy/dq=T\dot P_r/M$. The radial and transverse acceleration coefficients in $d(e-B)/dq$ are $2Tp-xd_B$ and $2Tw$. Direction maximization and division by $T\sqrt Y$ give
+\begin{align*}
+ R_0&=\frac{-B_q-d_B(B+1/x)}{T\sqrt Y},\\
+ R_1&=R_0+\frac{b}{T\sqrt Y}
+  \left[\frac{\sqrt{4T^2Y-4TP_r d_B+x^2d_B^2}}{n}
+       +\frac{20T(1-s)^2}{cS_m}B_u\right].
+\end{align*}
+
+\begin{theorem}[A continuum of restricted suprema]\label{th:clock}
+For $0.05\le T\le0.12$, put $v=(100T-5)/7$ and $P=816.960+215.815v-11.308v^2+2.258v^3$ in m/s. Then $P<S_T\le P+0.410\ms$. At four horizons the tighter intervals of Table~2 hold.
+\end{theorem}
+\begin{proof}
+On the domain in Section~\ref{sec:time} the four base proofs give $x^2,B,Y-P_r^2/x^2,B_q>0$ and $R_0,R_1<-10^{-3}$. They check the inlet at $q=y=0$. Since the bounds on $r,u$ decrease, positivity of $B_q$ propagates inclusion at $y=0$. Compare $E_{\rm cut}$ with $\max_y B(0,y,0,1)$ at exit and take the larger. Subtracting $\delta(q)=0.001T(aq+dq^2)$ leaves $d_B$ unchanged and raises both numerators by at most $\delta'+d_B\delta$. The checks in \file{four/CLEARANCE.md} preserve strict sign and give the shifted ceilings.
+
+For a leg of exact length $t$ choose the next base horizon $T_0\in\{0.08,0.10,0.12\}$. In each interval of length $1/400$ add to $B$ a correction $C$ affine in $t$, affine in $(r,y,u)$ and piecewise cubic or lower in $q$. Check the inlet at $q=1-t/T_0$ and the exit at $q=1$. At fixed state, the powered test reduces to $\gamma\sqrt{N^2+G}<\gamma N+A$, where $\gamma=b/n$, $N$ is the original radical and $G,A$ are quadratic in $t$. Verify the positive right side and all five Bernstein coefficients after squaring. A second proof bounds the norm by its chord plus a curvature allowance. The complete formulas and cutoff checks are in \file{window/THEOREM.md}.
+
+The lower proof interpolates two arcs at five durations in each of seven intervals. Both exact calculations check 3,118,080 thrust ordinates. Table~2 uses separate flights with 768 pieces each. The last arc has positive radial speed after the join. Section~\ref{sec:flight} realizes all flights at full power in time $T_B$. Monotonicity of $P$ and the first row cover shorter legs.
+\end{proof}
+\noindent\begin{minipage}{\linewidth}
+\centering\small
+\capline{Table 2}{Flight and Shifted enclose $S_T$ in m/s. Strict gives the neural ceiling with the full rate margin. The last three columns count nodes for that certificate.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrr@{}}
+\toprule
+$T$ & Flight & Strict & Shifted & Width & HJB & Inlet & Exit\\
+\midrule
+\tableinput results/timerows.tex
+\bottomrule
+\end{tabular*}
+\par\medskip
+\capline{Table 3}{Ceilings and tests of the representation in m/s. Scalar uses the energy estimate. Affine is a verified affine example. The last two floors allow any basis. Excess bounds the possible improvement of Strict at the same margin and inlet.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+$T$ & Scalar & Affine floor & Affine & Sign floor & Strict floor & Excess\\
+\midrule
+\tableinput results/costrows.tex
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par

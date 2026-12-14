@@ -1,0 +1,4 @@
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+libgmp-dev:amd64	2:6.3.0+dfsg-2ubuntu6.1
+libmpfr-dev:amd64	4.2.1-1build1.1
+Python 3.13.18

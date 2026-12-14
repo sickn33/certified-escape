@@ -1,0 +1,30 @@
+REJECT tensor-0
+REJECT tensor-1
+REJECT tensor-2
+REJECT tensor-3
+REJECT tensor-4
+REJECT tensor-5
+REJECT tensor-6
+REJECT tensor-7
+REJECT tensor-8
+REJECT power-0
+REJECT power-1
+REJECT power-2
+REJECT power-3
+REJECT power-4
+REJECT power-5
+REJECT power-6
+REJECT power-7
+REJECT power-8
+REJECT insufficient ceiling
+REJECT squared exit
+REJECT bad degree
+REJECT short graph
+REJECT trailing
+REJECT missing time interval
+REJECT broken inlet
+REJECT squared entry
+REJECT oversized shift
+REJECT bad slope
+REJECT squared contact
+WINDOW_NEGATIVE_PASS

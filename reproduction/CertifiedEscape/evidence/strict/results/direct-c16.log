@@ -1,0 +1,291 @@
+Archive clearance-c16.zip a6588a86e16b82fd9fe5f5f1dab704b1340c7043e31ed1a0dab63e6c17a6a119 1797224322.0894833
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c16.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c16.csv: OK
+c16.dense: OK
+c16.negative: OK
+c16.net: OK
+c16.outside: OK
+c16.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c16.cells: OK
+results/c16.collection: OK
+results/c16.diagnose: OK
+results/c16.expected: OK
+results/c16.independent: OK
+results/c16.log: OK
+results/c16.normal: OK
+results/c16.roots: OK
+results/c16.seam: OK
+results/c16.sharp: OK
+results/c16.trace: OK
+results/c16.train: OK
+results/compiler-env.txt: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Independent Bernstein check passed for 4096 pieces
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c16 {"dominated": 754473, "elapsed_s": 4193.88, "leaves": 3378591, "nodes": 6755742, "rejected_mutations": 10, "roots": 1440}
+c16 physical_nm_s 1730145493749 1730145493750 76 shell_nm_s 1730146014075 1730146014076 78
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Without the analytic comparison: STATE 1 0.62977082190469247 0.6297723897654901
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010138749189126717 0.010139543744751567
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+REPLAY c16 8 787052736525429f8d1c2474d0b30d726ff9efdf2bf4cd1b3c082c62cebb7524 932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518
+ROW 10 142706 True 1797225113.9284189
+ROW 4 214318 True 1797225386.887108
+ROW 12 54576 True 1797225408.8507738
+ROW 11 201366 True 1797225409.4208112
+ROW 17 19072 True 1797225511.472185
+ROW 14 26012 True 1797225534.5633132
+ROW 15 19070 True 1797225604.968359
+ROW 3 18640 True 1797225620.1853588
+ROW 2 4148 True 1797225637.5640092
+ROW 13 53978 True 1797225640.6991928
+ROW 1 1680 True 1797225642.3281121
+ROW 9 236936 True 1797225643.431511
+ROW 0 1454 True 1797225644.7900512
+ROW 16 18080 True 1797225670.670039
+ROW 5 1205980 True 1797227885.677185
+ROW 6 1329122 True 1797228134.4725962
+ROW 8 1507892 True 1797229310.5531635
+ROW 7 1700712 True 1797229613.4472353
+FULL DIRECT CHECK c16 932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518 6755742 1730146014075 1730146014076 1730147 371615 1732242 identical_counts True
+{
+  "id": "c16",
+  "sha256": "932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518",
+  "strip_boxes": 2432,
+  "lower_V": 3.005471406126618,
+  "lower_A": 2.6505149081441215,
+  "lower_B": 2.7387847346277834,
+  "upper_derivative": 1.0019968537153958,
+  "upper_cost": 0.0009999928600079653,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730028818873,
+  "trace_hi_nm_s": 1730028818874,
+  "ceiling_mm_s": 1730029,
+  "gap_um_s": 253615,
+  "integer_shell": [
+    1730028818873,
+    1730028818874,
+    152
+  ],
+  "integer_physical": [
+    1730028298526,
+    1730028298527,
+    146
+  ],
+  "premise_sha256": "b810ec80c479688362848377ca00647f5c3ded78ff158c04ed73ebb8d9062a98",
+  "strict_boxes": 6755742,
+  "strict_ceiling_mm_s": 1730147,
+  "total_differential_boxes": 6758174
+}
+PASS c16 a6588a86e16b82fd9fe5f5f1dab704b1340c7043e31ed1a0dab63e6c17a6a119 1797229624.0991406

@@ -1,0 +1,34 @@
+\pagesec{Bounding the state at the last radial rest}\label{sec:inlet}
+The clock construction requires a bound at entry even if the spacecraft has already executed many revolutions. Simply maximizing the autonomous graph at $p=0$ loses information about whether such a state can have arrived from inside the sphere.
+
+\para{A necessary history}
+Let $J=|j(t_*)|$ and consider a window of length $\ell>0$ immediately before $t_*$. If $J>5/6+2\ell$, then $|\dot j|\le2$ and $|j(0)|=\sqrt{x_i}<5/6$ imply that the entire window exists. Orient $j$ positively there. Since $2x-3j^2<0$ and $x\le1$, we have $\dot p\ge2kj-k^2-1+a_r$ for any $k>0$. Use $j(t_*-s)=J-\int_0^s(xa_t)(t_*-v)\,dv$ and integrate against $\ell-s$. With $p(t_*)=0$ this gives
+\[
+ 1-x_*\ge (2kJ-k^2-1)\ell^2/2
+       -2\frac{(1+k^2\ell^2)^{3/2}-1}{3k^2}.
+\]
+The cost term is the integral of the support of the joint acceleration disk, retaining the coupling of radial and transverse thrust. Taking the maximum with $5/6+2\ell$ before minimizing over 84 pairs yields the first momentum bound. This suffices for the early radius updates.
+
+\para{Strengthening near the sphere}
+For $x_*\ge0.945$, 38 rational rows give further bounds on $J$. Each records a lower radius $a_r^*$, a length $\ell$, a cutoff $j_0$ and polynomials. If $J>j_0$, the preceding argument with threshold $\sqrt{2/3}$ certifies $x(t_*-s)\ge x_*$ throughout the selected window. For $X=x(t_*-s)$ and $k>0$, completion of a square gives
+\[
+ \frac{j^2}{X^3}-\frac1{X^2}\ \ge\
+ 2kj-k^2-1+
+ \left[(1+a_r^*+(a_r^*)^2)k^2-\frac{1+a_r^*}{(a_r^*)^2}\right](1-X).
+\]
+Weight this inequality by $\ell\Phi(w)$, where $w=1-s/\ell$, $\Phi(w)=wF(w^2)$ and $k=k(w^2)$. After integration by parts the acceleration weight is
+\[
+ \sqrt{\Phi(w)^2+\ell^2G(w)^2 X^2},\qquad
+ G(w)=2\int_0^w\Phi(v)k(v^2)\,dv .
+\]
+Bernstein signs establish that this weight increases with $w$ along every allowed history. Since $\int_0^s(b\lambda/n)(t_*-v)\,dv\le c\log(1+bs/(cn_*))$, $n_*=n(t_*)$, the weighted integral is bounded by replacing $b\lambda/n$ with $b/(n_*+bs/c)$. The proof uses $n_*\le1.008$ after normalization. An upper polynomial for the norm at $X=1$ and a lower bound for its decrease with $1-X$ allow exact integration. The full row tests are in \file{HISTORY.md}.
+
+\para{Inlet data}
+Each row gives a momentum bound of the form $\max(j_0,A_0+D_0(1-x_*)-C_0(n_*-1))$. Secants and tangents give affine majorants of $J^2/x_*^2-2/x_*$ on 256 closed slabs in $r$ for all $u$. On 96 interior slabs we refine the preceding history estimate twice. First, bounds for each shorter window improve the lower radius. Second, near saturation of the acceleration disk controls the entire radial history. Set $\mathbf v=(-\Phi,\ell GX)$, $R_v=\|\mathbf v\|$, $T_b=b/(n_*+bs/c)$ and $D_v=\int_0^1(T_bR_v-\mathbf v\cdot\mathbf a)\,dw$. The support deficit bounds
+\[
+ \int_0^1 R_v\|\mathbf a-T_b\mathbf v/R_v\|^2\,dw\le4D_v.
+\]
+Use the angular and radial equations to bound the weighted distance to a polynomial reference by $d_0+d_1\sqrt{D_v}$. A second-order upper estimate minus $D_v$ is then a concave quadratic in $\sqrt{D_v}$. Exact tests for 384 profiles verify its maximum and all four corners of each improved plane. See \file{four/localized/DESIGN.md}.
+
+\para{A second representation limit}
+Consider the fixed time polynomial in Section~\ref{sec:time} plus \emph{any} affine correction. At $(r,y,u,q)=(1,0,0,0)$ and $(0,0,0,1)$ the thrust norm is at least $2T\sqrt{B+2/x}$. Combine these two powered tests with the last inlet plane at $r=1$ for $u=0,1$. Under a proposed trace cap, eliminating the slopes reduces the exclusion to the two endpoints of a concave scalar function and an increasing tail. The rational proof in \file{four/AFFINE.md} gives the affine floors in Table~3 even for the weak powered sign. Thus every affine correction loses over $15\ms$ to the verified nonlinear graph at each horizon. This comparison depends on the specified inlet constraints.

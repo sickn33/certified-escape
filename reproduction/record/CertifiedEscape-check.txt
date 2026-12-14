@@ -1,0 +1,116 @@
+CertifiedEscape   |   Record of a clean CPU verification
+
+File          CertifiedEscape.zip
+Archive SHA   6266f4bd41dd51bdb2f81058fabcf7458f7830107c480bbcb2838a52a6565331
+PDF SHA       59240eb34faee561e647ff5dcf4f91d4d4ef39750ff995bf041a2685aa1cb2ee
+Manifest SHA  09e91ece309287242358785a63e961a8b249d4498a758d4fda412a69f97bb68f
+Files checked 1330
+Work units    55
+
+The complete input archive was fingerprinted before extraction.
+Both file checks agreed. The run covered the following stages.
+
+affine
+cascade    alt-strict alt-weak init negative start-0 start-1 start-2 start-3 start-4 start-5 start-6 strict weak
+compact
+entry
+four
+frontier
+layers
+localgain
+mass
+masslift    c15 c16 c17 c18 c21 c22
+mission
+plain12
+plain8
+plateau
+rate
+rejected
+strict    c01 c02 c03 c04 c05 c06 c07 c08 c09 c10 c11 c12 c13 c14 c15 c16 c17 c18 c21 c22
+window
+witness
+
+PARALLEL_LEDGER_PASS 19 stages 20 incoming graphs 1721.54
+
+The parallel ledger checks recorded HJB counts and runs the auxiliary
+proofs and negative tests. It skips a fresh traversal of large HJB trees.
+Run python verify.py --level all --jobs 8 for a new numerical traversal.
+
+Autonomous benchmark   C22   |   m/s
+
+Flight lower endpoint             1729.775385283
+Upper endpoint after correction   1729.859989341
+Width from integer endpoints      0.084604058
+Width rounded for the manuscript  0.084615
+Nodes in the differential tests   8365354
+Weight SHA   51614f9c1e88382847a96b9129b906b546add67c3a2e3ca5ec80509caef00c89
+
+The digits describe numerical enclosure in the idealized model.
+They do not give physical accuracy for a real propulsion system.
+
+The separate second traversals were logged in results/reruns.csv.
+Runs recorded    83
+Nodes repeated   213353950
+These totals count work across different graphs and problems.
+
+Attribution of one-sided ceilings   |   m/s
+
+Fixed grid at strict sign                  1735.461
+Grid and B08, unrestricted contacts        1733.796
+Composite C22 with a 0.001 margin          1730.109
+After both corrections, strict sign        1729.860
+The last row uses a new sign test after spending some of the margin.
+
+Three fixed affine mass intervals and a constant tail
+Floors for the full dry trace under the hypotheses of Theorem 5
+weak     floor 1729.888986776 m/s     margin above ceiling 0.028986776 m/s
+strict   floor 1730.122527596 m/s     margin above ceiling 0.013527596 m/s
+
+Clock limits on the final outward leg   |   m/s
+
+ T      Flight       Strict      Shifted    Width       HJB nodes
+ 0.05   816.981587     817.024     817.000  0.018413      1093338
+ 0.08   907.578521     907.643     907.608  0.029479      1308440
+ 0.10   966.197060     966.266     966.224  0.026940      1836440
+ 0.12  1023.749548    1023.854    1023.806  0.056452      1155624
+
+The continuous interval uses 28 subintervals and a width of 0.410 m/s.
+The leg clock leaves time before the last zero of radial speed free.
+
+Additional checks on the numerical records
+
+C22 repeated from coefficients   1440 roots, 8180524 visits, 589263 exclusions or implications
+Independent point enclosures       28820
+Rejected cell-count alterations    100
+The repeated sweep uses the same interval kernel with a separate scheduler.
+
+Second implementation of elementary interval arithmetic
+
+The following sweeps use the same contact formulas, outward binary64
+operations and a tanh table with integer-checked rational enclosures.
+The clean run checked transcripts. The sweeps ran separately.
+R0, A30, B08 unrestricted HJB visits      14746516
+C22 initial HJB visits                    8180524
+C22 roots with changed counts             0
+C22 visits including both corrections    8365410
+C22 extra angular visits vs MPFR          56
+Four timed HJB sweeps                    5393842
+Deliberate log variations rejected       23
+Input hashes checked with repetitions    332
+Both terminal sections of C22 agree at both integer endpoints.
+These supplementary tests are excluded from the MPFR rerun total.
+
+Related numerical checks
+
+Whole-flight deadlines from 300 days, width at most 0.371339590 m/s.
+The companion uses the Python standard library. It reads the ZIP
+without executing its contents. It checks all 70 rows of the speed
+curve and 83 rerun records, clock coverage and mission-width arithmetic.
+Its direct tests cover 7168 flight pieces, four original terminal
+sections, both translated C22 sections, and two local residual probes.
+Use --all-sections to recompute 93 reported terminal bounds instead
+of the four selected original sections. Large HJB sweeps are separate.
+The 13 budget-stop lines are intentional tests. With a one-node limit
+the timed verifier must report an unresolved box and refuse acceptance.
+The raw transcript, scripts and this text are in CertifiedEscape-check.zip.
+Transcript SHA   f4dc0f95ed3f4e930975fe5039a6abd6c1b2c43fd26bf6b29f4ee6dc8f3e768a

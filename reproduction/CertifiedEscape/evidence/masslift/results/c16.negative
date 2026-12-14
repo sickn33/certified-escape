@@ -1,0 +1,19 @@
+REJECT lift 251
+REJECT tent 251
+REJECT lift 0
+REJECT tent 0
+REJECT lift -1
+REJECT tent -1
+REJECT lift 1x
+REJECT tent 1x
+REJECT omission
+REJECT duplicate
+REJECT token
+REJECT wrong-count
+REJECT parity
+REJECT flag
+REJECT missing-leaves
+REJECT unsafe-transport
+REJECT zero
+REJECT zero-correction
+LIFT_NEGATIVE_PASS 18

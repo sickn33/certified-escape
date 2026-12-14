@@ -1,0 +1,11 @@
+REJECT start 
+REJECT initial-speed 
+REJECT exit 
+REJECT acceleration ('nonpositive Bernstein control', 1, 0, -915142905181939290)
+REJECT reverse ('nonpositive Bernstein control', 3, 1, -100000179890443703087729)
+REJECT terminal 
+REJECT changed-step ('nonpositive Bernstein control', 5, 0, -629229816879413410247955)
+REJECT short 
+REJECT above-margin 
+REJECT insufficient-margin ('nonpositive Bernstein control', 5, 0, -673464183945795860)
+RATE_NEGATIVE_PASS 10

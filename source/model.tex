@@ -1,0 +1,42 @@
+\pagesec{Escape as a free-time comparison problem}\label{sec:model}
+The earlier threshold test asked whether the vehicle could reach $1738\ms$. We retain its circular start and propulsion model. Longitude and heading at exit remain free. We allow any number of revolutions. The bound concerns attainable speed and gives no performance guarantee for a particular feedback law.
+
+Use $R=6578.137(140.56362666731277)$ km, $\mu=398600.44$ km$^3$ s$^{-2}$ and $R_E=6378.137$ km. The displayed decimals are exact. Normalize length, speed, time and mass by $R$, $\vel=\sqrt{\mu/R}$, $R/\vel$ and $2028$ kg. The spacecraft has $1.888$ N maximum thrust and $41.0898635$ km/s exhaust speed. Put
+\[
+ b=\frac{0.001888 R^2}{2028\mu},\qquad c=\frac{41.0898635}{\vel},\qquad
+ x=\|\mathbf r\|,\quad v=\|\mathbf v\|.
+\]
+For measurable throttle $\lambda\in[0,1]$ and direction $\mathbf d\in S^1$, take
+\begin{equation}
+ \dot{\mathbf r}=\mathbf v,\qquad
+ \dot{\mathbf v}=-\mathbf r/x^3+\mathbf a,\qquad
+ \mathbf a=(b/n)\lambda\mathbf d,\qquad
+ \dot n=-b\lambda/c. \label{eq:flight}
+\end{equation}
+Start on the circular orbit $x_i=6578.137/R$ with $n_i=3228/2028$. Require $R_E/R\le x\le1$ and $n\ge1$ throughout. A valid exit has $x(t_f)=1$, $p(t_f)>0$, where $p=\dot x$ and $t_f$ is finite. Earlier contacts with zero radial speed are allowed. Let $S$ be the supremum of $1000\vel\sqrt{e(t_f)}$ over such exits with $e(t_f)\ge0$, where $e=v^2-2/x$ is twice specific energy. We refer to this benchmark as Case 319.
+
+\para{The dry section}
+If $n(t_f)=N$, replace $(n,\lambda)$ by $(n/N,\lambda/N)$. Equation~\eqref{eq:flight} leaves the motion and times unchanged. Thus an upper proof covering circular starts of all masses in $[1,n_i]$ may use only the dry exit. For a graph $e\le F(x,z,n)$ with $z=p/v$ at $v>0$, define
+\begin{equation}
+ \tr(F)=1000\vel\sqrt{\max_{0\le z\le1} F(1,z,1)}. \label{eq:trace}
+\end{equation}
+The constructed flight starts at $n_i$. Conversely, each exit pair can be attained dry by the fixed-time construction of Section~\ref{sec:flight}, padding an early flight by a circular coast and a rotation if necessary.
+
+\para{Contact conditions}
+Write $Y=F+2/x$ and $P=1-z^2$. The coast and maximum-thrust rates of $(\dot e-\dot F)/v$ at contact are
+\begin{equation}
+ r_0=-zF_x-PF_z\left(\frac1x-\frac1{x^2Y}\right),\qquad
+ r_1=r_0+\frac b n\sqrt{4+P(F_z/Y)^2}+\frac{b F_n}{c\sqrt Y}.
+ \label{eq:hjb}
+\end{equation}
+Indeed, writing hats for unit vectors, the coefficient of $\mathbf a$ is $2\hat v-(F_z/Y)(\hat r-z\hat v)$. The terms are orthogonal. Direction maximization gives the norm above, after which throttle enters affinely.
+
+\begin{lemma}\label{lem:contact}
+A continuous graph with smooth extensions on finitely many closed pieces covers every flight if initially $e<F$, everywhere $Y>0$ and all active incident formulas satisfy $r_0,r_1<0$.
+\end{lemma}
+\begin{proof}
+At a first contact of positive speed, strictness and compactness of the command set give a common negative rate in a neighborhood for each possible incident formula. The locally Lipschitz graph along the flight has the corresponding derivative almost everywhere, including at a tangential seam. Integrating just before contact contradicts arrival from below. At a stop, $e-F=-Y$ is uniformly negative over all directions by compactness, excluding contact near zero speed.
+\end{proof}
+
+\para{Inward crossings}
+We also allow an incoming restriction to end at a fixed radius $x_c$. At $x=x_c$ keep the smaller bound. Drop it only as $x$ decreases through $x_c$, with the restriction inactive in a neighborhood of $z=0$. Such a switch increases the permitted energy. Locally at any possible switching contact, $p<0$ and $x$ is strictly decreasing. A first contact at the switch is excluded by the preceding argument on the entering side. A violation cannot start with the increase on the leaving side. Accumulations at a turn or a stop cause no new contact by inactivity or positivity of $Y$. This extension also applies to the test curves below since their radial direction agrees with $z$.

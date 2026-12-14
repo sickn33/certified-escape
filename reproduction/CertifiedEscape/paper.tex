@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,microtype,xcolor}
+\definecolor{navy}{HTML}{13314B}
+\definecolor{teal}{HTML}{07685D}
+\definecolor{slate}{HTML}{476174}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdfauthor={Anonymous},pdftitle={A verified neural barrier beyond a mass-interpolation limit for low-thrust escape}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\ms}{\,\mathrm{m\,s^{-1}}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\tr}{\mathcal T}
+\newcommand{\vel}{\mathcal V}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\para}[1]{\par\smallskip\noindent{\color{navy}\bfseries #1.}\enspace}
+\newcommand{\capline}[2]{\par\vspace{2pt}\noindent{\small{\color{navy}\bfseries #1.}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sectiontitle}[1]{\section{\texorpdfstring{\color{navy}#1}{#1}}}
+\newcommand{\pagesec}[1]{\clearpage\sectiontitle{#1}}
+\newcommand{\subttl}[1]{\subsection{\texorpdfstring{\color{navy}#1}{#1}}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi.org/#1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv #1}}
+\newcommand{\fig}[2]{\par\medskip\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\capline{Figure \thefigid}{#2}\stepcounter{figid}}
+\newcounter{figid}\setcounter{figid}{1}
+\makeatletter
+\let\tableinput\@@input
+\def\ps@shorthead{%
+\def\@oddhead{\small\color{slate} Low-thrust escape certificates\hfil\itshape Neural barriers and mass interpolation}%
+\let\@evenhead\@oddhead
+\def\@oddfoot{\hfil\small\color{navy}\thepage\hfil}%
+\let\@evenfoot\@oddfoot}
+\makeatother
+\setlength{\headheight}{14pt}
+\setlength{\headsep}{7mm}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1.2em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\jot}{3pt}
+\raggedbottom
+\pagestyle{shorthead}
+\input{values}
+\begin{document}
+\thispagestyle{plain}
+\input{source/opening}
+\input{source/model}
+\input{source/mass}
+\input{source/testcurves}
+\input{source/barrier}
+\input{source/numerics}
+\input{source/physical}
+\input{source/outcome}
+\input{source/mechanism}
+\input{source/time}
+\input{source/inlet}
+\input{source/clock}
+\input{source/review}
+\input{source/references}
+\end{document}

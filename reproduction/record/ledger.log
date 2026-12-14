@@ -1,0 +1,5733 @@
+INPUT_OK 6266f4bd41dd51bdb2f81058fabcf7458f7830107c480bbcb2838a52a6565331
+MANIFEST 1330 09e91ece309287242358785a63e961a8b249d4498a758d4fda412a69f97bb68f
+DISCOVERY_INPUTS_PASS 23 50
+LEDGERS_LINKED 70 54
+RUN tables.py
+MANUSCRIPT_TABLES {'BestID': 'C22', 'BestV': '1729.860', 'StrictV': '1730.109', 'StrictGap': '0.333615', 'GapV': '0.084615', 'StrictNodes': '8\\,180\\,524', 'LeafNodes': '4\\,090\\,982', 'Implied': '589\\,263', 'StripNodes': '2\\,570', 'ShiftV': '1729.991', 'TentV': '1730.108', 'TentNodes': '1\\,072', 'OffsetPPM': 249, 'OffsetNodes': '183\\,758', 'TimeOffset': 249, 'StrictID': 'C22', 'MissionID': 'C22', 'FlightDays': '302.229663', 'FullDays': '302.273596', 'DeadlinePPM': 86, 'DeadlineExcess': '0.174408', 'TimeSeconds': '3\\,796', 'TimeCeiling': '1729.774839755', 'BandID': 'C22', 'BandA': '1729.860', 'BandK': 924, 'BandWidth': '0.372', 'ThreeLower': '1725.376', 'ThreeUpper': '1725.748', 'MaxTimedGap': '0.056452', 'MinTimedGap': '0.018413', 'MaxTimedCost': '0.043713'}
+RUN curve.py
+CURVE_PASS 70 54 1729.860 0.084615
+NUMERICAL_TABLES_MATCH
+CAPTURE_MATCH c17 1440
+SHARED_RECORD_PASS c17 17890020 15
+SHARED_RECORD_PASS c21 6505228 12
+CAPTURE_MATCH c22 1440
+SHARED_RECORD_PASS c22 8180524 13
+SECOND_PASS_COUNTS {'grid_or_width8': (23, 53703096), 'width12': (6, 43665904), 'outward_clock': (32, 14870028), 'incoming': (20, 94784436), 'plateau': (2, 6330486)} sum 213353950
+RUN record.py
+ANCHOR_PROOF 160 10241
+ALTERNATE_RECORD_PASS 8180524 8365410 0 5393842 14746516 23
+RUN joins.py all 1
+RUN joins.py all 1
+RUN derive.py
+RUN derive.py
+RUN derive.py
+RUN derive.py
+RUN derive.py
+RUN derive.py
+RUN proof.py c22 249 86
+RUN proof.py c17 249 135
+RUN proof.py c18 246 99
+RUN proof.py c21 250 100
+RUN proof.py c16 247 130
+RUN proof.py c15 246 172
+RUN negative.py c15
+MASS_OFFSET_PASS c15 246 172 65526 1288 1729943 302185730
+REVIEWED ('masslift', 'c15') 235.82 1 of 55
+RUN opening_group.py 0
+JOINS_PASS 7005696
+RUN layers.py all
+RUN negative.py c16
+MASS_OFFSET_PASS c16 247 130 80802 1184 1729903 302207186
+REVIEWED ('masslift', 'c16') 281.05 2 of 55
+RUN opening_group.py 1
+RUN negative.py c18
+MASS_OFFSET_PASS c18 246 99 110210 1076 1729873 302223022
+REVIEWED ('masslift', 'c18') 386.43 3 of 55
+RUN opening_group.py 2
+PAIR_PASS strict 1254 60192 1730217597087 2007741aab24bf1547748ad3667224cd561e45d43e39592f14b375de941cb76f
+RUN other.py init 1
+RUN negative.py c17
+MASS_OFFSET_PASS c17 249 135 144350 1182 1729907 302204631
+REVIEWED ('masslift', 'c17') 475.04 4 of 55
+RUN opening_group.py 3
+ALT_GROUP_PASS 0 4608 24
+REVIEWED ('cascade', 'start-0') 252.18 5 of 55
+RUN opening_group.py 4
+ALT_GROUP_PASS 1 4608 24
+REVIEWED ('cascade', 'start-1') 250.67 6 of 55
+RUN opening_group.py 5
+ALT_GROUP_PASS 2 4608 24
+REVIEWED ('cascade', 'start-2') 251.61 7 of 55
+RUN opening_group.py 6
+RUN negative.py c22
+MASS_OFFSET_PASS c22 249 86 183758 1072 1729860 302229663
+REVIEWED ('masslift', 'c22') 666.08 8 of 55
+RUN other.py weak
+ALT_GROUP_PASS 3 4608 24
+REVIEWED ('cascade', 'start-3') 252.47 9 of 55
+RUN other.py strict
+RUN negative.py c21
+MASS_OFFSET_PASS c21 250 100 215896 1090 1729874 302222511
+REVIEWED ('masslift', 'c21') 733.91 10 of 55
+RUN verify_arc.py weak
+ALT_GROUP_PASS 4 4608 24
+REVIEWED ('cascade', 'start-4') 254.36 11 of 55
+RUN verify_arc.py strict
+ALT_INITIAL_PASS 13056 55
+RUN other.py all
+ALT_GROUP_PASS 5 4608 24
+REVIEWED ('cascade', 'start-5') 253.2 12 of 55
+RUN negative.py
+CASCADE_NEGATIVE_PASS 55
+REVIEWED ('cascade', 'negative') 4.83 13 of 55
+RUN recheck.py --level ledger --jobs 1
+r0 WITNESS 17 5 1 0.16033320560303954 -0.05216170259355779 0 -0.00013654647180327828 -0.00013511155989753831
+a3 WITNESS 17 7 1 1 0.14238454492802699 0.083360975326523035 -0.00051242769676740352 -0.00050994149533067912
+a5 WITNESS 17 8 1 1 1 0.065746967378939869 0.0018318337787590622 0.0018352311687976908
+a9 WITNESS 6 17 1 -1 -0.20234109545650225 0.050169710732732742 -0.00097629871819338021 -0.0009755036260026273
+a13 WITNESS 17 3 1 -0.77392578125 0.35603495416908437 0.25072118842285168 -0.00099821016945789154 -0.00099713378489862947
+a15 WITNESS 17 5 1 0.7321582031249998 1 0.42000244140625004 -0.00056208690545389572 -0.00056060225067788849
+a16 WITNESS 17 4 1 0.35723554605513552 1 0.3628118432026825 -0.00013622258664813813 -0.00013494903994804019
+a17 WITNESS 17 2 1 -1 1 0.30156738281250001 -0.00096451660895624514 -0.00096352943063404695
+a27 WITNESS 17 7 1 1 0.14246399872880433 0.3706561918788312 0.00054260382156101628 0.00054502219643204342
+a31 WITNESS 17 4 1 -0.39167154947916683 -0.14667154947916683 0.3148193359375 -0.00097978195365477916 -0.00097859996670646154
+PASS: incomplete or extra parameters, NaN, strict margin, empty range
+PASS: shared point checks on both builds
+GRID_RATIONAL_PASS 1735461 1735460050
+TRACE r0 1735461 609244 2f1e43ade142dadc03e44914a6f5fc9ba03893cbaa2306ba8425c62ee6dd2425
+TRACE r1 1736554 367964 b2f448f079a56b83e41c83e84da60ce3d993313ab77af802dd288135b04c81e3
+TRACE a1 1735987 541726 6c5e91da4c5603d057eb1a49b859e22fc2c11c73c7e8bc654a32c76c1f1ff2ba
+TRACE a4 1735326 2327832 a15529c1abc5d8672f0eabbfdf7a64bcd81f70a4642ef47fec7239f9133d9eb8
+ALT_GROUP_PASS 6 4608 24
+REVIEWED ('cascade', 'start-6') 257.95 14 of 55
+RUN plain12.py width12.zip e697e9b5549092d9c7d35720bfce73b7d5a6f942e262cb046423e10ecb643c54 1 ledger
+ARCHIVE e697e9b5549092d9c7d35720bfce73b7d5a6f942e262cb046423e10ecb643c54 1797243280.648361
+README.md: OK
+a13.csv: OK
+a13.dense: OK
+a15.dense: OK
+a16.local: OK
+a17.csv: OK
+a17.dense: OK
+a27.csv: OK
+a27.dense: OK
+a3.dense: OK
+a30.dense: OK
+a30.net: OK
+a31.csv: OK
+a31.dense: OK
+a5.dense: OK
+a9.csv: OK
+a9.dense: OK
+adaptive.py: OK
+b01.csv: OK
+b01.dense: OK
+b01.net: OK
+b01.pts: OK
+b02.counter: OK
+b02.csv: OK
+b02.dense: OK
+b02.net: OK
+b02.pts: OK
+b02.py: OK
+b03.csv: OK
+b03.dense: OK
+b03.net: OK
+b03.pts: OK
+b03.py: OK
+b04.counter: OK
+b04.csv: OK
+b04.dense: OK
+b04.net: OK
+b04.pts: OK
+b04.py: OK
+b05.csv: OK
+b05.dense: OK
+b05.net: OK
+b05.pts: OK
+b05.py: OK
+b06.counter: OK
+b06.csv: OK
+b06.dense: OK
+b06.net: OK
+b06.pts: OK
+b06.py: OK
+b07.csv: OK
+b07.dense: OK
+b07.net: OK
+b07.pts: OK
+b07.py: OK
+b08.csv: OK
+b08.dense: OK
+b08.net: OK
+b08.pts: OK
+b08.py: OK
+b09.counter: OK
+b09.csv: OK
+b09.dense: OK
+b09.net: OK
+b09.pts: OK
+b09.py: OK
+baseline.py: OK
+best.json: OK
+build.sh: OK
+cert.py: OK
+certified.csv: OK
+check.cpp: OK
+cloud_read.py: OK
+cloud_worker.py: OK
+curvature.h: OK
+dense.py: OK
+dense_probe.py: OK
+descent.py: OK
+descent25.py: OK
+diagnose.py: OK
+double.py: OK
+double64.py: OK
+embed.py: OK
+grid.in: OK
+grid.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+model.py: OK
+mp.h: OK
+multi.py: OK
+neural.h: OK
+path.dat: OK
+proof.py: OK
+r0.net: OK
+r0.pts: OK
+refute.py: OK
+release.py: OK
+replay.py: OK
+results/adaptive.log: OK
+results/b01.cells: OK
+results/b01.log: OK
+results/b01.seed: OK
+results/b01.sharp: OK
+results/b01.trace: OK
+results/b01.train: OK
+results/b02.log: OK
+results/b02.margin: OK
+results/b02.sharp: OK
+results/b02.trace: OK
+results/b02.train: OK
+results/b03.cells: OK
+results/b03.log: OK
+results/b03.seed: OK
+results/b03.sharp: OK
+results/b03.trace: OK
+results/b03.train: OK
+results/b04.log: OK
+results/b04.margin: OK
+results/b04.sharp: OK
+results/b04.trace: OK
+results/b04.train: OK
+results/b05.cells: OK
+results/b05.log: OK
+results/b05.seed: OK
+results/b05.sharp: OK
+results/b05.trace: OK
+results/b05.train: OK
+results/b06.log: OK
+results/b06.margin: OK
+results/b06.seed: OK
+results/b06.sharp: OK
+results/b06.trace: OK
+results/b06.train: OK
+results/b07.cells: OK
+results/b07.log: OK
+results/b07.sharp: OK
+results/b07.trace: OK
+results/b07.train: OK
+results/b08.cells: OK
+results/b08.log: OK
+results/b08.roots: OK
+results/b08.sharp: OK
+results/b08.trace: OK
+results/b08.train: OK
+results/b09.log: OK
+results/b09.margin: OK
+results/b09.sharp: OK
+results/b09.trace: OK
+results/b09.train: OK
+results/base-replay.log: OK
+results/cross12.log: OK
+results/diagnose.log: OK
+results/double.log: OK
+results/double64.log: OK
+results/shootb01.log: OK
+results/shootb03.log: OK
+results/shootb05.log: OK
+results/shootb06.log: OK
+run.sh: OK
+sharp.cpp: OK
+shoot.py: OK
+start.dense: OK
+start.net: OK
+trace.cpp: OK
+trace_replay.py: OK
+train.py: OK
+validate_improved.py: OK
+TRACE a6 1734953 5174604 4d42cab6ed07cca48514594453a512a052d480f21b91a8915d6036438778dd1a
+TRACE a7 1734537 1719854 88b6c29417b18e6a0f1ed53c95e9b23518a38ced17f7f994bd38a396bfffc05f
+ALT_PAIR_PASS strict 1254 1730217597087
+RUN negative.py
+TRACE a8 1734300 1842828 e2147195a6ba4f973338cc34f49f9a311d8b6925bd0982744fdb9d4a77216e86
+PAIR_NEGATIVE_PASS 23
+TWO_LAYER_PASS {'weak': 1729972568269, 'strict': 1730217597087}
+REVIEWED ('layers', None) 936.69 15 of 55
+RUN retrain.py
+DISCOVERY_INPUT n10b s10 10 903 099c1e4e1f91598d6f9307d1c03c96f6f5295f979a11cd844b023653febca622
+DISCOVERY_INPUT n10c n10b 10 927 c449fb79b24b461c4ce182ef2ebebf1a19f79f4a8deb0ed6f6212523e659ad4e
+DISCOVERY_INPUT n10d n10c 10 964 42713a82dfa767d9cbcd473610deb68bdd683783007f3d72ed15ebf8e76f711b
+DISCOVERY_INPUT t11 t10 10 979 843bd134d90f550ddb464f978f59751b932a69897a0aaae464e52afc0d1a2898
+DISCOVERY_INPUT af05b f050 5 9805 fb642a0ab61e635fa2bf14193a2de7901f05e1d5ff9a03b9cabfb24569befea5
+DISCOVERY_INPUT f052 f051 5 1005 4f4760c3c393de347ebb9f020b80487a1042665417a5ae7718e68748c1997eb0
+DISCOVERY_INPUT f053 f052 5 1053 f2bf5a99b38e412886b343f54a2b1e3f0dc14df09e86d1695e849df9fa06b65f
+DISCOVERY_INPUT af08b f080 8 9808 2c0ce87949f4c12b3f84fea9fbbf6cbd916d769ce1fffab1e7befeebf8df5b1d
+DISCOVERY_INPUT f082 f081 8 1008 6c5d65e8a4b9f87cc931a4c63e4eff0e4237340d72258f33c6a128aff7ae344a
+DISCOVERY_INPUT f083 f082 8 1083 f6ecd10147fb1f230610aa3f286eeeba3c23bdfa5b2328ac7eb9daf7ac559768
+DISCOVERY_INPUT af12 m00 10 982 047621fa6bc12781178a2f8de9fef39747122b499521793b50a91b97ac7ae7e0
+DISCOVERY_INPUT m02 m01 10 982 544b5e61f8f3a2e6ee2cf906a7f9d28ea06a1064816d9a96897c42c11fe2cb62
+DISCOVERY_INPUT m03 m01 10 997 bd6f59e8d4d297508f5b1465a9f8a9c58ecda86ead666e29ec6193cb4cc53121
+DISCOVERY_INPUT m04 m02 10 998 3ed1745bd5104bdd49c85d268cf09b552860fab2c3c4b3d074ffd848156e9565
+DISCOVERY_INPUT m05 m04 10 1040 94d48cdbb0d2f3ec21d4813bd4f5e467df92a07721cfe6a7b5067577ddb072e2
+DISCOVERY_INPUT af12b f120 12 9812 79949a3ca13ccca7c1ea898561206a5b15ea42900d514450eaf80de5fc28a5d6
+DISCOVERY_INPUT f122 f121 12 1012 95ad025d72f0d328dab06c82389566ee095e7b6b334611f734067ed27f3a133d
+DISCOVERY_INPUT f123 f122 12 1013 83d05e926631c746a239b0e2333d4165d00bb0021e2c0ec3e9df083b56613dc0
+DISCOVERY_INPUT f124 f123 12 1014 bfc52d76ffcabfadc3ef3be2d88c34ffd6b3c50d67d1a99ce9c5c427f593ca16
+DISCOVERY_INPUT g12 f124 12 1134 f8d3227fcb2b1ef6677701451be360a2a13c13232372f742d2de821da5a68233
+DISCOVERY_INPUT r12 f124 12 1212 373af780725db9390623eaed771dfb58ca613ce7ecf3ae8b991a0a7b7d796bde
+DISCOVERY_INPUT r10 m05 10 1210 42b44afaa84ee4c2bb630a254555a850e4c0f474fa5278d9f1e5008cd2566414
+DISCOVERY_INPUT r08 f083 8 1208 4b24bb111757813e08fac2bef6dd7467aa676d6f8051460a9e4641c065502498
+DISCOVERY_INPUT r05 f053 5 1205 bcbd084c8bf654f15be546b133ad605132d003f86a25638792244422db6ae699
+DISCOVERY_INPUT p12 r12 12 1612 48b5c924064f7d8b6bdb629cc18d114bfd93d175a9586fd3ea15fdea3e4fb393
+DISCOVERY_INPUT p10 r10 10 1610 6b00d19b792c3fc6a5a20505fc2dac65c471ca677d4443452cba4daaf28aa980
+DISCOVERY_INPUT p08 r08 8 1608 e9c84eb53bb189dc828080f0a27e5390151bee7fbbc4d1c0393b78360042cf8d
+DISCOVERY_INPUT p05 r05 5 1605 ae6306f60948ccb8f27f273a0ce734ae77bddb579bb81542fae1f647bc58c629
+LINEAGE_PASS 28
+RUN cases.py --level ledger --jobs 1 --csv new.csv
+HORIZON 5 WITNESS_nm_s 816981587089 SCALAR_mm_s 833377
+TIMED_AFFINE_LOWER 5 832313
+f050 64 -0.04269257200475173 [[5, 835443]]
+af05b 132 -0.0010217435562068194 [[5, 832401]]
+f051 948 -0.0010367231730503586 [[5, 828515]]
+f052 120772 -0.0010000303000476806 [[5, 817197]]
+f053 398100 -0.0010000010005696085 [[5, 817121]]
+POINT_DIAGNOSTIC f053 8960
+f053 398100 -0.0010000010005696085 [[5, 817121]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+TRACE a10 1734250 1833732 2ca4b8b7cb1468329cd864582ab16293add6ec6a78b1cb1cc4ff2ebbff6485c8
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+ALT_CASCADE_PASS weak 2536 1729888986776
+REVIEWED ('cascade', 'alt-weak') 289.98 16 of 55
+REJECT exit-B
+NEG4_PASS 5
+CASCADE_PASS weak 2536 202880 1729888986776 783120d5b8f62d5666dd9124be13877ed8038ebe2d09a4b41a8245a7232d4d6e
+REVIEWED ('cascade', 'weak') 224.04 17 of 55
+RUN replay_window.py ledger 1 four
+RUN family.py
+HORIZON 5 WITNESS_nm_s 816981587089 SCALAR_mm_s 833377
+CASCADE_PASS strict 2536 202880 1730122527596 5b3cbb6abdd2179a9c41102b3b3dd580350b97d6069af0ef4a6859a5ebaf6d61
+REVIEWED ('cascade', 'strict') 227.22 18 of 55
+TRACE a11 1734210 1960250 360e721219802db6aabac10ec558fe7a4ab59aee9adfce31d793538181e4e7a5
+RUN proof.py c13 1050
+TIMED_AFFINE_LOWER 5 832313
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+HISTORY_CROSSCHECK 5 rows 168 tighter_slabs 67 unchanged_endpoint_and_affine
+TIMED_TRACE_FLOORS 5 816989488714 817014633774 REJECTED 10
+r05 764872 -0.0010000006989335183 [[5, 817036]]
+TRACE_WIDTH_UPPER_NM_S 5 21366226
+POINT_DIAGNOSTIC r05 8960
+CLOCK_ALLOWANCE r05 1757689 37941 817012 31 True
+r05 764872 -0.0010000006989335183 [[5, 817036]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 5
+TRACE a12 1734117 2051326 b3b182641a33ef33b78717a4742a6ec1daca4c8bb292c72be086b9f5df088d9e
+RUN negative.py c13 1050
+HORIZON 5 WITNESS_nm_s 816981587089 SCALAR_mm_s 833377
+RUN power.py
+LOCAL_PASS c13 1050 1438 1730578 301737211
+RUN proof.py c14 1125
+TRACE a14 1734081 2021456 18ce6adf93d67d0dc99bab1dd278d223d7a0a9a3a24407a626e40d246d981353
+TIMED_AFFINE_LOWER 5 832313
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+HISTORY_CROSSCHECK 5 rows 168 tighter_slabs 96 unchanged_endpoint_and_affine
+REJECT inlet-radius-contact-calc
+REJECT inlet-radius-contact-verify
+REJECT inlet-moment-calc
+REJECT inlet-moment-verify
+REJECT inlet-tangent-calc
+REJECT inlet-tangent-verify
+REJECT inlet-slope-calc
+REJECT inlet-slope-verify
+REJECT inlet-support-calc
+REJECT inlet-support-verify
+RUN negative.py c14 1125
+ALT_CASCADE_PASS strict 2536 1730122527596
+REVIEWED ('cascade', 'alt-strict') 300.17 19 of 55
+RUN strict.py clearance-c01.zip ad9925e9dd2638b4efd1ee6f2442119644ba62d239687f456fff17e23ee8f390 1 ledger
+Archive clearance-c01.zip ad9925e9dd2638b4efd1ee6f2442119644ba62d239687f456fff17e23ee8f390 1797243412.3389118
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c01.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+accel/fast.h: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+best.json: OK
+build.sh: OK
+c01.csv: OK
+c01.dense: OK
+c01.negative: OK
+c01.net: OK
+c01.outside: OK
+c01.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+merge.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+reproduce.sh: OK
+results/c01.cells: OK
+results/c01.diagnose: OK
+results/c01.endcells: OK
+results/c01.endlog: OK
+results/c01.expected: OK
+results/c01.firstcells: OK
+results/c01.firstlog: OK
+results/c01.log: OK
+results/c01.seam: OK
+results/c01.sharp: OK
+results/c01.trace: OK
+results/c01.train: OK
+results/compiler-env.txt: OK
+results/fast-check.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/training-env.txt: OK
+sharp.cpp: OK
+test_fast.cpp: OK
+trace.cpp: OK
+trace_replay.py: OK
+validate_improved.py: OK
+zero.net: OK
+TRACE a18 1734043 2184710 4cea8633b6ec1684fcc7e3d3b946e6bc56ad9e6ae712c61f92058d60521a164d
+LOCALIZED_SUPPORT 5 96 improved 96 unchanged face
+TIMED_TRACE_FLOORS 5 816985883207 817011028337 REJECTED 10
+p05 1093338 -0.0010000003773671605 [[5, 817024]]
+TRACE_WIDTH_UPPER_NM_S 5 12971663
+POINT_DIAGNOSTIC p05 8960
+CLOCK_ALLOWANCE p05 1757640 38506 817000 25 True
+p05 1093338 -0.0010000003773671605 [[5, 817024]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+RUN bounds.py c15 246 1729943 917 4451
+REJECT exit-B
+NEG4_PASS 5
+LOCAL_PASS c14 1125 1422 1730560 301698897
+RUN proof.py c15 298
+Guard constants verified 1.000003 1.8161288772283146 0.0008
+TRACE a19 1734038 2265308 a8d270f4235093472c6e1fca41e071d00e26648aedafbb0ee64bb9e3975868f3
+Independent Bernstein check passed for 4096 pieces
+HORIZON 8 WITNESS_nm_s 907578521556 SCALAR_mm_s 931350
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.72098754710065727 0.72098913340536885
+Perturbed candidate rejected WITNESS 7 14 1 -0.24362278593315212 0.2487439076967024 0.075263362725625865 0.0066135677205445553 0.0066143618924114911
+TIMED_AFFINE_LOWER 8 929699
+RUN negative.py c15 298
+f080 64 -0.01763388309618246 [[8, 933199]]
+af08b 250 -0.0010072027645781475 [[8, 929827]]
+f081 3754 -0.0010213481332848268 [[8, 917627]]
+f082 232718 -0.0010000016188228158 [[8, 907888]]
+f083 487618 -0.001000004158724092 [[8, 907830]]
+POINT_DIAGNOSTIC f083 8960
+f083 487618 -0.001000004158724092 [[8, 907830]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 8
+TRACE a20 1733911 2394896 3cac98b8515d9bd6861a97a35462491850fe56add3a309be835366c4af4df58d
+HORIZON 8 WITNESS_nm_s 907578521556 SCALAR_mm_s 931350
+LOCAL_PASS c15 298 1288 1730068 302121364
+RUN proof.py c16 257
+COUNT_CONTROLS c01 5
+LEDGER_ONLY c01 4023498 1731387
+zero r0 299626504ea2f937e4ffacfd65e6bb2813c0d62696c2c150a2e17df6e09641d8 1735461 609244 640 144 0
+TIMED_AFFINE_LOWER 8 929699
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+RUN negative.py c16 257
+shell 1735460572068 1735460572069 1735461
+HISTORY_CROSSCHECK 8 rows 168 tighter_slabs 68 unchanged_endpoint_and_affine
+TRACE a21 1733895 2522084 b598793e6886e63fae8ec34e778c69c6a1cd855817f9b5fa897d6f0db3dbeea1
+TIMED_TRACE_FLOORS 8 907608495540 907646758604 REJECTED 10
+r08 884796 -0.0010000005900467743 [[8, 907678]]
+TRACE_WIDTH_UPPER_NM_S 8 31241396
+POINT_DIAGNOSTIC r08 8960
+CLOCK_ALLOWANCE r08 1774474 63278 907643 29 True
+r08 884796 -0.0010000005900467743 [[8, 907678]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 8
+{
+  "id": "c01",
+  "sha256": "84ecbf4f2d85042b0ebf833f59ab9717e153042791ea431db44e89c0b6444de4",
+  "strip_boxes": 2384,
+  "lower_V": 3.009087858806098,
+  "lower_A": 2.6539390635250877,
+  "lower_B": 2.857214253954103,
+  "upper_derivative": 1.002001696963691,
+  "upper_cost": 0.0009999976935697638,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1731269398812,
+  "trace_hi_nm_s": 1731269398813,
+  "ceiling_mm_s": 1731270,
+  "gap_um_s": 1494615,
+  "integer_shell": [
+    1731269398812,
+    1731269398813,
+    142
+  ],
+  "integer_physical": [
+    1731268880050,
+    1731268880051,
+    140
+  ],
+  "premise_sha256": "dcb08068a44055e94a0abf8b1f5027b1cc9d15741eee4dfba05447f36bbe3758",
+  "strict_boxes": 4023498,
+  "strict_ceiling_mm_s": 1731387,
+  "total_differential_boxes": 4025882
+}
+Independent Bernstein check passed for 4096 pieces
+b04 WITNESS 17 6 1 0.76104532333922581 -0.30036727670892116 0.33759811710518717 -0.00090620923522166663 -0.00090461998121327269
+b06 WITNESS 17 5 1 0.72214034946023409 1 0.33527495482945313 -0.00097760991551165688 -0.00097611361884553105
+b09 WITNESS 17 7 1 0.63824798208631983 -0.47457442131733252 0.34167894322967007 -0.00071393675079534091 -0.0007118135174124518
+b02 WITNESS 17 8 1 0.99999999999999734 -0.35396678926721403 0.36139990216355361 0.00023064637988667869 0.00023438734439551467
+negative controls passed
+c01 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c01 ad9925e9dd2638b4efd1ee6f2442119644ba62d239687f456fff17e23ee8f390 1797243478.88528
+RUN point_check.py c01
+RUN negative.py c15
+FRONTIER_PASS c15 246 1729943 917 4451 485496590
+RUN bounds.py c16 247 1729903 920 4451
+LOCAL_PASS c16 257 1184 1730029 302142309
+RUN proof.py c17 264
+POINT_CROSSCHECK c01 1441 4
+REVIEWED ('strict', 'c01') 71.77 20 of 55
+RUN strict.py clearance-c02.zip 52edd2e5408f7bd7f603c9aee940fd0d1e59889701edf22b0dc187cc3ab3fcb1 1 ledger
+Archive clearance-c02.zip 52edd2e5408f7bd7f603c9aee940fd0d1e59889701edf22b0dc187cc3ab3fcb1 1797243484.1072152
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c02.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+accel/fast.h: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+best.json: OK
+build.sh: OK
+c02.csv: OK
+c02.dense: OK
+c02.negative: OK
+c02.net: OK
+c02.outside: OK
+c02.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+reproduce.sh: OK
+results/c02.cells: OK
+results/c02.diagnose: OK
+results/c02.expected: OK
+results/c02.log: OK
+results/c02.roots: OK
+results/c02.sharp: OK
+results/c02.trace: OK
+results/c02.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/training-env.txt: OK
+sharp.cpp: OK
+test_fast.cpp: OK
+trace.cpp: OK
+trace_replay.py: OK
+validate_improved.py: OK
+zero.net: OK
+HORIZON 8 WITNESS_nm_s 907578521556 SCALAR_mm_s 931350
+TRACE a22 1733885 2637374 75c000b0bf79b07d2b4a00bea40dad52d2e4f98adebaae87ab3f6caab82c1df6
+RUN negative.py c17 264
+TIMED_AFFINE_LOWER 8 929699
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+TRACE b08 1d53776eb406f2f48282d8ea1ac04df09ac54abe6934dcd3ff17fd0005184c2c 1733795415501 1733795415502 1733796
+HISTORY_CROSSCHECK 8 rows 168 tighter_slabs 96 unchanged_endpoint_and_affine
+Guard constants verified 1.000003 1.8161288772283146 0.0008
+REJECT inlet-radius-contact-calc
+REJECT inlet-radius-contact-verify
+REJECT inlet-moment-calc
+REJECT inlet-moment-verify
+REJECT inlet-tangent-calc
+REJECT inlet-tangent-verify
+REJECT inlet-slope-calc
+REJECT inlet-slope-verify
+REJECT inlet-support-calc
+REJECT inlet-support-verify
+TRACE a23 1733878 2669004 2cb7bcb7680e5ecbcade50454ef60201909d778ea697c644303619be88055782
+Independent Bernstein check passed for 4096 pieces
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.45464388525158039 0.45464543460021023
+Perturbed candidate rejected WITNESS 5 10 1 -0.60155860327810984 -0.52425730143632798 0.10737325293940161 0.020517984260879363 0.020518776453762655
+LOCAL_PASS c17 264 1182 1730035 302138733
+RUN proof.py c18 226
+JOINS_PASS 25218816
+REVIEWED ('cascade', 'init') 1127.75 21 of 55
+RUN strict.py clearance-c03.zip e4ab8a3c53155c37a71192e97dc51a840fb5edb5b61b082cecf403dcae18c965 1 ledger
+Archive clearance-c03.zip e4ab8a3c53155c37a71192e97dc51a840fb5edb5b61b082cecf403dcae18c965 1797243512.3603992
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c03.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+best.json: OK
+build.sh: OK
+c03.csv: OK
+c03.dense: OK
+c03.negative: OK
+c03.net: OK
+c03.outside: OK
+c03.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+reproduce.sh: OK
+results/c03.cells: OK
+results/c03.diagnose: OK
+results/c03.expected: OK
+results/c03.log: OK
+results/c03.normal: OK
+results/c03.roots: OK
+results/c03.seam: OK
+results/c03.sharp: OK
+results/c03.trace: OK
+results/c03.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/stress.log: OK
+results/training-env.txt: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+trace.cpp: OK
+trace_replay.py: OK
+validate_improved.py: OK
+zero.net: OK
+LOCALIZED_SUPPORT 8 96 improved 96 unchanged face
+TIMED_TRACE_FLOORS 8 907583626057 907621889809 REJECTED 10
+p08 1308440 -0.0010000001431046746 [[8, 907643]]
+TRACE_WIDTH_UPPER_NM_S 8 21110191
+POINT_DIAGNOSTIC p08 8960
+CLOCK_ALLOWANCE p08 1774426 63325 907608 29 True
+p08 1308440 -0.0010000001431046746 [[8, 907643]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 8
+TRACE b07 d3f3490ead01c4f1fa18291fe1e0b8af7cf4deb5120bedf019b520a4782ab4cb 1733801839696 1733801839697 1733802
+RUN negative.py c18 226
+TRACE a24 1733874 2659656 7cd5b23f3f62b77930652a3981e76ad73f6d3bf13d0ac41b7e3202d16f729bb0
+HORIZON 10 WITNESS_nm_s 966197060574 SCALAR_mm_s 994352
+COUNT_CONTROLS c02 5
+LEDGER_ONLY c02 2375646 1731596
+Kinetic guard constants verified 1.000003 1.8098788772283145 0.0008
+TIMED_AFFINE_LOWER 10 992295
+m00 64 -0.004340502668225754 [[10, 996085]]
+af12 356 -0.0010333724872881814 [[10, 992468]]
+m01 12740 -0.0010014976474047744 [[10, 972185]]
+m02 51050 -0.0010000784843151582 [[10, 967739]]
+m03 204886 -0.001000017084984473 [[10, 966717]]
+m04 370216 -0.0010000008214538377 [[10, 966571]]
+m05 850988 -0.0010000008218704953 [[10, 966515]]
+POINT_DIAGNOSTIC m05 8960
+RUN negative.py c16
+m05 850988 -0.0010000008218704953 [[10, 966515]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT full-transfer
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 10
+Independent Bernstein check passed for 4096 pieces
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.54714098838896774 0.54714254992346323
+Perturbed candidate rejected WITNESS 5 10 1 -0.36952877806676165 -0.36182856407628072 0.1040567392272507 0.020519901465418044 0.020520694046083587
+FRONTIER_PASS c16 247 1729903 920 4451 432143590
+RUN bounds.py c17 249 1729907 918 4451
+LOCAL_PASS c18 226 1076 1730001 302158145
+RUN proof.py c21 231
+TRACE b05 3f8b2f90c2853a6ecf103f1fe5ee803c0b86d3cd220534340b380ca3d3be2cfb 1733805547504 1733805547505 1733806
+TRACE a25 1733864 2665794 89f9bbe7d4ed33eaf474b57127eb8dd93873e1d0c3407881e55e9dac82844f17
+{
+  "id": "c02",
+  "sha256": "52249d2bd38b71f8089d2fc700892bac2b4ea841697419f80b2896b565773c95",
+  "strip_boxes": 2352,
+  "lower_V": 3.0244851137913917,
+  "lower_A": 2.671492300379144,
+  "lower_B": 2.9051200261646226,
+  "upper_derivative": 1.002002836694531,
+  "upper_cost": 0.0009999988310211423,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1731477954909,
+  "trace_hi_nm_s": 1731477954910,
+  "ceiling_mm_s": 1731478,
+  "gap_um_s": 1702615,
+  "integer_shell": [
+    1731477954909,
+    1731477954910,
+    144
+  ],
+  "integer_physical": [
+    1731477436518,
+    1731477436519,
+    148
+  ],
+  "premise_sha256": "db8979f283fde88b2c1a6acce535818a2e995641007f342b1d265e662750302e",
+  "strict_boxes": 2375646,
+  "strict_ceiling_mm_s": 1731596,
+  "total_differential_boxes": 2377998
+}
+HORIZON 10 WITNESS_nm_s 966197060574 SCALAR_mm_s 994352
+c02 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c02 52edd2e5408f7bd7f603c9aee940fd0d1e59889701edf22b0dc187cc3ab3fcb1 1797243549.815381
+RUN point_check.py c02
+RUN negative.py c21 231
+POINT_CROSSCHECK c02 1441 4
+REVIEWED ('strict', 'c02') 70.57 22 of 55
+RUN strict.py clearance-c04.zip e9a3d20b37cb5f396193cd08fb606716ba6539e62f4322baa281c69475a5f9ed 1 ledger
+Archive clearance-c04.zip e9a3d20b37cb5f396193cd08fb606716ba6539e62f4322baa281c69475a5f9ed 1797243554.6590285
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c04.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+best.json: OK
+build.sh: OK
+c04.csv: OK
+c04.dense: OK
+c04.negative: OK
+c04.net: OK
+c04.outside: OK
+c04.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+reproduce.sh: OK
+results/c04.cells: OK
+results/c04.diagnose: OK
+results/c04.expected: OK
+results/c04.log: OK
+results/c04.normal: OK
+results/c04.roots: OK
+results/c04.seam: OK
+results/c04.sharp: OK
+results/c04.trace: OK
+results/c04.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/stress.log: OK
+results/training-env.txt: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+trace.cpp: OK
+trace_replay.py: OK
+validate_improved.py: OK
+zero.net: OK
+TIMED_AFFINE_LOWER 10 992295
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+COUNT_CONTROLS c03 5
+LEDGER_ONLY c03 2716002 1730991
+HISTORY_CROSSCHECK 10 rows 168 tighter_slabs 83 unchanged_endpoint_and_affine
+TIMED_TRACE_FLOORS 10 966266644709 966313184491 REJECTED 10
+r10 1130280 -0.0010000001910642905 [[10, 966334]]
+TRACE_WIDTH_UPPER_NM_S 10 20815509
+POINT_DIAGNOSTIC r10 8960
+CLOCK_ALLOWANCE r10 1788766 80144 966293 31 True
+r10 1130280 -0.0010000001910642905 [[10, 966334]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT full-transfer
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 10
+TRACE a26 1733865 2796474 b436438089c4e6abdd0155276479227efabaf276bf991ce33896d1b01d912a49
+TRACE b03 7d7b95c7d3771d910182f0835a0b36b4f63c01fd2679faa5381af242933fbabf 1733810641410 1733810641411 1733811
+LOCAL_PASS c21 231 1090 1730005 302155591
+RUN proof.py c22 216
+{
+  "id": "c03",
+  "sha256": "058c801b5060609cb40a19b6a707861d39f97291db852bc4baade260dcb42933",
+  "strip_boxes": 2290,
+  "lower_V": 3.027474579711738,
+  "lower_A": 2.6742451915809724,
+  "lower_B": 2.8983552606258414,
+  "upper_derivative": 1.0019931405738614,
+  "upper_cost": 0.000999989154292714,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730872723408,
+  "trace_hi_nm_s": 1730872723409,
+  "ceiling_mm_s": 1730873,
+  "gap_um_s": 1097615,
+  "integer_shell": [
+    1730872723408,
+    1730872723409,
+    164
+  ],
+  "integer_physical": [
+    1730872204870,
+    1730872204871,
+    148
+  ],
+  "premise_sha256": "eac9205f5bf2abcb997a6dfd143de90b3e3226b593bbb2f5e6771725165fc0b4",
+  "strict_boxes": 2716002,
+  "strict_ceiling_mm_s": 1730991,
+  "total_differential_boxes": 2718292
+}
+HORIZON 10 WITNESS_nm_s 966197060574 SCALAR_mm_s 994352
+Kinetic guard constants verified 1.000003 1.8098788772283145 0.0008
+c03 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c03 e4ab8a3c53155c37a71192e97dc51a840fb5edb5b61b082cecf403dcae18c965 1797243578.2052279
+RUN point_check.py c03
+Independent Bernstein check passed for 4096 pieces
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.47904207464859194 0.47904362610397211
+Perturbed candidate rejected WITNESS 5 13 2 0.20942004251246038 0.12754138819161165 1 0.010190198844767018 0.010190926106171894
+RUN negative.py c22 216
+TRACE a28 1733844 3101962 9883cbd6d3bc2dd4b70f05f2f29ee89b4794820659fb5953b741ddc332b481b6
+POINT_CROSSCHECK c03 1441 4
+REVIEWED ('strict', 'c03') 70.67 23 of 55
+RUN strict.py clearance-c05.zip 9dd599fcfc4fd5e01c99e3d3999d38b254fe7528fcc106f3b6c0f705652689f7 1 ledger
+Archive clearance-c05.zip 9dd599fcfc4fd5e01c99e3d3999d38b254fe7528fcc106f3b6c0f705652689f7 1797243583.047763
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c05.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c05.csv: OK
+c05.dense: OK
+c05.negative: OK
+c05.net: OK
+c05.outside: OK
+c05.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c05.cells: OK
+results/c05.collection: OK
+results/c05.diagnose: OK
+results/c05.expected: OK
+results/c05.independent: OK
+results/c05.log: OK
+results/c05.normal: OK
+results/c05.roots: OK
+results/c05.seam: OK
+results/c05.sharp: OK
+results/c05.trace: OK
+results/c05.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+TIMED_AFFINE_LOWER 10 992295
+TRACE b01 a3ef7fb2ae8f68db060e541d2a5cc8957a6cd43a495d0a2dd183631ee3717913 1733822019945 1733822019946 1733823
+PLAIN12_LEDGER_PASS e697e9b5549092d9c7d35720bfce73b7d5a6f942e262cb046423e10ecb643c54
+RUN recheck_b10.py width12.zip rawtrial 1 ledger
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+RUN negative.py c17
+HISTORY_CROSSCHECK 10 rows 168 tighter_slabs 96 unchanged_endpoint_and_affine
+FRONTIER_PASS c17 249 1729907 918 4451 445045590
+RUN bounds.py c18 246 1729873 926 4451
+REJECT inlet-radius-contact-calc
+REJECT inlet-radius-contact-verify
+REJECT inlet-moment-calc
+REJECT inlet-moment-verify
+REJECT inlet-tangent-calc
+REJECT inlet-tangent-verify
+REJECT inlet-slope-calc
+REJECT inlet-slope-verify
+REJECT inlet-support-calc
+REJECT inlet-support-verify
+LOCAL_PASS c22 216 1072 1729991 302163253
+REVIEWED ('localgain', None) 241.68 24 of 55
+RUN strict.py clearance-c06.zip e6a96547fd1f22e56a6652551c3e8634dcb637abed641992e1b1cb2903491812 1 ledger
+Archive clearance-c06.zip e6a96547fd1f22e56a6652551c3e8634dcb637abed641992e1b1cb2903491812 1797243595.9047995
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c06.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c06.csv: OK
+c06.dense: OK
+c06.negative: OK
+c06.net: OK
+c06.outside: OK
+c06.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c06.cells: OK
+results/c06.collection: OK
+results/c06.diagnose: OK
+results/c06.expected: OK
+results/c06.independent: OK
+results/c06.log: OK
+results/c06.normal: OK
+results/c06.roots: OK
+results/c06.seam: OK
+results/c06.sharp: OK
+results/c06.trace: OK
+results/c06.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+LOCALIZED_SUPPORT 10 96 improved 96 unchanged face
+TRACE a29 1733836 3388078 d66afabf11d1a0d9f5983ce6281f287789349ac4629a98f47bdc78a200f99da7
+TIMED_TRACE_FLOORS 10 966202616845 966249158767 REJECTED 10
+p10 1836440 -0.0010000000138670367 [[10, 966266]]
+TRACE_WIDTH_UPPER_NM_S 10 16841233
+POINT_DIAGNOSTIC p10 8960
+CLOCK_ALLOWANCE p10 1788757 80217 966224 31 True
+p10 1836440 -0.0010000000138670367 [[10, 966266]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT full-transfer
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+COUNT_CONTROLS c04 5
+LEDGER_ONLY c04 2792174 1731078
+REJECT exit-B
+NEG4_PASS 10
+Exact Bernstein and negative controls passed
+Angular bound constants 1.000003 1.8087538772283147 0.0008
+Independent Bernstein check passed for 4096 pieces
+HORIZON 12 WITNESS_nm_s 1023749548640 SCALAR_mm_s 1056353
+Exact Bernstein and negative controls passed
+Angular bound constants 1.000003 1.8087538772283147 0.0008
+TIMED_AFFINE_LOWER 12 1053862
+f120 76 -0.0017089505717176288 [[12, 1057984]]
+af12b 514 -0.001014962440675577 [[12, 1054103]]
+f121 12176 -0.0010000856342384165 [[12, 1038740]]
+f122 299992 -0.0010000024734662034 [[12, 1024437]]
+TRACE a30 1733826 3966940 5f66da6f0232e6ee0430ce96db02855de8a72949c266067035adfd6185db0dfe
+PLAIN8_PASS ledger 23 0
+REVIEWED ('plain8', None) 444.22 25 of 55
+RUN strict.py clearance-c07.zip a37eac36e9347e93aae7e732d195b4a396e63be7e0cadb96aac69ff4edb749f5 1 ledger
+f123 575224 -0.001000003964708045 [[12, 1024359]]
+Archive clearance-c07.zip a37eac36e9347e93aae7e732d195b4a396e63be7e0cadb96aac69ff4edb749f5 1797243618.776531
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c07.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+{
+  "id": "c04",
+  "sha256": "6daf0c0fdbe7ec99f31a98401d823241f0a5a7e4eb8e951e7a18e82802b60159",
+  "strip_boxes": 2338,
+  "lower_V": 3.026918874278673,
+  "lower_A": 2.6738632635135695,
+  "lower_B": 2.895426667833899,
+  "upper_derivative": 1.0020019390224484,
+  "upper_cost": 0.0009999979351444038,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730960238450,
+  "trace_hi_nm_s": 1730960238451,
+  "ceiling_mm_s": 1730961,
+  "gap_um_s": 1185615,
+  "integer_shell": [
+    1730960238450,
+    1730960238451,
+    156
+  ],
+  "integer_physical": [
+    1730959720042,
+    1730959720043,
+    144
+  ],
+  "premise_sha256": "f41ab0de742db2fa6621fd837d9600f3c2d05b2e3b317ca696fab699da77288e",
+  "strict_boxes": 2792174,
+  "strict_ceiling_mm_s": 1731078,
+  "total_differential_boxes": 2794512
+}
+f124 989540 -0.0010000000918360407 [[12, 1024344]]
+ANGULAR.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c07.csv: OK
+c07.dense: OK
+c07.negative: OK
+c07.net: OK
+c07.outside: OK
+c07.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+explore.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c07.cells: OK
+results/c07.collection: OK
+results/c07.diagnose: OK
+results/c07.expected: OK
+results/c07.independent: OK
+results/c07.log: OK
+results/c07.normal: OK
+results/c07.roots: OK
+results/c07.seam: OK
+results/c07.sharp: OK
+results/c07.trace: OK
+results/c07.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+POINT_DIAGNOSTIC f124 8960
+f124 989540 -0.0010000000918360407 [[12, 1024344]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 12
+Independent Bernstein check passed for 4096 pieces
+c04 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c04 e9a3d20b37cb5f396193cd08fb606716ba6539e62f4322baa281c69475a5f9ed 1797243624.5522249
+RUN point_check.py c04
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c05 {"dominated": 15162, "elapsed_s": 1191.61, "leaves": 1224625, "nodes": 2447810, "rejected_mutations": 10, "roots": 1440}
+c05 physical_nm_s 1730846449670 1730846449671 76 shell_nm_s 1730846968230 1730846968231 78
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.54322847095572691 0.54323003179847085
+Perturbed candidate rejected WITNESS 7 15 1 0.42530371330582861 -0.46666796236483987 0.079777107915319695 0.0053146363045146749 0.0053154299873652278
+POINT_CROSSCHECK c04 1441 4
+REVIEWED ('strict', 'c04') 74.73 26 of 55
+RUN strict.py clearance-c08.zip 03bf284125960cb4671635fd98840f5de4b9d8002f0fb2aea433eb9c6dbb0682 1 ledger
+Archive clearance-c08.zip 03bf284125960cb4671635fd98840f5de4b9d8002f0fb2aea433eb9c6dbb0682 1797243629.4016137
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c08.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c08.csv: OK
+c08.dense: OK
+c08.negative: OK
+c08.net: OK
+c08.outside: OK
+c08.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c08.cells: OK
+results/c08.collection: OK
+results/c08.diagnose: OK
+results/c08.expected: OK
+results/c08.independent: OK
+results/c08.log: OK
+results/c08.normal: OK
+results/c08.roots: OK
+results/c08.seam: OK
+results/c08.sharp: OK
+results/c08.trace: OK
+results/c08.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+HORIZON 12 WITNESS_nm_s 1023749548640 SCALAR_mm_s 1056353
+RUN negative.py c18
+TIMED_AFFINE_LOWER 12 1053862
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c06 {"dominated": 20610, "elapsed_s": 878.63, "leaves": 1697710, "nodes": 3393980, "rejected_mutations": 10, "roots": 1440}
+FRONTIER_PASS c18 246 1729873 926 4451 375437590
+RUN bounds.py c21 250 1729874 923 4451
+HISTORY_CROSSCHECK 12 rows 44 tighter_slabs 28 unchanged_endpoint_and_affine
+c06 physical_nm_s 1731085343156 1731085343157 70 shell_nm_s 1731085861758 1731085861759 116
+g12 1101242 -0.0010000000576317633 [[12, 1024291]]
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.78654851398357017 0.78655010872516762
+Perturbed candidate rejected WITNESS 8 16 1 1 0.66361598042555681 0.069012749627128916 0.0017720279393356186 0.0017728221982040715
+POINT_DIAGNOSTIC g12 8960
+g12 1101242 -0.0010000000576317633 [[12, 1024291]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+Exact Bernstein and negative controls passed
+REJECT exit-B
+NEG4_PASS 12
+Coupled comparison 1.000003 1.8044153772283147 0.0008
+Independent Bernstein check passed for 4096 pieces
+B10_LEDGER 4e2b4db29004175d052fdc5791df4a89f0e1f6f2214c1d7fa07f716aea7f86fe 11615884
+REVIEWED ('plain12', None) 367.8 27 of 55
+RUN strict.py clearance-c09.zip b2ae47c4b72ee0499201e08ec92396cc9a54ce0b813b6267b88ce5f51ec763f4 1 ledger
+Archive clearance-c09.zip b2ae47c4b72ee0499201e08ec92396cc9a54ce0b813b6267b88ce5f51ec763f4 1797243648.449771
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c09.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c09.csv: OK
+c09.dense: OK
+c09.negative: OK
+c09.net: OK
+c09.outside: OK
+c09.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c09.cells: OK
+results/c09.collection: OK
+results/c09.diagnose: OK
+results/c09.expected: OK
+results/c09.independent: OK
+results/c09.log: OK
+results/c09.normal: OK
+results/c09.roots: OK
+results/c09.seam: OK
+results/c09.sharp: OK
+results/c09.trace: OK
+results/c09.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+COUNT_CONTROLS c05 5
+LEDGER_ONLY c05 2447810 1730847
+Exact Bernstein and negative controls passed
+HORIZON 12 WITNESS_nm_s 1023749548640 SCALAR_mm_s 1056353
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Independent Bernstein check passed for 4096 pieces
+TIMED_AFFINE_LOWER 12 1053862
+COUNT_CONTROLS c06 5
+LEDGER_ONLY c06 3393980 1731086
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c07 {"dominated": 17025, "elapsed_s": 608.93, "leaves": 1172881, "nodes": 2344322, "rejected_mutations": 10, "roots": 1440}
+HISTORY_CROSSCHECK 12 rows 168 tighter_slabs 73 unchanged_endpoint_and_affine
+TIMED_TRACE_FLOORS 12 1023901884113 1023956424048 REJECTED 10
+r12 982754 -0.0010000009788494312 [[12, 1024020]]
+TRACE_WIDTH_UPPER_NM_S 12 63575952
+c07 physical_nm_s 1730774110880 1730774110881 90 shell_nm_s 1730775028969 1730775028970 132
+{
+  "id": "c05",
+  "sha256": "38b3d4852ac13faaeff90e1f47bbdaeca5e2ee63e47b0062584f23cac59a221e",
+  "strip_boxes": 2268,
+  "lower_V": 3.0309237611973745,
+  "lower_A": 2.67793302484972,
+  "lower_B": 2.907542730674571,
+  "upper_derivative": 1.0019937765084985,
+  "upper_cost": 0.0009999897889554818,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730768489844,
+  "trace_hi_nm_s": 1730768489845,
+  "ceiling_mm_s": 1730769,
+  "gap_um_s": 993615,
+  "integer_shell": [
+    1730768489844,
+    1730768489845,
+    190
+  ],
+  "integer_physical": [
+    1730767572215,
+    1730767572216,
+    150
+  ],
+  "premise_sha256": "f144194b43b6c5a017e6d3c32fbe3a07e192daec001ac06f61269f299f6367f8",
+  "strict_boxes": 2447810,
+  "strict_ceiling_mm_s": 1730847,
+  "total_differential_boxes": 2450078
+}
+POINT_DIAGNOSTIC r12 8960
+CLOCK_ALLOWANCE r12 1799458 97876 1023973 27 True
+r12 982754 -0.0010000009788494312 [[12, 1024020]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+Without the analytic comparison: STATE 1 0.54566413764085198 0.54566569880085414
+Perturbed candidate rejected WITNESS 6 13 1 0.078480938950920009 0.076964184539922709 0.065168514788253945 0.0099605853501802954 0.00996138047782269
+REJECT exit-B
+NEG4_PASS 12
+c05 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c05 9dd599fcfc4fd5e01c99e3d3999d38b254fe7528fcc106f3b6c0f705652689f7 1797243672.6410728
+RUN point_check.py c05
+Exact Bernstein and negative controls passed
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+POINT_CROSSCHECK c05 1441 4
+REVIEWED ('strict', 'c05') 94.5 28 of 55
+RUN strict.py clearance-c10.zip 8b4db978f0695f9f68e94ce11f9dffa9ed4e3e9527d57c942cdf6ff9ed0178bf 1 ledger
+Archive clearance-c10.zip 8b4db978f0695f9f68e94ce11f9dffa9ed4e3e9527d57c942cdf6ff9ed0178bf 1797243677.5459337
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c10.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+Independent rational tanh tests 80 interval tests 4096
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c08 {"dominated": 18745, "elapsed_s": 725.34, "leaves": 1391870, "nodes": 2782300, "rejected_mutations": 10, "roots": 1440}
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c10.csv: OK
+c10.dense: OK
+c10.negative: OK
+c10.net: OK
+c10.outside: OK
+c10.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c10.cells: OK
+results/c10.collection: OK
+results/c10.diagnose: OK
+results/c10.expected: OK
+results/c10.independent: OK
+results/c10.log: OK
+results/c10.normal: OK
+results/c10.roots: OK
+results/c10.seam: OK
+results/c10.sharp: OK
+results/c10.trace: OK
+results/c10.train: OK
+results/candidates.jsonl: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/selection.json: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+search_shape.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+c08 physical_nm_s 1730715814474 1730715814475 70 shell_nm_s 1730716333006 1730716333007 74
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+{
+  "id": "c06",
+  "sha256": "626b9a58fb7b59a00c85aeea91fb67f32a7947926ed78310fb8ccd61ab68c5b6",
+  "strip_boxes": 2396,
+  "lower_V": 3.0085509391060903,
+  "lower_A": 2.653241964044661,
+  "lower_B": 2.8574832609326695,
+  "upper_derivative": 1.0019929312713687,
+  "upper_cost": 0.0009999889454088261,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730968407456,
+  "trace_hi_nm_s": 1730968407457,
+  "ceiling_mm_s": 1730969,
+  "gap_um_s": 1193615,
+  "integer_shell": [
+    1730968407456,
+    1730968407457,
+    144
+  ],
+  "integer_physical": [
+    1730967888833,
+    1730967888834,
+    136
+  ],
+  "premise_sha256": "c67196172b4689400eee639a359de220d2b56ebe8b837eee18d1248f40a74f98",
+  "strict_boxes": 3393980,
+  "strict_ceiling_mm_s": 1731086,
+  "total_differential_boxes": 3396376
+}
+HORIZON 12 WITNESS_nm_s 1023749548640 SCALAR_mm_s 1056353
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.59996089400934061 0.59996246237420259
+Perturbed candidate rejected WITNESS 5 10 2 0.52465675137582979 0.86748303859737863 1 0.019414490041340215 0.019415218288340252
+Independent Bernstein check passed for 4096 pieces
+c06 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c06 e6a96547fd1f22e56a6652551c3e8634dcb637abed641992e1b1cb2903491812 1797243684.3777232
+RUN point_check.py c06
+RUN negative.py c21
+TIMED_AFFINE_LOWER 12 1053862
+POINT_CROSSCHECK c06 1441 4
+REVIEWED ('strict', 'c06') 94.03 29 of 55
+RUN strict.py clearance-c11.zip d38bff4af4910fadccaf456357870687cc125b61eceab4f8abd1f1e3158c4504 1 ledger
+Archive clearance-c11.zip d38bff4af4910fadccaf456357870687cc125b61eceab4f8abd1f1e3158c4504 1797243689.9397163
+FRONTIER_PASS c21 250 1729874 923 4451 389790590
+RUN bounds.py c22 249 1729860 924 4451
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c11.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+REJECT wrong-gain
+REJECT FLINT-wrong-gain
+REJECT infeasible-atom
+REJECT FLINT-infeasible-atom
+REJECT negative-gain
+REJECT FLINT-negative-gain
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c11.csv: OK
+c11.dense: OK
+c11.negative: OK
+c11.net: OK
+c11.outside: OK
+c11.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c11.cells: OK
+results/c11.collection: OK
+results/c11.diagnose: OK
+results/c11.expected: OK
+results/c11.independent: OK
+results/c11.log: OK
+results/c11.normal: OK
+results/c11.roots: OK
+results/c11.seam: OK
+results/c11.sharp: OK
+results/c11.trace: OK
+results/c11.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+COUNT_CONTROLS c07 5
+LEDGER_ONLY c07 2344322 1730776
+HISTORY_CROSSCHECK 12 rows 168 tighter_slabs 96 unchanged_endpoint_and_affine
+REJECT inlet-radius-contact-calc
+REJECT inlet-radius-contact-verify
+REJECT inlet-moment-calc
+REJECT inlet-moment-verify
+REJECT inlet-tangent-calc
+REJECT inlet-tangent-verify
+REJECT inlet-slope-calc
+REJECT inlet-slope-verify
+REJECT inlet-support-calc
+REJECT inlet-support-verify
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c09 {"dominated": 21107, "elapsed_s": 797.22, "leaves": 1534172, "nodes": 3066904, "rejected_mutations": 10, "roots": 1440}
+c09 physical_nm_s 1730704318452 1730704318453 76 shell_nm_s 1730704837061 1730704837062 78
+LOCALIZED_SUPPORT 12 96 improved 96 unchanged face
+TIMED_TRACE_FLOORS 12 1023755741762 1023810287537 REJECTED 10
+p12 1155624 -0.0010000006324065462 [[12, 1023854]]
+TRACE_WIDTH_UPPER_NM_S 12 43712463
+POINT_DIAGNOSTIC p12 8960
+CLOCK_ALLOWANCE p12 1800585 98247 1023806 27 True
+p12 1155624 -0.0010000006324065462 [[12, 1023854]]
+REJECT dropped-root
+REJECT duplicated-root
+REJECT rate-at-threshold
+REJECT nan
+REJECT digest-mismatch
+REJECT ledger-closure
+REJECT negative-count
+REJECT short
+REJECT extra
+REJECT corrupt
+REJECT magnitude
+REJECT biased-graph
+REJECT wrong-slab-count
+REJECT bad-range
+REJECT wrong-terminal-time
+INCONCLUSIVE budget-stop
+REJECT invalid-support-0
+REJECT invalid-support-1
+REJECT invalid-support-2
+REJECT invalid-support-3
+REJECT invalid-support-4
+REJECT invalid-support-5
+REJECT clock-P
+REJECT clock-B
+REJECT duration-P
+REJECT duration-B
+REJECT join-P
+Exact Bernstein and negative controls passed
+REJECT join-B
+REJECT initial-P
+REJECT initial-B
+REJECT excess-force-P
+REJECT excess-force-B
+REJECT exit-P
+REJECT exit-B
+NEG4_PASS 12
+CLOSED 32 four-dimensional checks
+TIMED_PASS ledger
+REVIEWED ('four', None) 384.34 30 of 55
+RUN strict.py clearance-c12.zip 8490993e4f25a693f1ffc6ea6b661ca5af137a2a993a2c6e96df9761c89b3b95 1 ledger
+Archive clearance-c12.zip 8490993e4f25a693f1ffc6ea6b661ca5af137a2a993a2c6e96df9761c89b3b95 1797243705.6556094
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c12.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+best.json: OK
+build.sh: OK
+c12.csv: OK
+c12.dense: OK
+c12.negative: OK
+c12.net: OK
+c12.outside: OK
+c12.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c12.cells: OK
+results/c12.collection: OK
+results/c12.diagnose: OK
+results/c12.expected: OK
+results/c12.independent: OK
+results/c12.log: OK
+results/c12.normal: OK
+results/c12.roots: OK
+results/c12.seam: OK
+results/c12.sharp: OK
+results/c12.trace: OK
+results/c12.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/stress.log: OK
+results/training-env.txt: OK
+results/zero.log: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+{
+  "id": "c07",
+  "sha256": "28bf64a5c978bd78670e37e242cb6572388778965b15ecacaa4cf86e1752eed7",
+  "strip_boxes": 2262,
+  "lower_V": 3.0317262231241364,
+  "lower_A": 2.6793982964950036,
+  "lower_B": 2.905520363241523,
+  "upper_derivative": 1.001999047880713,
+  "upper_cost": 0.0009999950497849518,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730702716180,
+  "trace_hi_nm_s": 1730702716181,
+  "ceiling_mm_s": 1730703,
+  "gap_um_s": 927615,
+  "integer_shell": [
+    1730702716180,
+    1730702716181,
+    174
+  ],
+  "integer_physical": [
+    1730701797942,
+    1730701797943,
+    148
+  ],
+  "premise_sha256": "2fe563ab3c72ed1f25297fd9fa08788bb482d4f9a7ddd8f2184c037901d624f0",
+  "strict_boxes": 2344322,
+  "strict_ceiling_mm_s": 1730776,
+  "total_differential_boxes": 2346584
+}
+COUNT_CONTROLS c08 5
+LEDGER_ONLY c08 2782300 1730717
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Without the analytic comparison: STATE 1 0.59696810953036294 0.59696967769045983
+Perturbed candidate rejected WITNESS 5 10 1 0.84290897671137222 1 0.10058741219623549 0.019217689334743326 0.019218482706770512
+c07 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c07 a37eac36e9347e93aae7e732d195b4a396e63be7e0cadb96aac69ff4edb749f5 1797243713.4400642
+RUN point_check.py c07
+Exact Bernstein and negative controls passed
+Independent Bernstein check passed for 4096 pieces
+POINT_CROSSCHECK c07 1441 4
+REVIEWED ('strict', 'c07') 99.73 31 of 55
+RUN strict.py clearance-c13.zip dbf17709a15df15b2c8379ced76c1c4bf04c652f535ca640e520378797ec1d19 1 ledger
+Archive clearance-c13.zip dbf17709a15df15b2c8379ced76c1c4bf04c652f535ca640e520378797ec1d19 1797243718.3719897
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c13.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c13.csv: OK
+c13.dense: OK
+c13.negative: OK
+c13.net: OK
+c13.outside: OK
+c13.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c13.cells: OK
+results/c13.collection: OK
+results/c13.diagnose: OK
+results/c13.expected: OK
+results/c13.independent: OK
+results/c13.log: OK
+results/c13.normal: OK
+results/c13.roots: OK
+results/c13.seam: OK
+results/c13.sharp: OK
+results/c13.trace: OK
+results/c13.train: OK
+results/compiler-env.txt: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+{
+  "id": "c08",
+  "sha256": "c6d84834a9fa17f5eb9a140065cf88ff6e46d5cae12941ccf128cd38b31a7415",
+  "strip_boxes": 2284,
+  "lower_V": 3.0275113838025636,
+  "lower_A": 2.674028885724713,
+  "lower_B": 2.897469932055362,
+  "upper_derivative": 1.002002305660615,
+  "upper_cost": 0.0009999983010492942,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730598836855,
+  "trace_hi_nm_s": 1730598836856,
+  "ceiling_mm_s": 1730599,
+  "gap_um_s": 823615,
+  "integer_shell": [
+    1730598836855,
+    1730598836856,
+    160
+  ],
+  "integer_physical": [
+    1730598318302,
+    1730598318303,
+    144
+  ],
+  "premise_sha256": "dc879ba5bd0db28cd9ccf8507eb970cca7a6afea509e84d285ff7c9f40316519",
+  "strict_boxes": 2782300,
+  "strict_ceiling_mm_s": 1730717,
+  "total_differential_boxes": 2784584
+}
+Independent Bernstein check passed for 4096 pieces
+c08 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c08 03bf284125960cb4671635fd98840f5de4b9d8002f0fb2aea433eb9c6dbb0682 1797243729.7969503
+RUN point_check.py c08
+Exact Bernstein and negative controls passed
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c10 {"dominated": 21962, "elapsed_s": 1826.75, "leaves": 1435823, "nodes": 2870206, "rejected_mutations": 10, "roots": 1440}
+POINT_CROSSCHECK c08 1441 4
+REVIEWED ('strict', 'c08') 105.15 32 of 55
+RUN strict.py clearance-c14.zip fc974139004884b49c259010422abb4f1b52c9408395bdac303ecebbcac3ec40 1 ledger
+Archive clearance-c14.zip fc974139004884b49c259010422abb4f1b52c9408395bdac303ecebbcac3ec40 1797243734.5553944
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c14.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c14.csv: OK
+c14.dense: OK
+c14.negative: OK
+c14.net: OK
+c14.outside: OK
+c14.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c14.cells: OK
+results/c14.collection: OK
+results/c14.diagnose: OK
+results/c14.expected: OK
+results/c14.independent: OK
+results/c14.log: OK
+results/c14.normal: OK
+results/c14.roots: OK
+results/c14.seam: OK
+results/c14.sharp: OK
+results/c14.trace: OK
+results/c14.train: OK
+results/compiler-env.txt: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+c10 physical_nm_s 1730709683007 1730709683008 74 shell_nm_s 1730710201539 1730710201540 80
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+RUN negative.py c22
+FRONTIER_PASS c22 249 1729860 924 4451 371339590
+REVIEWED ('frontier', None) 397.89 33 of 55
+RUN strict.py clearance-c15.zip 2ccd2778001be3cb6a2c14e5fdf470f6c38ab8fd2f49c8809f37e7ea42e8668e 1 ledger
+Archive clearance-c15.zip 2ccd2778001be3cb6a2c14e5fdf470f6c38ab8fd2f49c8809f37e7ea42e8668e 1797243738.7246222
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c15.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c15.csv: OK
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+c15.dense: OK
+c15.negative: OK
+c15.net: OK
+c15.outside: OK
+c15.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c15.cells: OK
+results/c15.collection: OK
+results/c15.diagnose: OK
+results/c15.expected: OK
+results/c15.independent: OK
+results/c15.log: OK
+results/c15.normal: OK
+results/c15.roots: OK
+results/c15.seam: OK
+results/c15.sharp: OK
+results/c15.trace: OK
+results/c15.train: OK
+results/compiler-env.txt: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c11 {"dominated": 21258, "elapsed_s": 991.61, "leaves": 1707885, "nodes": 3414330, "rejected_mutations": 10, "roots": 1440}
+COUNT_CONTROLS c09 5
+LEDGER_ONLY c09 3066904 1730705
+Independent Bernstein check passed for 4096 pieces
+c11 physical_nm_s 1730699934150 1730699934151 72 shell_nm_s 1730700452764 1730700452765 78
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+Without the analytic comparison: STATE 1 0.59663297330750886 0.59663454144785177
+Perturbed candidate rejected WITNESS 5 10 1 -0.32249965079273057 -0.35400385936865397 0.098226437041357278 0.020573967036534135 0.020574760106049528
+{
+  "id": "c09",
+  "sha256": "772cd59b98ae20d245aa5b5183bd4ca98868159e2ea25524f6b58e029bba2b7f",
+  "strip_boxes": 2284,
+  "lower_V": 3.0274317631520784,
+  "lower_A": 2.6739994216099907,
+  "lower_B": 2.898017528029172,
+  "upper_derivative": 1.0019999147329344,
+  "upper_cost": 0.0009999959149034688,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730587367179,
+  "trace_hi_nm_s": 1730587367180,
+  "ceiling_mm_s": 1730588,
+  "gap_um_s": 812615,
+  "integer_shell": [
+    1730587367179,
+    1730587367180,
+    154
+  ],
+  "integer_physical": [
+    1730586848548,
+    1730586848549,
+    146
+  ],
+  "premise_sha256": "78a471bd22d97ca4bbf3e55f69cfcc8404c14be80133e449750abfece6946397",
+  "strict_boxes": 3066904,
+  "strict_ceiling_mm_s": 1730705,
+  "total_differential_boxes": 3069188
+}
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c12 {"dominated": 21384, "elapsed_s": 1953.71, "leaves": 1699812, "nodes": 3398184, "rejected_mutations": 10, "roots": 1440}
+c12 physical_nm_s 1730697173682 1730697173683 74 shell_nm_s 1730697692305 1730697692306 80
+c09 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c09 b2ae47c4b72ee0499201e08ec92396cc9a54ce0b813b6267b88ce5f51ec763f4 1797243760.3757727
+RUN point_check.py c09
+Without the analytic comparison: STATE 1 0.60125193515332587 0.60125350368531105
+Perturbed candidate rejected WITNESS 5 12 1 0.57513469225349034 -0.46445604595165235 0.091309228913168589 0.01492603663380887 0.014926829905431038
+POINT_CROSSCHECK c09 1441 4
+REVIEWED ('strict', 'c09') 116.84 34 of 55
+RUN strict.py clearance-c16.zip a6588a86e16b82fd9fe5f5f1dab704b1340c7043e31ed1a0dab63e6c17a6a119 1 ledger
+Archive clearance-c16.zip a6588a86e16b82fd9fe5f5f1dab704b1340c7043e31ed1a0dab63e6c17a6a119 1797243765.2775183
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c16.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c16.csv: OK
+c16.dense: OK
+c16.negative: OK
+c16.net: OK
+c16.outside: OK
+c16.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c16.cells: OK
+results/c16.collection: OK
+results/c16.diagnose: OK
+results/c16.expected: OK
+results/c16.independent: OK
+results/c16.log: OK
+results/c16.normal: OK
+results/c16.roots: OK
+results/c16.seam: OK
+results/c16.sharp: OK
+results/c16.trace: OK
+results/c16.train: OK
+results/compiler-env.txt: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Exact Bernstein and negative controls passed
+Without the analytic comparison: STATE 1 0.59619406022813148 0.59619562832917428
+Perturbed candidate rejected WITNESS 6 13 2 -0.05043073454497593 -0.57865299207267895 1 0.011185696046303928 0.011186423596191819
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+COUNT_CONTROLS c11 5
+LEDGER_ONLY c11 3414330 1730701
+Independent Bernstein check passed for 4096 pieces
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+COUNT_CONTROLS c10 5
+LEDGER_ONLY c10 2870206 1730711
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+COUNT_CONTROLS c12 5
+LEDGER_ONLY c12 3398184 1730698
+{
+  "id": "c11",
+  "sha256": "469c219d11e72a30e7fbc4e1e4642a45ecfb9a63a1ad5702cccd79cbe9251b9b",
+  "strip_boxes": 2284,
+  "lower_V": 3.0273286785050066,
+  "lower_A": 2.6739494782731894,
+  "lower_B": 2.897371300028613,
+  "upper_derivative": 1.0020027087796997,
+  "upper_cost": 0.0009999987033621407,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730582986066,
+  "trace_hi_nm_s": 1730582986067,
+  "ceiling_mm_s": 1730583,
+  "gap_um_s": 807615,
+  "integer_shell": [
+    1730582986066,
+    1730582986067,
+    158
+  ],
+  "integer_physical": [
+    1730582467430,
+    1730582467431,
+    152
+  ],
+  "premise_sha256": "e22fcd76e4a4d59356983ed6b95cae22a185e56a0a7e856aeddb5109c7398208",
+  "strict_boxes": 3414330,
+  "strict_ceiling_mm_s": 1730701,
+  "total_differential_boxes": 3416614
+}
+BASE_CLOCK 8 89f9599df5436e102b06f74f1537ef46e92bc7eed477d8514f0d286efa238b19 e9c84eb53bb189dc828080f0a27e5390151bee7fbbc4d1c0393b78360042cf8d
+BASE_CLOCK 10 ec386ab52f280fbd4013ecccf5590b89c0e79cbfe3ecda02536684ce98ca2f1a 6b00d19b792c3fc6a5a20505fc2dac65c471ca677d4443452cba4daaf28aa980
+BASE_CLOCK 12 b93f4b875de4bbf8c8113ad3aaf4fbdeaf51f8e4d6425d969d5aaaeaf0be7a26 48b5c924064f7d8b6bdb629cc18d114bfd93d175a9586fd3ea15fdea3e4fb393
+LOWER_RANGE 2688 3118080
+ALTERNATE_RANGE 2688 3118080
+WINDOW_NEGATIVE_PASS
+CONTINUUM_PASS ledger 28 410 136372 33314 892
+REVIEWED ('window', None) 456.18 35 of 55
+RUN strict.py clearance-c17.zip 03c34e0f35648678164327d23c0b20896e984d3816d1ce3bf7927d81ad5cef2b 1 ledger
+Archive clearance-c17.zip 03c34e0f35648678164327d23c0b20896e984d3816d1ce3bf7927d81ad5cef2b 1797243798.7665315
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c17.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+EXTENSION.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+adjusted-800000.json: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c17.csv: OK
+c17.dense: OK
+c17.negative: OK
+c17.net: OK
+c17.outside: OK
+c17.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+deepcompile.py: OK
+deepineq.py: OK
+deepopt.py: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c17.cells: OK
+results/c17.collection: OK
+results/c17.diagnose: OK
+results/c17.expected: OK
+results/c17.independent: OK
+results/c17.log: OK
+results/c17.normal: OK
+results/c17.roots: OK
+results/c17.seam: OK
+results/c17.sharp: OK
+results/c17.trace: OK
+results/c17.train: OK
+results/compiler-env.txt: OK
+results/j2.last: OK
+results/j2.log: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c13 {"dominated": 22406, "elapsed_s": 1914.22, "leaves": 1662971, "nodes": 3324502, "rejected_mutations": 10, "roots": 1440}
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+c13 physical_nm_s 1730695211788 1730695211789 72 shell_nm_s 1730695730414 1730695730415 82
+c11 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c11 d38bff4af4910fadccaf456357870687cc125b61eceab4f8abd1f1e3158c4504 1797243802.1545608
+RUN point_check.py c11
+{
+  "id": "c10",
+  "sha256": "e5ecbdc199d57a6732d808926884ecc659ad758af2ad3dfd7e58105d4e611f4d",
+  "strip_boxes": 2284,
+  "lower_V": 3.027502084978533,
+  "lower_A": 2.674011633699643,
+  "lower_B": 2.8974525705850134,
+  "upper_derivative": 1.0020024067926563,
+  "upper_cost": 0.0009999984019790713,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730592704204,
+  "trace_hi_nm_s": 1730592704205,
+  "ceiling_mm_s": 1730593,
+  "gap_um_s": 817615,
+  "integer_shell": [
+    1730592704204,
+    1730592704205,
+    152
+  ],
+  "integer_physical": [
+    1730592185650,
+    1730592185651,
+    146
+  ],
+  "premise_sha256": "2b034a73d52e13ccdb7dae288d4cdcca8cf9e7936032d2e3311b80e9cfd25f0d",
+  "strict_boxes": 2870206,
+  "strict_ceiling_mm_s": 1730711,
+  "total_differential_boxes": 2872490
+}
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Independent Bernstein check passed for 4096 pieces
+POINT_CROSSCHECK c11 1441 4
+REVIEWED ('strict', 'c11') 117.52 36 of 55
+RUN strict.py clearance-c18.zip 8f5288e2914359516a7b92324a296a2e996ad9cae1292da9f1dde31468e80117 1 ledger
+Archive clearance-c18.zip 8f5288e2914359516a7b92324a296a2e996ad9cae1292da9f1dde31468e80117 1797243807.4765668
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c18.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c18.csv: OK
+c18.dense: OK
+c18.negative: OK
+c18.net: OK
+c18.outside: OK
+c18.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+fitK.py: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c18.cells: OK
+results/c18.collection: OK
+results/c18.diagnose: OK
+results/c18.expected: OK
+results/c18.independent: OK
+results/c18.log: OK
+results/c18.normal: OK
+results/c18.roots: OK
+results/c18.seam: OK
+results/c18.sharp: OK
+results/c18.trace: OK
+results/c18.train: OK
+results/compiler-env.txt: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+c10 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c10 8b4db978f0695f9f68e94ce11f9dffa9ed4e3e9527d57c942cdf6ff9ed0178bf 1797243809.6404598
+RUN point_check.py c10
+Independent Bernstein check passed for 4096 pieces
+{
+  "id": "c12",
+  "sha256": "74225a8684d38c6f0a952de0b6cddd9386a9b3b33733a6076e88bd4f89a8bbbb",
+  "strip_boxes": 2286,
+  "lower_V": 3.027183184145342,
+  "lower_A": 2.6739242850049343,
+  "lower_B": 2.8971832233170556,
+  "upper_derivative": 1.0019996511395208,
+  "upper_cost": 0.000999995651837242,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730580229270,
+  "trace_hi_nm_s": 1730580229271,
+  "ceiling_mm_s": 1730581,
+  "gap_um_s": 805615,
+  "integer_shell": [
+    1730580229270,
+    1730580229271,
+    164
+  ],
+  "integer_physical": [
+    1730579710626,
+    1730579710627,
+    156
+  ],
+  "premise_sha256": "6581972ddf9a2c6d0b0aa17f78e4ef5bc3595d8966b89796e72d5ee2624f364b",
+  "strict_boxes": 3398184,
+  "strict_ceiling_mm_s": 1730698,
+  "total_differential_boxes": 3400470
+}
+POINT_CROSSCHECK c10 1441 4
+REVIEWED ('strict', 'c10') 136.83 37 of 55
+RUN test_parallel_trees.py
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+c12 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c12 8490993e4f25a693f1ffc6ea6b661ca5af137a2a993a2c6e96df9761c89b3b95 1797243817.319577
+RUN point_check.py c12
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c14 {"dominated": 39868, "elapsed_s": 1257.05, "leaves": 1541364, "nodes": 3081288, "rejected_mutations": 10, "roots": 1440}
+c14 physical_nm_s 1730676498836 1730676498837 76 shell_nm_s 1730677017549 1730677017550 82
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+POINT_CROSSCHECK c12 1441 4
+REVIEWED ('strict', 'c12') 116.86 38 of 55
+RUN strict.py clearance-c22.zip 1f6d5a948c3e290f757187470c33729d273441dc57e28f6ac88cdd0e69eded70 1 ledger
+Archive clearance-c22.zip 1f6d5a948c3e290f757187470c33729d273441dc57e28f6ac88cdd0e69eded70 1797243822.5136387
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c22.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+FOCAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c22.csv: OK
+c22.dense: OK
+c22.negative: OK
+c22.net: OK
+c22.outside: OK
+c22.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+close.py: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_focal.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+opt2.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c22.cells: OK
+results/c22.collection: OK
+results/c22.diagnose: OK
+results/c22.expected: OK
+results/c22.independent: OK
+results/c22.log: OK
+results/c22.normal: OK
+results/c22.roots: OK
+results/c22.seam: OK
+results/c22.sharp: OK
+results/c22.trace: OK
+results/c22.train: OK
+results/compiler-env.txt: OK
+results/g/G1.json.last.exact: OK
+results/g/G1.log: OK
+results/h1.proof: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+sharper.json: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c15 {"dominated": 733836, "elapsed_s": 2552.15, "leaves": 3138516, "nodes": 6275592, "rejected_mutations": 10, "roots": 1440}
+c15 physical_nm_s 1730184450324 1730184450325 78 shell_nm_s 1730184981771 1730184981772 98
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+SCHEDULER_PASS 80 1604 6
+RUN strict.py clearance-c21.zip c9df9e8345929e50e3c408626be96d47e440fd9da560b278859a5fe7ae27e8db 1 ledger
+Archive clearance-c21.zip c9df9e8345929e50e3c408626be96d47e440fd9da560b278859a5fe7ae27e8db 1797243833.2907574
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c21.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+FOCAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c21.csv: OK
+c21.dense: OK
+c21.negative: OK
+c21.net: OK
+c21.outside: OK
+c21.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+close.py: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_focal.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+opt2.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c21.cells: OK
+results/c21.collection: OK
+results/c21.diagnose: OK
+results/c21.expected: OK
+results/c21.independent: OK
+results/c21.log: OK
+results/c21.normal: OK
+results/c21.roots: OK
+results/c21.seam: OK
+results/c21.sharp: OK
+results/c21.trace: OK
+results/c21.train: OK
+results/compiler-env.txt: OK
+results/g/G1.json.last.exact: OK
+results/g/G1.log: OK
+results/h1.proof: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+sharper.json: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+Independent Bernstein check passed for 4096 pieces
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Without the analytic comparison: STATE 1 0.59651824510831997 0.59651981325424508
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010225652529871176 0.010226447085647017
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+SIGN powered [54, 18, 26]
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c16 {"dominated": 754473, "elapsed_s": 4193.88, "leaves": 3378591, "nodes": 6755742, "rejected_mutations": 10, "roots": 1440}
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+c16 physical_nm_s 1730145493749 1730145493750 76 shell_nm_s 1730146014075 1730146014076 78
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+EXTENSION_ARRAY_PASS 80
+SIGN H [5, 3, 4]
+CLOSED H 1 0
+SIGN ang [5, 2, 3]
+CLOSED ang 1 0
+SIGN mass [5, 3, 4]
+CLOSED mass 1 0
+SIGN dm [5, 3, 4]
+CLOSED dm 3 1
+SIGN drift [7, 3, 4]
+CLOSED drift 1 0
+SIGN tail [23, 9, 0]
+CLOSED tail 17 5
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [46, 18, 26]
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+b04 raw violation strictly beyond the comparison graph
+CLOSED powered 3781 20
+EXTENSION_GUARD_PASS
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+Exact Bernstein and negative controls passed
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Without the analytic comparison: STATE 1 0.59529618025329256 0.59529774840433092
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010211941759763032 0.010212736314952231
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Without the analytic comparison: STATE 1 0.59884944627077896 0.59885101156850862
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010194529320819878 0.010195323875972218
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+COUNT_CONTROLS c13 5
+LEDGER_ONLY c13 3324502 1730696
+Exact Bernstein and negative controls passed
+Independent Bernstein check passed for 4096 pieces
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+Independent Bernstein check passed for 4096 pieces
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+SIGN powered [54, 18, 26]
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+{
+  "id": "c13",
+  "sha256": "567dcf96a897a2d188304c778a4bd2f54b5605f8abd1544c5766677be1c62855",
+  "strip_boxes": 2286,
+  "lower_V": 3.027205657936216,
+  "lower_A": 2.6739173130096225,
+  "lower_B": 2.8970534762140563,
+  "upper_derivative": 1.0019971774859275,
+  "upper_cost": 0.000999993183130956,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730578268281,
+  "trace_hi_nm_s": 1730578268282,
+  "ceiling_mm_s": 1730579,
+  "gap_um_s": 803615,
+  "integer_shell": [
+    1730578268281,
+    1730578268282,
+    174
+  ],
+  "integer_physical": [
+    1730577749633,
+    1730577749634,
+    160
+  ],
+  "premise_sha256": "473defe0a9a6c76edb21b4ba5dd8e4ae84cf1e4dde2e904097492d36793286a8",
+  "strict_boxes": 3324502,
+  "strict_ceiling_mm_s": 1730696,
+  "total_differential_boxes": 3326788
+}
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c17 {"dominated": 2590788, "elapsed_s": 18819.62, "leaves": 8945730, "nodes": 17890020, "rejected_mutations": 10, "roots": 1440}
+c17 physical_nm_s 1730151584703 1730151584704 68 shell_nm_s 1730152105026 1730152105027 78
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+c13 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c13 dbf17709a15df15b2c8379ced76c1c4bf04c652f535ca640e520378797ec1d19 1797243893.673815
+RUN point_check.py c13
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+EXTENSION_ARRAY_PASS 80
+SIGN H [5, 3, 4]
+CLOSED H 1 0
+SIGN ang [5, 2, 3]
+CLOSED ang 1 0
+SIGN mass [5, 3, 4]
+CLOSED mass 1 0
+SIGN dm [5, 3, 4]
+CLOSED dm 3 1
+SIGN drift [7, 3, 4]
+CLOSED drift 1 0
+SIGN tail [23, 9, 0]
+CLOSED tail 17 5
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+SIGN powered [46, 18, 26]
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c18 {"dominated": 683646, "elapsed_s": 3523.45, "leaves": 3573812, "nodes": 7146184, "rejected_mutations": 10, "roots": 1440}
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+c18 physical_nm_s 1730117544849 1730117544850 72 shell_nm_s 1730118063370 1730118063371 74
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+Without the analytic comparison: STATE 1 0.62977082190469247 0.6297723897654901
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010138749189126717 0.010139543744751567
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+SIGN powered [54, 18, 26]
+POINT_CROSSCHECK c13 1441 4
+REVIEWED ('strict', 'c13') 180.39 39 of 55
+RUN positive.py
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CLOSED powered 3781 20
+EXTENSION_GUARD_PASS
+POSITIVE_GRID 3/40 720 roots 720 remaining 7/5000
+REJECT H
+REJECT U
+RUN orthogonal.py
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+Independent Bernstein check passed for 4096 pieces
+COUNT_CONTROLS c14 5
+LEDGER_ONLY c14 3081288 1730678
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+COUNT_CONTROLS c15 5
+LEDGER_ONLY c15 6275592 1730185
+Independent Bernstein check passed for 4096 pieces
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+EXTENSION_ARRAY_PASS 80
+SIGN H [5, 3, 4]
+CLOSED H 1 0
+SIGN ang [5, 2, 3]
+CLOSED ang 1 0
+SIGN mass [5, 3, 4]
+CLOSED mass 1 0
+SIGN dm [5, 3, 4]
+CLOSED dm 3 1
+SIGN drift [7, 3, 4]
+CLOSED drift 1 0
+SIGN tail [23, 9, 0]
+CLOSED tail 17 5
+SIGN powered [46, 18, 26]
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c22 {"dominated": 589263, "elapsed_s": 5126.31, "leaves": 4090982, "nodes": 8180524, "rejected_mutations": 10, "roots": 1440}
+c22 physical_nm_s 1730107964384 1730107964385 68 shell_nm_s 1730108482795 1730108482796 72
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+{
+  "id": "c14",
+  "sha256": "119287ef0145e24eddc35b6634b171069a5f5674dcd5ac61ee541f7b29e71f46",
+  "strip_boxes": 2288,
+  "lower_V": 3.026806077053011,
+  "lower_A": 2.6739923674545496,
+  "lower_B": 2.897636648531911,
+  "upper_derivative": 1.0019917348124623,
+  "upper_cost": 0.0009999877513428377,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730600892501,
+  "trace_hi_nm_s": 1730600892502,
+  "ceiling_mm_s": 1730601,
+  "gap_um_s": 825615,
+  "integer_shell": [
+    1730600892501,
+    1730600892502,
+    164
+  ],
+  "integer_physical": [
+    1730599974883,
+    1730599974884,
+    146
+  ],
+  "premise_sha256": "6d88031da726d7eb46146311ef15f1e16026aece1d7cf359aca74f4ac89b8d0a",
+  "strict_boxes": 3081288,
+  "strict_ceiling_mm_s": 1730678,
+  "total_differential_boxes": 3083576
+}
+SIGN powered [54, 18, 26]
+CLOSED powered 3781 20
+EXTENSION_GUARD_PASS
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+c14 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c14 fc974139004884b49c259010422abb4f1b52c9408395bdac303ecebbcac3ec40 1797243923.9682913
+RUN point_check.py c14
+RUN radial.py
+{
+  "id": "c15",
+  "sha256": "3238a498e50ea4e38a787959ae717d85b7f85029c675edaf9caac088d5ec271e",
+  "strip_boxes": 2396,
+  "lower_V": 3.0138223120775796,
+  "lower_A": 2.6597684350328685,
+  "lower_B": 2.7961812691032204,
+  "upper_derivative": 1.0020035912148115,
+  "upper_cost": 0.0009999995840323822,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730112345208,
+  "trace_hi_nm_s": 1730112345209,
+  "ceiling_mm_s": 1730113,
+  "gap_um_s": 337615,
+  "integer_shell": [
+    1730112345208,
+    1730112345209,
+    178
+  ],
+  "integer_physical": [
+    1730111429792,
+    1730111429793,
+    148
+  ],
+  "premise_sha256": "c80c48cdc62fb035a7d58ede1d47c93469c36b083fcebe9ed2268c5137d47e99",
+  "strict_boxes": 6275592,
+  "strict_ceiling_mm_s": 1730185,
+  "total_differential_boxes": 6277988
+}
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+c21 {"dominated": 536362, "elapsed_s": 2833.09, "leaves": 3253334, "nodes": 6505228, "rejected_mutations": 10, "roots": 1440}
+SIGN powered [54, 18, 26]
+c21 physical_nm_s 1730122267244 1730122267245 70 shell_nm_s 1730122786575 1730122786576 92
+POINT_CROSSCHECK c14 1441 4
+REVIEWED ('strict', 'c14') 195.07 40 of 55
+RUN check.py
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+SIGN powered [54, 18, 26]
+c15 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c15 2ccd2778001be3cb6a2c14e5fdf470f6c38ab8fd2f49c8809f37e7ea42e8668e 1797243931.490826
+RUN point_check.py c15
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+EXTENSION_ARRAY_PASS 80
+SIGN H [5, 3, 4]
+CLOSED H 1 0
+SIGN ang [5, 2, 3]
+CLOSED ang 1 0
+SIGN mass [5, 3, 4]
+CLOSED mass 1 0
+SIGN dm [5, 3, 4]
+CLOSED dm 3 1
+SIGN drift [7, 3, 4]
+CLOSED drift 1 0
+SIGN tail [23, 9, 0]
+CLOSED tail 17 5
+SIGN powered [46, 18, 26]
+COUNT_CONTROLS c16 5
+LEDGER_ONLY c16 6755742 1730147
+POINT_CROSSCHECK c15 1441 4
+REVIEWED ('strict', 'c15') 198.25 41 of 55
+RUN barrier_floor.py
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+CLOSED powered 3781 20
+EXTENSION_GUARD_PASS
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+Without the analytic comparison: STATE 1 0.69192356795631849 0.69192514059620258
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.0099953592500998667 0.0099961538091961621
+C18_UNRESTRICTED_RESIDUAL 0.69192356795631849 0.69192514059620258
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+RUN power_check.py
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+{
+  "id": "c16",
+  "sha256": "932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518",
+  "strip_boxes": 2432,
+  "lower_V": 3.005471406126618,
+  "lower_A": 2.6505149081441215,
+  "lower_B": 2.7387847346277834,
+  "upper_derivative": 1.0019968537153958,
+  "upper_cost": 0.0009999928600079653,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730028818873,
+  "trace_hi_nm_s": 1730028818874,
+  "ceiling_mm_s": 1730029,
+  "gap_um_s": 253615,
+  "integer_shell": [
+    1730028818873,
+    1730028818874,
+    152
+  ],
+  "integer_physical": [
+    1730028298526,
+    1730028298527,
+    146
+  ],
+  "premise_sha256": "b810ec80c479688362848377ca00647f5c3ded78ff158c04ed73ebb8d9062a98",
+  "strict_boxes": 6755742,
+  "strict_ceiling_mm_s": 1730147,
+  "total_differential_boxes": 6758174
+}
+SIGN powered [54, 18, 26]
+Without the analytic comparison: STATE 1 0.61286842869831215 0.61286999456238611
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010134983309764589 0.010135777865515561
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+EXTENSION_ARRAY_PASS 80
+SIGN H [5, 3, 4]
+CLOSED H 1 0
+SIGN ang [5, 2, 3]
+CLOSED ang 1 0
+SIGN mass [5, 3, 4]
+CLOSED mass 1 0
+SIGN dm [5, 3, 4]
+CLOSED dm 3 1
+SIGN drift [7, 3, 4]
+CLOSED drift 1 0
+SIGN tail [23, 9, 0]
+CLOSED tail 17 5
+SIGN powered [46, 18, 26]
+c16 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c16 a6588a86e16b82fd9fe5f5f1dab704b1340c7043e31ed1a0dab63e6c17a6a119 1797243957.863632
+RUN point_check.py c16
+CLOSED powered 3781 20
+EXTENSION_GUARD_PASS
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+POINT_CROSSCHECK c16 1441 4
+REVIEWED ('strict', 'c16') 198.27 42 of 55
+RUN refute.py c19
+SIGN powered [54, 18, 26]
+FIXED_DIRECT_PASS 1731086650825
+RUN negative.py
+REJECT drop-infinite
+REJECT drop-first
+REJECT hole
+REJECT duplicate
+REJECT reorder
+REJECT bad-cut
+REJECT overlap
+REJECT wrong-start-B
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+REJECT wrong-start-P
+REJECT loss-of-thrust-B
+REJECT loss-of-thrust-P
+SIGN powered [54, 18, 26]
+REJECT dry-end-overreach-B
+REJECT dry-end-overreach-P
+COMPACT_POWER_FLOOR 1730851169312 nm/s 14336 1254
+RUN ordinate.py
+TENSOR_SLOPE 1275 strict_surplus_ppb 597092
+RUN substitute.py
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+REJECT missing-outward-B
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SUBSTITUTED_SLOPE 1275
+RUN orthogonal.py curved
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+REJECT missing-outward-P
+REJECT alter-plateau-B
+COUNT_CONTROLS c18 5
+LEDGER_ONLY c18 7146184 1730119
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+REJECT alter-plateau-P
+REJECT wrong-direction-B
+Without the analytic comparison: STATE 1 0.66394258964187625 0.66394415773681459
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.0099491536391500546 0.0099499481983564841
+C22_UNRESTRICTED_RESIDUAL 0.66394258964187625 0.66394415773681459
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+REJECT wrong-direction-P
+SIGN powered [54, 18, 26]
+RUN independent.py
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+REJECT dry-jump-B
+REJECT dry-jump-P
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+REJECT bad-derivative-B
+Without the analytic comparison: STATE 1 0.65551898809438303 0.65552055744602633
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010004599245704515 0.010005393803632412
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+{
+  "id": "c18",
+  "sha256": "0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f",
+  "strip_boxes": 2536,
+  "lower_V": 2.9945738232535777,
+  "lower_A": 2.636794832371539,
+  "lower_B": 2.645061572625659,
+  "upper_derivative": 1.002000058965142,
+  "upper_cost": 0.0009999960588472122,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730000521322,
+  "trace_hi_nm_s": 1730000521323,
+  "ceiling_mm_s": 1730001,
+  "gap_um_s": 225615,
+  "integer_shell": [
+    1730000521322,
+    1730000521323,
+    150
+  ],
+  "integer_physical": [
+    1730000002780,
+    1730000002781,
+    146
+  ],
+  "premise_sha256": "0daa980f41d548c801debb7c21c11d9b1ffc91d40d151625c2e733d439c7fbed",
+  "strict_boxes": 7146184,
+  "strict_ceiling_mm_s": 1730119,
+  "total_differential_boxes": 7148720
+}
+REJECT bad-derivative-P
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+COUNT_CONTROLS c17 5
+LEDGER_ONLY c17 17890020 1730153
+REJECT skip-stage-B
+RUN radial.py curved
+c18 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c18 8f5288e2914359516a7b92324a296a2e996ad9cae1292da9f1dde31468e80117 1797244001.6156878
+RUN point_check.py c18
+REJECT skip-stage-P
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+REJECT negative-speed-B
+UNRESTRICTED_POINT c18 [0.6919243542762586994358047528068641708520692270 +/- 2.39e-47]
+POINT_CROSSCHECK c18 1441 4
+REVIEWED ('strict', 'c18') 199.53 43 of 55
+RUN check.py
+REJECT negative-speed-P
+REJECT nonphysical-time-B
+REJECT nonphysical-time-P
+NEGATIVE_PASS 29
+RUN compare.py results/generation.log results/recheck.log fresh.csv
+MATCHED 83 1731007322785 1031936 104082
+RUN robust.py fresh.csv
+{
+  "id": "c17",
+  "sha256": "6c13c2d1d6d50da1b0ae0f169a562e2dd82e40996a6dc0d5969ba305489f0e0e",
+  "strip_boxes": 2430,
+  "lower_V": 3.007229580955464,
+  "lower_A": 2.6524971944458624,
+  "lower_B": 2.747735834973467,
+  "upper_derivative": 1.002001081505824,
+  "upper_cost": 0.0009999970793428126,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730034904597,
+  "trace_hi_nm_s": 1730034904598,
+  "ceiling_mm_s": 1730035,
+  "gap_um_s": 259615,
+  "integer_shell": [
+    1730034904597,
+    1730034904598,
+    158
+  ],
+  "integer_physical": [
+    1730034384253,
+    1730034384254,
+    146
+  ],
+  "premise_sha256": "807887d1512a8a9ac53ad93b725c6b9a4acaff9bf956d5024b45766268c2c197",
+  "strict_boxes": 17890020,
+  "strict_ceiling_mm_s": 1730153,
+  "total_differential_boxes": 17892450
+}
+c17 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c17 03c34e0f35648678164327d23c0b20896e984d3816d1ce3bf7927d81ad5cef2b 1797244019.875524
+RUN point_check.py c17
+MARGIN_REJECTED c19 fba8e168197c52c5b6b8461b846be7938e5349afb6bb99db23714dd9e26503b1 1 -0.00098223703554722874 -0.00098144241286846068
+RUN refute.py c20
+POINT_CROSSCHECK c17 1441 4
+REVIEWED ('strict', 'c17') 226.02 44 of 55
+RUN negative.py
+SECANT_PASS 83 104082 epsilon <= 1/2, loss <= 1.423 * epsilon
+MASS_PASS ledger
+REVIEWED ('mass', None) 89.69 45 of 55
+RUN separate.py
+STRICT_TRACE_FLOOR_PASS 1730022421727
+REVIEWED ('rate', None) 97.13 46 of 55
+RUN verify.py
+COUNT_CONTROLS c22 5
+LEDGER_ONLY c22 8180524 1730109
+RUN full_power.py
+RUN crosscheck.py
+RUN mass_window.py c13 3011
+RUN negative.py c13 3011
+MISSION_PASS c13 3011 300735449 302273596
+RUN mass_window.py c14 3090
+RUN independent.py
+COUNT_CONTROLS c21 5
+LEDGER_ONLY c21 6505228 1730123
+RUN negative.py c14 3090
+CURVED_POWER_FLOOR 1730313305687 nm/s 14336 1254
+RUN amplitude.py --extended c01.net
+RUN negative.py
+Rejected all 10 trajectory mutations
+FLIGHT_DIRECT_PASS 1729775385283
+REVIEWED ('witness', None) 17.11 47 of 55
+RUN slope23.py c09
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c01 84ecbf4f2d85042b0ebf833f59ab9717e153042791ea431db44e89c0b6444de4 5503 161
+RUN amplitude.py --extended c02.net
+{
+  "id": "c22",
+  "sha256": "51614f9c1e88382847a96b9129b906b546add67c3a2e3ca5ec80509caef00c89",
+  "strip_boxes": 2570,
+  "lower_V": 2.989367326666831,
+  "lower_A": 2.6304787479661487,
+  "lower_B": 2.6042281699831946,
+  "upper_derivative": 1.0020004578466506,
+  "upper_cost": 0.0009999964569309577,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1729990921445,
+  "trace_hi_nm_s": 1729990921446,
+  "ceiling_mm_s": 1729991,
+  "gap_um_s": 215615,
+  "integer_shell": [
+    1729990921445,
+    1729990921446,
+    148
+  ],
+  "integer_physical": [
+    1729990403014,
+    1729990403015,
+    136
+  ],
+  "premise_sha256": "d3a7614fd23e5bafa3b9b093113327f97fc058d8a4b8fb708b07dceb4839ba7a",
+  "strict_boxes": 8180524,
+  "strict_ceiling_mm_s": 1730109,
+  "total_differential_boxes": 8183094
+}
+MISSION_PASS c14 3090 300695092 302273596
+RUN mass_window.py c15 1267
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c02 52249d2bd38b71f8089d2fc700892bac2b4ea841697419f80b2896b565773c95 2633 129
+RUN amplitude.py --extended c03.net
+SECANT_023 c09 ordinary 1254 441989078 527351602 scale=1e8
+SECANT_023 c09 clamped 1254 441476603 527962817 scale=1e8
+RUN slope.py c09 slope.csv
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c03 058c801b5060609cb40a19b6a707861d39f97291db852bc4baade260dcb42933 3297 127
+RUN amplitude.py --extended c04.net
+RUN negative.py
+SLOPE c09 1254 165077442 267749188 scale=1e8
+PLATEAU_PASS ledger c09 2996666 1730705
+REVIEWED ('plateau', None) 3.78 48 of 55
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c04 6daf0c0fdbe7ec99f31a98401d823241f0a5a7e4eb8e951e7a18e82802b60159 3459 133
+RUN amplitude.py --extended c05.net
+RUN negative.py c15 1267
+c22 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c22 1f6d5a948c3e290f757187470c33729d273441dc57e28f6ac88cdd0e69eded70 1797244049.666907
+RUN point_check.py c22
+ENTRY_DOUBLE_PASS {'near': (672292016, 1730797134873), 'far': (68143272, 1732419589970)}
+REVIEWED ('entry', None) 42.95 49 of 55
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c05 38b3d4852ac13faaeff90e1f47bbdaeca5e2ee63e47b0062584f23cac59a221e 3257 127
+RUN amplitude.py --extended c06.net
+[0.6874719474561256, -0.80573498274963, -0.80573498274962, 0.3027798262154574, 0.3028314900794783, 0.04160224027164]
+AFFINE_EXCLUDED guard threshold_m_s 1732.350 nodes 1 depth 0 cuts [17, 1, 0] smallest_dual_lower_bound 1.719983722442015e-05
+AFFINE_EXCLUDED plain threshold_m_s 1735.400 nodes 3 depth 1 cuts [37, 2, 0] smallest_dual_lower_bound 4.557659666495722e-05
+RUN audit.py
+MISSION_PASS c15 1267 301626358 302273596
+RUN mass_window.py c16 770
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c06 626b9a58fb7b59a00c85aeea91fb67f32a7947926ed78310fb8ccd61ab68c5b6 5829 155
+RUN amplitude.py --extended c07.net
+{
+  "id": "c21",
+  "sha256": "3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7",
+  "strip_boxes": 2488,
+  "lower_V": 2.9968366050121555,
+  "lower_A": 2.639964547563866,
+  "lower_B": 2.666447033942525,
+  "upper_derivative": 1.0019950474852262,
+  "upper_cost": 0.000999991057390256,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730005408421,
+  "trace_hi_nm_s": 1730005408422,
+  "ceiling_mm_s": 1730006,
+  "gap_um_s": 230615,
+  "integer_shell": [
+    1730005408421,
+    1730005408422,
+    148
+  ],
+  "integer_physical": [
+    1730004889069,
+    1730004889070,
+    142
+  ],
+  "premise_sha256": "e3826f6d0d1ea3dabfa4fe8e15891a7ec3ba85cadf16af601b4295d7bd124a41",
+  "strict_boxes": 6505228,
+  "strict_ceiling_mm_s": 1730123,
+  "total_differential_boxes": 6507716
+}
+UNRESTRICTED_POINT c22 [0.6639433736893456914561966387178929498072303007 +/- 5.54e-47]
+POINT_CROSSCHECK c22 1441 4
+REVIEWED ('strict', 'c22') 231.37 50 of 55
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c07 28bf64a5c978bd78670e37e242cb6572388778965b15ecacaa4cf86e1752eed7 3337 129
+RUN amplitude.py --extended c08.net
+RUN negative.py c16 770
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c08 c6d84834a9fa17f5eb9a140065cf88ff6e46d5cae12941ccf128cd38b31a7415 3523 123
+RUN negative.py c09.net
+flight [0.68747194745612560000000000000000000000000000000000 +/- 5.23e-51] [-0.8057349827496276207935680915245102566528289916099 +/- 4.73e-50] [0.30283 +/- 2.42e-6] [0.041595 +/- 4.49e-7]
+1732.350
+ARB_EXCLUDED guard 1 0
+1735.400
+ARB_EXCLUDED plain 3 1
+REVIEWED ('affine', None) 30.44 51 of 55
+c21 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_LEDGER_PASS c21 c9df9e8345929e50e3c408626be96d47e440fd9da560b278859a5fe7ae27e8db 1797244057.0125616
+RUN point_check.py c21
+MISSION_PASS c16 770 301880247 302273596
+RUN mass_window.py c17 805
+RUN negative.py c17 805
+POINT_CROSSCHECK c21 1441 4
+REVIEWED ('strict', 'c21') 245.52 52 of 55
+MISSION_PASS c17 805 301862367 302273596
+RUN mass_window.py c18 226
+RUN negative.py c18 226
+MARGIN_REJECTED c20 fe68bc8bc05de2ff12981d2ddec203661a58fbaf4b463caae7511dbce34e78d4 1 -0.00099179972142815487 -0.00099100507258853554
+DUPLICATE_WEIGHT c23 0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f
+REVIEWED ('rejected', None) 102.03 53 of 55
+MISSION_PASS c18 226 302158145 302273596
+RUN mass_window.py c21 231
+COMPACT_NEGATIVE_PASS 15
+RUN negative.py c09.net curved
+RUN negative.py c21 231
+MISSION_PASS c21 231 302155591 302273596
+RUN mass_window.py c22 216
+RUN negative.py c22 216
+MISSION_PASS c22 216 302163253 302273596
+REVIEWED ('mission', None) 51.61 54 of 55
+CURVED_NEGATIVE_PASS 15
+RUN amplitude.py c09.net
+MATCHED_CUBE c09 772cd59b98ae20d245aa5b5183bd4ca98868159e2ea25524f6b58e029bba2b7f 4537 125
+RUN amplitude.py --extended c10.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c10 e5ecbdc199d57a6732d808926884ecc659ad758af2ad3dfd7e58105d4e611f4d 3527 125
+RUN amplitude.py --extended c11.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c11 469c219d11e72a30e7fbc4e1e4642a45ecfb9a63a1ad5702cccd79cbe9251b9b 3537 127
+RUN amplitude.py --extended c12.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c12 74225a8684d38c6f0a952de0b6cddd9386a9b3b33733a6076e88bd4f89a8bbbb 3543 127
+RUN amplitude.py --extended c13.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c13 567dcf96a897a2d188304c778a4bd2f54b5605f8abd1544c5766677be1c62855 3555 127
+RUN amplitude.py --extended c14.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c14 119287ef0145e24eddc35b6634b171069a5f5674dcd5ac61ee541f7b29e71f46 3527 131
+RUN amplitude.py --extended c15.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c15 3238a498e50ea4e38a787959ae717d85b7f85029c675edaf9caac088d5ec271e 4849 133
+RUN amplitude.py --extended c16.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c16 932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518 5719 139
+RUN amplitude.py --extended c17.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c17 6c13c2d1d6d50da1b0ae0f169a562e2dd82e40996a6dc0d5969ba305489f0e0e 5389 141
+RUN amplitude.py --range c18.net
+SYMMETRIC_BUDGET_EXCEEDED c18 [-0.0680852425537234167850922765931912526 +/- 2.25e-38]
+MATCHED_RANGE c18 0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f 12443 175
+RUN amplitude.py --extended c21.net
+ENTRY_RANGE -7/25 -13/50 1
+ENTRY_RANGE -9/50 -4/25 1
+MATCHED_RANGE c21 3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7 7261 149
+RUN amplitude.py --extended c22.net
+ENTRY_RANGE -7/25 -13/50 5
+ENTRY_RANGE -9/50 -4/25 5
+SYMMETRIC_BUDGET_EXCEEDED c22 [-0.0688982319283786411923389408115280999 +/- 5.55e-38]
+MATCHED_RANGE c22 51614f9c1e88382847a96b9129b906b546add67c3a2e3ca5ec80509caef00c89 14535 185
+COMPACT_PASS 1730851169312
+REVIEWED ('compact', None) 200.18 55 of 55
+ALT_INITIAL_PASS 32256 168
+MANIFEST 1330 09e91ece309287242358785a63e961a8b249d4498a758d4fda412a69f97bb68f
+PARALLEL_LEDGER_PASS 19 stages 20 incoming graphs 1721.54

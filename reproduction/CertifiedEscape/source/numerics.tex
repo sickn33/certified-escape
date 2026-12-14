@@ -1,0 +1,36 @@
+\pagesec{Proof obligations and counterexample-guided search}\label{sec:verify}
+\para{The incoming member}
+Put $\psi=p^2-H$. At a contact with $p<0$, the polar equations give
+\begin{equation}
+ \frac{\dot\psi}{|p|}\le H_x-\frac{2j^2}{x^3}+\frac2{x^2}
+ +\lambda\left[\frac b n\sqrt{4+x^2H_j^2/H}+\frac{bH_n}{c\sqrt H}\right].
+ \label{eq:guard}
+\end{equation}
+Use $\dot p=j^2/x^3-1/x^2+a_r$ and $\dot j=xa_t$. On $Q<1$ put $C=(1-2Q)K+Q(1-Q)K_Q$ and $B_c=1+ty C+L^2y a(d)u D_Q$. Exact polynomial signs and directed intervals give $-0.79\le C\le0.21$, $0<B_c\le1.057$. Thus $D_*=\partial_Y\psi=z^2+2(L-x)xF_c(1-z^2)B_c/L^2>0$. For $Q>1$, $D_*=z^2$ and $j^2\ge x$.
+
+The proof bounds~\eqref{eq:guard} by $-0.001-0.00084t$ at both throttle endpoints. The reduction in the supplement rationalizes the norm, bounds its increment at the left endpoint of each affine mass piece, and uses a lower tangent for $b/n^2$. The remaining tests use $t\le1/2$, $1/2\le t\le16/25$ and the capped region separately. They require 8,202 adaptive boxes, two arrays of $128^2$ rectangles, 128 intervals and five rational polynomial tests. At the root, Cauchy--Schwarz and $j^2\le L/F_c$ on the first piece give
+\[
+ D_*/|z|\le\sqrt{1+2tF_c B_c^2/(L^2 A_c)}<1+0.84t .
+\]
+On the clipped piece the ratio is $|z|$. Multiplying the rate by $|z|/D_*$ gives a normalized contact rate strictly below $-10^{-3}$. Both incident tests apply at a switch.
+
+For each $H_2$ let $\psi_2=p^2-H_2$ and $S_2^2=1+2L^2y^2 q\xi^2h_{2,q}^2/h_2$. As above $0<\partial_Y\psi_2\le |z|S_2$. The exact tests in \file{COMPACT.md} prove $h_2>0.08$, $h_{2,q}<0$ before clipping and $\dot\psi_2/|p|<-0.001S_2$ on contact by sign checks and squaring.
+
+\para{Learning}
+The zero readout passes the sign test. A point on that grid fails the stricter $10^{-3}$ margin, so the first task is feasibility. The first strict readout raises the reported ceiling to $1736.554\ms$. Subsequent searches use feasible parents. At least one quarter of each training batch is allocated to the six faces of $(x,z,s)$, with additional emphasis on perigee and $1\le n\le1.05$. A Tesla T4 tracks moving maxima. Linear or proximal quadratic subproblems use linearized contact constraints and a terminal epigraph. A trial may fail. Only a full independent check admits a reported improvement. Verified violations and hard points can return as training cuts.
+
+\para{The raw member}
+Each cell has coast and powered tests below the breakpoint and both tests on the tail, using $(1+h_g)/n$ there. Direct intervals and centered Taylor forms enclose~\eqref{eq:hjb} on each closed box. On wholly incoming boxes raw contact requires $\psi(W_R+2/x)\le0$. For any $\rho\ge0$, $r_i-\rho\psi$ majorizes $r_i$ on that set. A proposed multiplier is held fixed through interval evaluation. Boxes strictly dominated by the incoming member are also discharged. Every unresolved parent needs both children. Any remaining unknown prevents acceptance.
+
+\begin{prop}[A cost of uniform strictness]\label{prop:margin}
+Every graph satisfying Lemma~\ref{lem:contact} with $r_0,r_1\le-0.001$ has
+$\tr(F)>1730.022421\ms$, with no restriction on the mass basis.
+\end{prop}
+\begin{proof}
+After a physically reachable join, add the artificial acceleration
+$(\epsilon/2)\mathbf v/v$, $\epsilon=0.000999999$, with no additional mass consumption. It changes neither $\dot z$ nor $\dot x$ at a fixed state. It adds precisely $\epsilon$ to $(\dot e-\dot F)/v$, so first contact is still impossible. Use a second 4,096-piece curve as in Section~\ref{sec:flight}. Set $\mathbf D=(x^2\dot p+1-xw^2,x^2\dot w+xpw)$ with transverse speed $w$. The physical part of the command must satisfy
+\[
+  M^2\left\|\mathbf D-\epsilon x^2(p,w)/(2v)\right\|^2<b^2x^4 .
+\]
+Two exact checks in \file{ratecost/} verify this inequality, the join, the radius bounds and an artificial dry exit above the stated speed. One bounds $1/v$ from below by $2a/(a^2+v^2)$ with $a>0$ on each piece and verifies $\mathbf D\cdot(p,w)>0$. The other clears the radical after testing signs. This bounds the output of the verifier. Only the unaugmented flight supplies a lower bound for $S$.
+\end{proof}

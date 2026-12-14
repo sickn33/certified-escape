@@ -1,0 +1,36 @@
+{
+  "contact_nodes": 27570,
+  "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+  "integer_nodes": 326,
+  "intercept_mm_s": 1729943,
+  "loss_m_s": 917,
+  "milestones_days_um_s": [
+    [
+      300,
+      1725376252,
+      1725861727
+    ],
+    [
+      301,
+      1727307349,
+      1727656802
+    ],
+    [
+      302,
+      1729243429,
+      1729451876
+    ],
+    [
+      303,
+      1729774000,
+      1729943000
+    ]
+  ],
+  "patch_sha256": "264bc297621291e46f389fc5180f287d88af4d3b6657129a7a465d0e89730a46",
+  "sha256": "3238a498e50ea4e38a787959ae717d85b7f85029c675edaf9caac088d5ec271e",
+  "tag": "c15",
+  "trace_nodes": 324,
+  "transport_ppm": 246,
+  "upper_parameter_ppm": 4451,
+  "upper_width_nm_s": 485496590
+}

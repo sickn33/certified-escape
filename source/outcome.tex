@@ -1,0 +1,38 @@
+\pagesec{Certified escape and the discovery process}\label{sec:free}
+\begin{theorem}[Free-time escape]\label{th:result}
+For~\eqref{eq:flight} and the constraints of Section~\ref{sec:model},
+\[
+ \boxed{1729.775385\ms<S\le\BestV\ms .}
+\]
+The same interval holds under the additional deadline $T_B$, even at continuous full power. Before translation \StrictID{} gives $S\le\StrictV\ms$ at the strict $10^{-3}$ margin. Both bounds beat the three-interval floors in Theorem~\ref{th:pair}.
+\end{theorem}
+\begin{proof}
+Section~\ref{sec:flight} supplies the flight. Apply Lemma~\ref{lem:contact} after normalization. The strict trace uses $|x-1|\le10^{-6}$ and $0\le z\le1$. For \BestID{} use $\epsilon=\OffsetPPM\cdot10^{-6}$. Test~\eqref{eq:offset} on \OffsetNodes{} nodes and the angular correction on \TentNodes{} more. Its trace at $x=1,\ \nu=1+\epsilon$ gives $\BestV\ms$.
+\end{proof}
+\noindent\begin{minipage}{\linewidth}
+\centering\small
+\capline{Table 1}{R0 uses strict sign. Learned rows through $+$ use margin $10^{-3}$ and $++$ uses strict sign. Counts cover differential tests, excluding initial, terminal and shape tests.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+ID & Construction & HJB nodes & Ceiling (m/s) & Width (m/s)\\
+\midrule
+\tableinput results/mainrows.tex 
+\bottomrule
+\end{tabular*}
+\end{minipage}\par
+
+\subsection*{Research process and attribution}
+\noindent\textbf{Author's account.} Lucioli set the Case 319 objective, specified the inherited grid and hybrid architecture, and required a verified gap below $1\ms$ before the timed study. He reports that Astra formulated the theorems, derived the analytic restrictions and endpoint corrections, and wrote the search code, checkers and draft. Run logs establish neither the model version nor its degree of autonomy.
+
+\para{Verified checkpoints}
+We held the $18\times20$ grid fixed. B08 lowered the ceiling by $1.665\ms$ on the original section. After mass normalization B10 reduced it by $1.669\ms$. With inward restrictions, C05 reached a gap of $0.993615\ms$ after a shift. C08 reached $0.941615\ms$ before corrections. C19 and C20 failed the margin test at individual points. C22 started from C18 with B04, B06 and C19 probes. C23 reused both counterexamples and returned C18's weights. See \file{notes/Research-record.md}.
+
+\para{Why the incoming test matters}
+Removing the restriction gives $r_1>0.66$ at one \BestID{} point. Tests from $x=0.99999999$, $p=-0.152,-0.0945$ use thrust below $b/n$ with $n=1+b(T-t)/c$. For unrestricted $r_1\le0$ the trace exceeds $1732.419589\ms$ if $\Delta_\theta\ge-0.0681$ at the first start, or $1730.797134\ms$ if $\Delta_\theta\ge-2/3$ at the second. All accepted C graphs meet both start tests. B10 gives $1733.792\ms$ dry and $1734.106\ms$ overall (\file{rawtrial/}).
+
+\para{Mission deadlines}
+For $D\ge300$ days let $m=\max\{0,(1200-163.1232D/41.0898635)/2028\}$. Then $m<0.004451$ and exit mass $N\ge1+m$. Scale $(n,\lambda)$ by $(1+m)/N$, preserving time. A bilinear angular correction to \BandID{} yields
+\[
+ 1729.774-991m+650m^2<S_D\le\BandA-\BandK m\quad(\mathrm{m/s}).
+\]
+Here $S_D$ uses the whole-flight deadline $D$. Quadratic interpolation of three paths in $m$ gives 1,484,800 positive Bernstein thrust coefficients on 2,048 pieces (\file{frontier/}). The width is below $\BandWidth\ms$. The \MissionID{} trace $\TimeCeiling\ms$ at $m=\DeadlinePPM\cdot10^{-6}$ excludes that excess mass at $1729.775385\ms$. Less than $\DeadlineExcess$ kg remains. For that speed target the infimum of flight time lies in $[\FlightDays,\FullDays]$ days, a span of about 63.3 minutes.

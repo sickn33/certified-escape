@@ -1,0 +1,218 @@
+{
+  "c15": {
+    "contact_nodes": 27570,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 326,
+    "intercept_mm_s": 1729943,
+    "loss_m_s": 917,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725861727
+      ],
+      [
+        301,
+        1727307349,
+        1727656802
+      ],
+      [
+        302,
+        1729243429,
+        1729451876
+      ],
+      [
+        303,
+        1729774000,
+        1729943000
+      ]
+    ],
+    "patch_sha256": "264bc297621291e46f389fc5180f287d88af4d3b6657129a7a465d0e89730a46",
+    "sha256": "3238a498e50ea4e38a787959ae717d85b7f85029c675edaf9caac088d5ec271e",
+    "tag": "c15",
+    "trace_nodes": 324,
+    "transport_ppm": 246,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 485496590
+  },
+  "c16": {
+    "contact_nodes": 25520,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 440,
+    "intercept_mm_s": 1729903,
+    "loss_m_s": 920,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725808375
+      ],
+      [
+        301,
+        1727307349,
+        1727609322
+      ],
+      [
+        302,
+        1729243429,
+        1729410269
+      ],
+      [
+        303,
+        1729774000,
+        1729903000
+      ]
+    ],
+    "patch_sha256": "76d74503ef53595e1f92e26872f19a118b487b345df9b4b5f9144d27d43ef8ac",
+    "sha256": "932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518",
+    "tag": "c16",
+    "trace_nodes": 476,
+    "transport_ppm": 247,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 432143590
+  },
+  "c17": {
+    "contact_nodes": 25410,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 344,
+    "intercept_mm_s": 1729907,
+    "loss_m_s": 918,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725821277
+      ],
+      [
+        301,
+        1727307349,
+        1727618309
+      ],
+      [
+        302,
+        1729243429,
+        1729415340
+      ],
+      [
+        303,
+        1729774000,
+        1729907000
+      ]
+    ],
+    "patch_sha256": "0a77c9e03339367ac314085b2b0eae5fe4828b2c04f70a9673addd97485748f0",
+    "sha256": "6c13c2d1d6d50da1b0ae0f169a562e2dd82e40996a6dc0d5969ba305489f0e0e",
+    "tag": "c17",
+    "trace_nodes": 350,
+    "transport_ppm": 249,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 445045590
+  },
+  "c18": {
+    "contact_nodes": 23476,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 162,
+    "intercept_mm_s": 1729873,
+    "loss_m_s": 926,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725751671
+      ],
+      [
+        301,
+        1727307349,
+        1727564364
+      ],
+      [
+        302,
+        1729243429,
+        1729377056
+      ],
+      [
+        303,
+        1729774000,
+        1729873000
+      ]
+    ],
+    "patch_sha256": "cc30567a85e98ee96df2debc6f81cbe3d3faca23730246c5cff6a9d8b17330eb",
+    "sha256": "0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f",
+    "tag": "c18",
+    "trace_nodes": 150,
+    "transport_ppm": 246,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 375437590
+  },
+  "c21": {
+    "contact_nodes": 23828,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 176,
+    "intercept_mm_s": 1729874,
+    "loss_m_s": 923,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725766023
+      ],
+      [
+        301,
+        1727307349,
+        1727572843
+      ],
+      [
+        302,
+        1729243429,
+        1729379663
+      ],
+      [
+        303,
+        1729774000,
+        1729874000
+      ]
+    ],
+    "patch_sha256": "1f485699f1c5d63b9e91dc76ee4b408598d1e5861a4ae1d4212d3cf99232e55f",
+    "sha256": "3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7",
+    "tag": "c21",
+    "trace_nodes": 162,
+    "transport_ppm": 250,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 389790590
+  },
+  "c22": {
+    "contact_nodes": 23480,
+    "dataset": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+    "integer_nodes": 180,
+    "intercept_mm_s": 1729860,
+    "loss_m_s": 924,
+    "milestones_days_um_s": [
+      [
+        300,
+        1725376252,
+        1725747573
+      ],
+      [
+        301,
+        1727307349,
+        1727556350
+      ],
+      [
+        302,
+        1729243429,
+        1729365127
+      ],
+      [
+        303,
+        1729774000,
+        1729860000
+      ]
+    ],
+    "patch_sha256": "1534619c9c1ef14f5ce02fbba008a79f82b3bf4ef8964f8c756e5e0bbe02ad72",
+    "sha256": "51614f9c1e88382847a96b9129b906b546add67c3a2e3ca5ec80509caef00c89",
+    "tag": "c22",
+    "trace_nodes": 200,
+    "transport_ppm": 249,
+    "upper_parameter_ppm": 4451,
+    "upper_width_nm_s": 371339590
+  }
+}

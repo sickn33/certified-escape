@@ -1,0 +1,16 @@
+{
+  "excess_ppm": 231,
+  "fixed_nm_s": [
+    1729775212828,
+    1729775212829
+  ],
+  "integer_nodes": 150,
+  "lower_microdays": 302155591,
+  "mpfr_nodes": 1920,
+  "sha256": "3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7",
+  "spare_ug": 468468000,
+  "tag": "c21",
+  "target_nm_s": 1729775385000,
+  "upper_microdays": 302273596,
+  "width_seconds_upper": 10196
+}

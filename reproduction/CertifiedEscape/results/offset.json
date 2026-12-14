@@ -1,0 +1,272 @@
+{
+  "c15": {
+    "contact": {
+      "lower_y": 7.707927674667327,
+      "nodes": 1288,
+      "outside": 353,
+      "rate_max": -3.861038410083069e-05,
+      "roots": 360,
+      "tested_leaves": 471
+    },
+    "excess_ppm": 172,
+    "exit": {
+      "integer_nodes": 136,
+      "mm_s": 1729943,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729942782935,
+        1729942782936
+      ]
+    },
+    "gap_um_s": 167615,
+    "lower_microdays": 302185730,
+    "offset_ppm": 246,
+    "sha256": "3238a498e50ea4e38a787959ae717d85b7f85029c675edaf9caac088d5ec271e",
+    "spare_ug": 348816000,
+    "tag": "c15",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 18042,
+      "leaves": 33123,
+      "nodes": 65526,
+      "reused": 4462,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 140,
+      "mm_s": 1729775,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729774870178,
+        1729774870179
+      ]
+    },
+    "width_seconds_upper": 7592
+  },
+  "c16": {
+    "contact": {
+      "lower_y": 7.684499912230538,
+      "nodes": 1184,
+      "outside": 353,
+      "rate_max": -3.70340758157478e-05,
+      "roots": 360,
+      "tested_leaves": 419
+    },
+    "excess_ppm": 130,
+    "exit": {
+      "integer_nodes": 136,
+      "mm_s": 1729903,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729902213418,
+        1729902213419
+      ]
+    },
+    "gap_um_s": 127615,
+    "lower_microdays": 302207186,
+    "offset_ppm": 247,
+    "sha256": "932b1ff6d49716c2be92d1b6a347f5619df43278c5a5e85aef85d69ea0371518",
+    "spare_ug": 263640000,
+    "tag": "c16",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 21484,
+      "leaves": 40761,
+      "nodes": 80802,
+      "reused": 5491,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 136,
+      "mm_s": 1729775,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729774908801,
+        1729774908802
+      ]
+    },
+    "width_seconds_upper": 5738
+  },
+  "c17": {
+    "contact": {
+      "lower_y": 7.685531392793436,
+      "nodes": 1182,
+      "outside": 354,
+      "rate_max": -0.0002562884452860792,
+      "roots": 360,
+      "tested_leaves": 417
+    },
+    "excess_ppm": 135,
+    "exit": {
+      "integer_nodes": 136,
+      "mm_s": 1729907,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729906909665,
+        1729906909666
+      ]
+    },
+    "gap_um_s": 131615,
+    "lower_microdays": 302204631,
+    "offset_ppm": 249,
+    "sha256": "6c13c2d1d6d50da1b0ae0f169a562e2dd82e40996a6dc0d5969ba305489f0e0e",
+    "spare_ug": 273780000,
+    "tag": "c17",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 32337,
+      "leaves": 72535,
+      "nodes": 144350,
+      "reused": 11770,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 136,
+      "mm_s": 1729776,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729775019771,
+        1729775019772
+      ]
+    },
+    "width_seconds_upper": 5959
+  },
+  "c18": {
+    "contact": {
+      "lower_y": 7.674304140111479,
+      "nodes": 1076,
+      "outside": 353,
+      "rate_max": -0.0004031904079083645,
+      "roots": 360,
+      "tested_leaves": 365
+    },
+    "excess_ppm": 99,
+    "exit": {
+      "integer_nodes": 136,
+      "mm_s": 1729873,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729872940280,
+        1729872940281
+      ]
+    },
+    "gap_um_s": 97615,
+    "lower_microdays": 302223022,
+    "offset_ppm": 246,
+    "sha256": "0a4f5eb6306939709a347259617885f4da449f8d8fcaf1f68c67a338f4b2293f",
+    "spare_ug": 200772000,
+    "tag": "c18",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 35061,
+      "leaves": 55465,
+      "nodes": 110210,
+      "reused": 5617,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 136,
+      "mm_s": 1729776,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729775060552,
+        1729775060553
+      ]
+    },
+    "width_seconds_upper": 4370
+  },
+  "c21": {
+    "contact": {
+      "lower_y": 7.677736825871509,
+      "nodes": 1090,
+      "outside": 354,
+      "rate_max": -0.0003034686149709495,
+      "roots": 360,
+      "tested_leaves": 371
+    },
+    "excess_ppm": 100,
+    "exit": {
+      "integer_nodes": 136,
+      "mm_s": 1729874,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729873776860,
+        1729873776861
+      ]
+    },
+    "gap_um_s": 98615,
+    "lower_microdays": 302222511,
+    "offset_ppm": 250,
+    "sha256": "3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7",
+    "spare_ug": 202800000,
+    "tag": "c21",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 40791,
+      "leaves": 108308,
+      "nodes": 215896,
+      "reused": 17777,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 136,
+      "mm_s": 1729775,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729774981338,
+        1729774981339
+      ]
+    },
+    "width_seconds_upper": 4414
+  },
+  "c22": {
+    "contact": {
+      "lower_y": 7.67284095107119,
+      "nodes": 1072,
+      "outside": 353,
+      "rate_max": -5.814386627377849e-05,
+      "roots": 360,
+      "tested_leaves": 363
+    },
+    "excess_ppm": 86,
+    "exit": {
+      "integer_nodes": 140,
+      "mm_s": 1729860,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729859989340,
+        1729859989341
+      ]
+    },
+    "gap_um_s": 84615,
+    "lower_microdays": 302229663,
+    "offset_ppm": 249,
+    "sha256": "51614f9c1e88382847a96b9129b906b546add67c3a2e3ca5ec80509caef00c89",
+    "spare_ug": 174408000,
+    "tag": "c22",
+    "target_nm_s": 1729775385000,
+    "transport": {
+      "from_comparison": 43926,
+      "leaves": 92239,
+      "nodes": 183758,
+      "reused": 11369,
+      "roots": 720
+    },
+    "upper_microdays": 302273596,
+    "wet": {
+      "integer_nodes": 136,
+      "mm_s": 1729775,
+      "mpfr_nodes": 1920,
+      "nm_s": [
+        1729774839754,
+        1729774839755
+      ]
+    },
+    "width_seconds_upper": 3796
+  }
+}

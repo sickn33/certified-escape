@@ -1,0 +1,2 @@
+c07 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.

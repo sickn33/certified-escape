@@ -1,0 +1,43 @@
+\pagesec{Four graph coordinates for a timed outward leg}\label{sec:time}
+Let $t_*$ be the last zero of $p$ before the strictly outward exit. It exists since $p$ is continuous, the launch is circular and $p(t_f)>0$. For fixed $T$ add only $t_f-t_*\le T$ and write $S_T$ for the resulting supremum. Time before $t_*$ remains free. The earlier width below $\BandWidth\ms$ applies to whole-flight deadlines of at least 300 days. The bounds here concern a different supremum and cannot replace the bound on $S$. The four individual widths range from $\MinTimedGap$ to $\MaxTimedGap\ms$. The uniform width is $0.410\ms$ over the stated range of leg durations. One time unit lies between $16.29975859$ and $16.29975860$ days.
+
+\para{Radial confinement}
+Set $P_r=xp$ so that
+\[
+ (x^2/2)^{\cdot}=P_r,\qquad \dot P_r=e+1/x+xa_r,\qquad
+ \dot e=2(pa_r+wa_t).
+\]
+The sign certificate R0 gives $e\le U=7.1$ throughout the outward half by tensor Bernstein bounds on both layers. The integral of $(U+2/x)^{-1/2}$ from $1/8$ to 1 exceeds the horizons below by a rational left sum. Thus $x_*=x(t_*)>1/8$. Given $x_*\ge a$, let $E_0(a)$ bound energy there using $U$ and the estimates in Section~\ref{sec:inlet}. Take $K\ge\sqrt{E_0+2/a}$ and $G=\max(3,1/a+2a)$. Since $b<2$, for $\tau=t-t_*$,
+\[
+ \dot e\le4\sqrt{e+2/a},\quad e(t)\le E(\tau)=E_0+4K\tau+4\tau^2,\quad
+ \dot P_r\le G+\min(U,E(\tau)).
+\]
+One may regularize the square root at zero by adding a positive constant and taking a limit. Integrating twice gives
+\[
+ 1-x_*^2\le T^2\min\{U+G,E_0+G+4KT/3+2T^2/3\}.
+\]
+Iterate the implied lower bound on $x_*$ with downward rounding to $10^{-8}$. For $T=0.10$ the final lower radius is $0.97592070$. The scalar bound $E(T)$ alone gives $994.352\ms$.
+
+\para{A clock adapted to the terminal set}
+Normalize mass as before. If $e_f\le E_{\rm cut}=1+4T(K+2T)$ keep this bound. Otherwise $e>1$ throughout the leg by the work rate bound and $\dot P_r>0$. Define
+\begin{gather*}
+ L_t=(1-a^2)/2,\quad M\ge T(E_0+G+2KT+4T^2/3),\quad H_t=16T/25,\quad S_m=H_t/(1+H_t),\\
+ q=1-\frac{t_f-t}{T},\qquad
+ r=\frac{(1-x^2)/2-T(1-q)P_r}{L_t},\qquad y=P_r/M,\qquad u=s/S_m.
+\end{gather*}
+The clock uses the exit time of each flight in the proof. Positivity of $\dot P_r$ gives $L_t r=\int_t^{t_f}(t_f-v)\dot P_r(v)\,dv\ge0$. With $D_t$ an upper rounding of $(E(T)+G)T^2/(2L_t)-1$, the domain satisfies
+\[
+ 0\le r\le(1-q)^2(1+D_t q),\quad
+ 0\le y\le q,\quad 0\le u\le(1-q)(1+H_tq),\quad 0\le q\le1 .
+\]
+For $r$ integrate $G+E(Tq)$ forward with the remaining-time weight. After division by $(1-q)^2$ its integral is a convex quadratic bounded by the secant between the checked endpoints. For $y$ integrate from radial rest, using $\tau\le Tq$. For $u$ use $n-1\le 2T(1-q)/62.5$.
+
+\para{A timed graph}
+For each $T$ we fit a separate graph
+\[
+ B(r,y,u,q)=E_0+4KTq+4T^2q^2+0.004(1+q)+\mathcal N_\theta(r,y,u,q),
+\]
+where $\mathcal N_\theta$ has two width-eight tanh layers, a diagonal second weight matrix and an affine skip. It has 69 parameters. Recover $x^2=1-2L_t r-2T(1-q)My$, $P_r=My$, $s=S_m u$, and set $Y=B+2/x$,
+\[
+ d_B=\frac{T}{M}B_y-\frac{T^2}{L_t}(1-q)B_r.
+\]

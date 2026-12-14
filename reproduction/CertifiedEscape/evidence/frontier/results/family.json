@@ -1,0 +1,16 @@
+{
+  "lower_coeffs": [
+    "1729.774",
+    "-991",
+    "650"
+  ],
+  "lower_units": "m/s",
+  "parameter_ppm": 4451,
+  "pieces": 2048,
+  "positive_thrust_coefficients": 1484800,
+  "sha256": "83e9fd28cfa4fc17aea3eed6a7d5bd47f68b319154d2fdd2a40bdad167a41e30",
+  "thrust_degrees": [
+    28,
+    24
+  ]
+}

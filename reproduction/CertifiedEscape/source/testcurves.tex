@@ -1,0 +1,27 @@
+\pagesec{Covering every breakpoint with rational test curves}\label{sec:construct}
+The two comparison energies share a path, so their mass secant is evaluated at identical $(x,z)$. Use the last 1,254 pieces of the feasible reference arc of Section~\ref{sec:flight}. At reference time $t$ let $w>0$ denote transverse velocity, $p=\dot x>0$, $V=p^2+w^2$. Two positive cubic factors $\rho_i$ give $Y_i=\rho_i^2 V$, with $d\ell/dt=\sqrt V$. Define
+\begin{align*}
+ C&=p\dot p+w\dot w,\qquad D=x^2(w\dot p-p\dot w)-xwV,\\
+ A_i&=x^2(\rho_i\dot\rho_i V+\rho_i^2 C)+p,\qquad N_i=D\rho_i^2+w.
+\end{align*}
+Differentiating $E_i=Y_i-2/x$ and $z=p/\sqrt V$ gives $a_{\perp i}=N_i/(x^2\sqrt V)$ and
+\begin{equation}
+ a_{\parallel1}=\frac{A_1}{x^2\sqrt V},\qquad
+ a_{\parallel0}=\frac{\rho_0 A_0+\gamma x^2V(\rho_0^2-\rho_1^2)}{\rho_0x^2\sqrt V},\qquad
+ \gamma=\frac{b}{2ca}. \label{eq:forces}
+\end{equation}
+The second numerator enforces~\eqref{eq:dry}. Clear positive denominators in each squared norm test. The dry squared norm is convex in $\gamma$, so two endpoint checks cover a closed interval of $h$, also enclosing $62.58262<c<62.582621$.
+
+\para{Initializations}
+Every branch starts at $x_a=0.99999999$, $p=0$, $0.502<w<0.6$. These states are attainable at all masses in $[1,1.28]$. The dry join is reached physically at $n=1$ with speed at least the dry test speed and the same direction. At each high restart the initial velocity matches $\rho_1(p,w)$ exactly at its join. For $0.01\le h<0.23$ seven high branches use the radius $b/(1+h_{\rm upper})$ of their slab, including on the approach. For $0<h\le0.01$ one uses a single high branch, $\rho_0=\rho_1$ and the smaller disk of radius $b/1.01$. The mass term in~\eqref{eq:dry} then vanishes.
+
+For this initialization use the spiral of Section~\ref{sec:flight} at $k=1/5$. First lower circular speed by $10^{-4}$ with slope $-1/2$, hold at fixed radius, then restore speed symmetrically. The positive hold cost allows a post-ramp mass of $1.585$. The spiral has one radial speed maximum below $2k$, so its integrated acceleration is at most $q_i-q_a+4k$. Brake at $x_a$ with slope $-1/2$. This and the spiral cost less than $13.02$. Since $1.28\exp(13.02/62)<1.585$, a final hold supplies the desired mass. See \file{hinge/THEOREM.md}.
+
+\para{The unbounded interval}
+For $h\ge0.23$ fix $a=0.23$. At each high-stage prefix endpoint choose mass $1.23$. The scaled velocity has physical time increment $dt/\rho_1$. Since $\rho_1>0.85$, a stage of reference length $\Delta t$ consumes at most $\delta=b\Delta t/(0.85\,c_l)$, with $c_l=62.58262$. Test the whole stage with radius $b/(1.23+\delta)$ and its approach of duration $D_a$ with mass envelope $1.23+\delta+b(D_a-t)/c_l\le1.28$. Backward integration gives an admissible prefix for each endpoint, with a separately adjusted initial hold. Thus $E_1\le F_1$ without using~\eqref{eq:upperD}.
+
+\para{Exhaustion}
+Contiguous closed slabs, the short first interval and the unbounded last interval give 83 tests. Bernstein signs verify 1,031,936 approach pieces and 104,082 common pieces. A second implementation forms power polynomials with radial and transverse forces. Both give a minimum terminal floor of $1\,731\,007\,322\,785$ nanometres per second, on $[0.018042,0.024902]$. A separate pair of checks gives $1\,731\,086\,650\,825$ at the supplied hinge interval. Each value is rounded down from $1000\vel\sqrt{\rho_0^2V-2}$ at $x=1$. This completes the construction for Theorem~\ref{th:limit}.
+
+\para{Stability under a secant error}
+Allow a subtraction $\epsilon\in[0,1/2]$ on the right of~\eqref{eq:secant} and replace $(E_1-E_0)/a$ in~\eqref{eq:dry} by $(E_1-E_0)/a-\epsilon$. The trace exceeds $(1731.007322-1.423\epsilon)\ms$, or $(1731.092100-1.423\epsilon)\ms$ for $a=0.23$. To see this, reduce $\rho_0$ by $0.016\epsilon\tau/V$, with $\tau$ elapsed reference time from the dry join. The absolute perpendicular force decreases and the parallel force remains positive with negative $\epsilon$-derivative. For $h\le0.01$ keep the scale and use the spare thrust. The exit speed is concave in $\epsilon$, so two endpoint bounds suffice. The supplement \file{hinge/THEOREM.md} gives the derivative estimates and rational checks.

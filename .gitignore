@@ -1,0 +1,10 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+/.venv/
+/build/
+/paper.aux
+/paper.log
+/paper.out
+/CertifiedEscape.zip

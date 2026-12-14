@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these materials. Include the release version when reporting a reproduction."
+type: software
+title: "CertifiedEscape — reproduction software and evidence for AI-Assisted Discovery of a Mass-Interpolation Limit for Certified Low-Thrust Escape"
+version: "1.0.0"
+authors:
+  - family-names: "Lucioli"
+    given-names: "Niccolò"
+    orcid: "https://orcid.org/0009-0002-6012-442X"
+license:
+  - MIT
+  - CC-BY-4.0
+  - OFL-1.1
+preferred-citation:
+  type: unpublished
+  title: "AI-Assisted Discovery of a Mass-Interpolation Limit for Certified Low-Thrust Escape"
+  authors:
+    - family-names: "Lucioli"
+      given-names: "Niccolò"
+      orcid: "https://orcid.org/0009-0002-6012-442X"
+  year: 2026
+  version: "1.0.0"
+  notes: "Preprint. Accompanied by the CertifiedEscape reproduction archive."

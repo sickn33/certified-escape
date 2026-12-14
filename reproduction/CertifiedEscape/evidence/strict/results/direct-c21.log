@@ -1,0 +1,386 @@
+Archive clearance-c21.zip c9df9e8345929e50e3c408626be96d47e440fd9da560b278859a5fe7ae27e8db 1797233436.3882625
+QUANTITATIVE.md: OK
+attach.py: OK
+best.json: OK
+build.sh: OK
+c21.net: OK
+cert.py: OK
+check.cpp: OK
+clearance.json: OK
+curvature.h: OK
+exit_bound.cpp: OK
+gain.h: OK
+grid.in: OK
+grid.py: OK
+integer_trace.py: OK
+mp.h: OK
+neural.h: OK
+premise.zip: OK
+replay.py: OK
+reproduce.sh: OK
+strip.py: OK
+tag.txt: OK
+wedge.cpp: OK
+ANGULAR.md: OK
+COMPACT.md: OK
+CONTACT.md: OK
+COUPLED.md: OK
+DUAL.md: OK
+FOCAL.md: OK
+GUARD.md: OK
+KINETIC.md: OK
+LINEAR.md: OK
+NORMALIZATION.md: OK
+README.md: OK
+RICCATI.md: OK
+accel/fast.h: OK
+angularproof.py: OK
+audit_angular.py: OK
+b04.counter: OK
+b04.net: OK
+b06.counter: OK
+b06.net: OK
+base_field.py: OK
+baseline_control.py: OK
+bernK.py: OK
+best.json: OK
+build.sh: OK
+c21.csv: OK
+c21.dense: OK
+c21.negative: OK
+c21.net: OK
+c21.outside: OK
+c21.pts: OK
+cert.py: OK
+certified.csv: OK
+certify.py: OK
+check.cpp: OK
+close.py: OK
+cloud_dual.py: OK
+collect.py: OK
+compact_num.py: OK
+compile_focal.py: OK
+compile_guard.py: OK
+curvature.h: OK
+diagnose.py: OK
+discovery.py: OK
+discovery.zip: OK
+dual.cpp: OK
+dualize.py: OK
+extra.json: OK
+grid.in: OK
+grid.py: OK
+guardineq.py: OK
+guardproof.py: OK
+identity.py: OK
+improved.json: OK
+integer_orbit.py: OK
+integer_trace.py: OK
+jet.cpp: OK
+k3.json: OK
+lower.py: OK
+maximal.py: OK
+mp.h: OK
+neural.h: OK
+normalized.cpp: OK
+normalized.py: OK
+opt2.py: OK
+optguard.py: OK
+proof.py: OK
+r0.pts: OK
+release_case.py: OK
+replay.py: OK
+replay_reference.py: OK
+reproduce.sh: OK
+results/c21.cells: OK
+results/c21.collection: OK
+results/c21.diagnose: OK
+results/c21.expected: OK
+results/c21.independent: OK
+results/c21.log: OK
+results/c21.normal: OK
+results/c21.roots: OK
+results/c21.seam: OK
+results/c21.sharp: OK
+results/c21.trace: OK
+results/c21.train: OK
+results/compiler-env.txt: OK
+results/g/G1.json.last.exact: OK
+results/g/G1.log: OK
+results/h1.proof: OK
+results/k2.last: OK
+results/k2.log: OK
+results/local-env.txt: OK
+results/lower-run.txt: OK
+results/shape.log: OK
+results/training-env.txt: OK
+seam.py: OK
+shape.cpp: OK
+shape_design.py: OK
+sharp.cpp: OK
+sharper.json: OK
+stress.py: OK
+test_fast.cpp: OK
+test_trace.py: OK
+trace.cpp: OK
+trace_replay.py: OK
+transcript.py: OK
+validate_improved.py: OK
+zero.net: OK
+Exact Bernstein and negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+Contact comparison 1.000003 1.8158288772283147 0.0005 0.00021
+Independent Bernstein check passed for 4096 pieces
+{
+  "pieces": 4096,
+  "exit_floor_nm_s": 1729775385283,
+  "lower_um_s": 1729775385,
+  "lower_bounds_times_1e24": [
+    242812139122414985484747,
+    10000000000000000,
+    2802460660180594000000000,
+    538905481947529200000000,
+    8016244838077963
+  ],
+  "minimum_index": [
+    2841,
+    0,
+    4095,
+    0,
+    2842
+  ],
+  "order": [
+    "inner_radius",
+    "outer_except_final",
+    "final_radial_speed",
+    "transverse_speed",
+    "cleared_thrust_polynomial"
+  ]
+}
+Independent rational tanh tests 80 interval tests 4096
+Reference floor at z=0.9374204 in um/s 1735460050
+Reference bracket on x=1 and shell in nm/s with interval counts [1735460051983, 1735460051984, 70] [1735460572068, 1735460572069, 74]
+c21 {"dominated": 536362, "elapsed_s": 2833.09, "leaves": 3253334, "nodes": 6505228, "rejected_mutations": 10, "roots": 1440}
+c21 physical_nm_s 1730122267244 1730122267245 70 shell_nm_s 1730122786575 1730122786576 92
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+b04 raw violation strictly beyond the comparison graph
+b06 raw violation strictly beyond the comparison graph
+negative controls passed
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+Without the analytic comparison: STATE 1 0.65551898809438303 0.65552055744602633
+Perturbed candidate rejected WITNESS 6 13 1 0.059709250873723363 -0.056587371580343881 0.072877291421186124 0.010004599245704515 0.010005393803632412
+CENTERED_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 1 0
+SIGN dm [7, 3, 4]
+CLOSED dm 1 0
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 19 5
+SIGN powered [54, 18, 26]
+CLOSED powered 285 16
+COMPACT_GUARD_PASS
+FOCAL_ARRAY_PASS 112
+SIGN H [7, 3, 4]
+CLOSED H 1 0
+SIGN ang [7, 2, 3]
+CLOSED ang 1 0
+SIGN mass [7, 3, 4]
+CLOSED mass 37 8
+SIGN dm [7, 3, 4]
+CLOSED dm 7 3
+SIGN drift [9, 3, 4]
+CLOSED drift 1 0
+SIGN tail [27, 9, 0]
+CLOSED tail 49 8
+SIGN powered [54, 18, 26]
+CLOSED powered 4029 25
+COMPACT_GUARD_PASS
+REPLAY c21 7 53dc0b155b204bca4f39a23117f2d99095c7ed38f551e2e0108c97149503543a 3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7
+SHARED_DRIVER ecde75701af0b906e05ed544f35d83b96db5014da6ab2e6c8854eef02233a14a d8633f3068aeb3eb934a8832bcb176ca01db722c28269f032fb3a9bdfab70d7d
+WAVE 1 398591 1019
+WAVE 6 4897344 1896
+WAVE 11 6505203 3
+WAVE 12 6505228 0
+SHARED_COVERAGE c21 1440 6505228 536362
+ROW 0 1604 True 1797235824.0519907
+ROW 1 1846 True 1797235824.0520196
+ROW 2 4460 True 1797235824.0520353
+ROW 3 20944 True 1797235824.0520504
+ROW 4 231814 True 1797235824.0520654
+ROW 5 1408632 True 1797235824.0521104
+ROW 6 1056558 True 1797235824.0521483
+ROW 7 1386674 True 1797235824.0521812
+ROW 8 1641152 True 1797235824.0522022
+ROW 9 245052 True 1797235824.0522168
+ROW 10 144942 True 1797235824.052232
+ROW 11 185500 True 1797235824.0522466
+ROW 12 45938 True 1797235824.052261
+ROW 13 48416 True 1797235824.0522752
+ROW 14 24654 True 1797235824.052289
+ROW 15 18728 True 1797235824.0523033
+ROW 16 18924 True 1797235824.0523179
+ROW 17 19390 True 1797235824.052333
+FULL DIRECT CHECK c21 3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7 6505228 1730122786575 1730122786576 1730123 347615 1733301 identical_counts True
+{
+  "id": "c21",
+  "sha256": "3c7c2bd7889ea320569eb3d1c8744740a50e172f35c5f27033579829f1e976f7",
+  "strip_boxes": 2488,
+  "lower_V": 2.9968366050121555,
+  "lower_A": 2.639964547563866,
+  "lower_B": 2.666447033942525,
+  "upper_derivative": 1.0019950474852262,
+  "upper_cost": 0.000999991057390256,
+  "terminal_boxes": 1920,
+  "trace_lo_nm_s": 1730005408421,
+  "trace_hi_nm_s": 1730005408422,
+  "ceiling_mm_s": 1730006,
+  "gap_um_s": 230615,
+  "integer_shell": [
+    1730005408421,
+    1730005408422,
+    148
+  ],
+  "integer_physical": [
+    1730004889069,
+    1730004889070,
+    142
+  ],
+  "premise_sha256": "e3826f6d0d1ea3dabfa4fe8e15891a7ec3ba85cadf16af601b4295d7bd124a41",
+  "strict_boxes": 6505228,
+  "strict_ceiling_mm_s": 1730123,
+  "total_differential_boxes": 6507716
+}
+c21 rejected wrong member, corrupted archive, zero network and gain 0.003
+The last perturbation is an inconclusive derivative bound, not a trajectory counterexample.
+STRICT_DIRECT_PASS c21 c9df9e8345929e50e3c408626be96d47e440fd9da560b278859a5fe7ae27e8db 1797235833.8301444

@@ -1,0 +1,42 @@
+\pagesec{A learned mass correction and an incoming comparison}\label{sec:graph}
+The supplied grid stores two $37\times41$ arrays $U,H_g$ on $18\times20$ rectangles. Each cell interpolates the nine values at local tensor nodes $0,\frac12,1$. Shared edge values agree by quadratic interpolation. Let $h_g$ be the exact binary64 value of decimal $0.1$, $d=\min(1,(n-1)/h_g)$ and $W_g=U+d(H_g-U)$. All 3,034 entries are fixed. Define
+\begin{align}
+ s&=\frac{n-1}{n-1+1/20},\qquad \frac1n=\frac{1-s}{1-19s/20},\quad s_n=20(1-s)^2,\nonumber\\
+ W_R&=W_g+\Delta_\theta(x,z,s),\qquad
+ \Delta_\theta=\alpha^\top\tanh\!\left(B\tanh(A[x,z,s]^\top+f)+g\right)+k.\label{eq:net}
+\end{align}
+The hidden widths are both eight or both twelve, with 113 or 217 binary64 parameters. A zero final layer gives exactly $W_g$. The last five percent of mass above dry mass occupies half the new axis. At the other end $s=1$ the inverse mass and $s_n$ vanish continuously.
+
+\para{Incoming motion}
+During a dive the orbital radius limits the available distance for building inward radial speed. Write $j=xw$ for signed angular momentum. For $p<0$ impose $p^2\le H(x,j,n)$. Set $L=1.000003$, $t=1-x/L$, $y=x/L$, $\sigma=\min(t,1/2)$, $u=\sqrt{ty}$,
+\begin{gather*}
+ F_c=\min\{(1-t^2)^{-1},625/369\},\quad Q=F_c j^2/L,\quad Q_c=\min(Q,1),\\
+ a(d)=\min\{0.0171-d/200,147(1-d)/5200\}.
+\end{gather*}
+Define the following shape, with $K,D$ evaluated at $(\sigma,Q_c)$ and $v_c=2\sigma$,
+\begin{align*}
+ K&=\frac{32+Q_c(14+34\sigma+68\sigma^2+3Q_c)}{200}
+   +\frac{Q_c^7}{100}\big[35v_cQ_c+(12v_c^4+110v_c^6)(1-Q_c)\big],\\
+ 1000D&=1008+\sigma[250+\sigma(1900\sigma-560)]\\
+ &\hspace{9mm}+Q_c[110+\sigma(800-225\sigma)+Q_c(200-150\sigma-120Q_c)],\\
+ A_c&=\frac{b}{1+h_gd}+0.0005+0.00021t-a(d)uD,\quad
+ U_c=\frac{(1-Q_c)(1-tyKQ_c)}{L^2y},\\
+ H&=2(L-x)(A_c+U_c).
+\end{align*}
+From C13, augment $K$ before use by $10^{-6}\sum_{i,j}a_{ij} B_i^6(v_c)B_j^9(Q_c)$ with Bernstein basis $B_i^m$. The eleven positive integers $a_{ij}$ and indices are in \file{extra.json}. Both compiled formulas and both derivatives are checked coefficient by coefficient. Earlier runs use their archived formulas.
+
+\para{A second restriction}
+For C14 onward, while $p<0$ and $x\ge9L/25$, also require $p^2\le H_2$. With $\xi=\sqrt{t}$ and $q=\min(j^2/L,13/20)$ put
+\[
+ H_2=2L\xi^2 h_2,\qquad h_2=\frac b{1+h_gd}+0.0005001+\frac{(1-q)y-\xi A}{x^2}.
+\]
+The tensor Bernstein degrees of $A$ in $(5\xi/4,20q/13,d)$ are $(6,3,3)$. Divide the 112 integers of \file{k3.json} by $10^{12}$. C17 extends the test to $111L/400$ (\file{EXTENSION.md}). From C19 also use \file{sharper.json} at the same scale. Lemma~\ref{lem:contact} applies at each cutoff.
+
+\para{Composition}
+For $z<0$ substitute $j^2=x^2(1-z^2)Y$ into $Yz^2-H$. The expression is strictly increasing from a negative value to positive infinity, by the derivative bounds below. Let $Y_G$ be the least root over $H$ and all applicable $H_2$. Use
+\begin{equation}
+ W=\begin{cases}
+  \min(W_R,Y_G-2/x),&z<0,\\ W_R,&z\ge0 .
+ \end{cases}\label{eq:min}
+\end{equation}
+All bounds stay positive, so only $W_R$ is active near $z=0$. At ties check each active member.

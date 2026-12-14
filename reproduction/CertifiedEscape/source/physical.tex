@@ -1,0 +1,35 @@
+\pagesec{Turning a strict margin into a speed interval}\label{sec:flight}
+\para{Translate the mass argument}
+Evaluate the verified graph at $\nu=n+\epsilon$, with $0<\epsilon\le0.00025$. Then $\dot\nu=\dot n$. In the grid plus neural part take $Y=W_R(x,z,\nu)+2/x$. The coast test is unchanged. At contact the physical thrust disk has radius $b/(\nu-\epsilon)$ instead of $b/\nu$. Thus the powered rate increases by exactly
+\begin{equation}
+ D=\frac{b\epsilon\,\nu^{-2}}{1-\epsilon/\nu}
+       \sqrt{4+(1-z^2)(W_{R,z}/Y)^2}.\label{eq:offset}
+\end{equation}
+On each powered box rule out contact, prove $D<10^{-3}$, or verify $r_1<-\sup D$ with the box upper bound fixed. The second option uses the strict test. Include all incident formulas.
+
+For $H$, the increase in~\eqref{eq:guard} is $2b\epsilon S_1/(n\nu)$ at full thrust, with $S_1^2=1+x^2H_j^2/(4H)$. On $Q<1$, use $H_j=-4(L-x)F_cjB_c/(L^2 x)$ and $j^2\le L/F_c$. Hence $S_1^2\le1+2tF_c B_c^2/(L^2 A_c)$ and $S_1<1+0.84t$ as in Section~\ref{sec:verify}. On the clipped side $S_1=1$. For each $H_2$ use $S_2$ of that section, or one after clipping. Since $2b\epsilon<10^{-3}$ both incoming inequalities retain strict sign.
+
+\para{A second maximum}
+To control the competing peak near $z=0.54$, subtract
+\[
+ P_*=\big[\min\{0.07(x-0.85),\,0.038(z-0.25),\,0.22(0.71-z),\,1.0125-\nu,\,0.0045\}\big]_+ .
+\]
+Test each active face with the physical thrust disk. At $x=1$ and $\nu\le1.005$ subtract $0.0045$ between knot 13 and the midpoint of knots 15 and 16 and zero elsewhere. This terminal estimate keeps both limits. See \file{masslift/THEOREM.md}.
+
+\para{A flight at unit throttle}
+Prescribe $T_B=c(n_i-1)/b$ and $n(t)=1+b(T_B-t)/c$. In days this duration is $82179727/271872$. Construct a reference radius and transverse speed $w_*$ with inverse thrust strictly inside the disk of radius $b/n(t)$. For the final arc use 4,096 Hermite pieces, quintic in $x$ and cubic in $w_*$, of total length $D_f<1.166$. With local time $t$ and $M=1.0000001+b(D_f-t)/c_l$ verify $n\le M$ and
+\[
+ b^2x^4>M^2[(x^2\ddot x-xw_*^2+1)^2+x^2(x\dot w_*+pw_*)^2].
+\]
+Two polynomial tests verify radial clearance, an outward exit and speed above $1729.775385\ms$.
+
+First wait on the circular orbit, spiral to $x_a$ and ramp $w_*$ linearly there for $3/2$ units. Set $q_i=x_i^{-1/2}$, $q_a=x_a^{-1/2}$, $D=q_i-q_a$, $k=1.1$, $q=(q_i+q_a+D\cos(2kt/D))/2$, $x=q^{-2}$ and $w_*=q$ over a half cosine. The two components are $\ddot x$ and $-\dot q$. Since $\sin^2(2kt/D)\le4(q-1)/D$ and $(q-1)/q^4\le27/256$, we have $|\ddot x|<0.45$ and $0.45^2+k^2<(b/n_i)^2$. Ramp endpoint tests give strict slack and positive waits for all five paths (\file{mission/}).
+
+Keep the radius history and solve
+\[
+ \dot w=-pw/x\ \pm\sqrt{(b/n)^2-(\ddot x-w^2/x+1/x^2)^2}.
+\]
+The signs bracket $\dot w_*$ uniformly in a tube on each smooth piece. On short subintervals starting from $w_*$, one switch from plus to minus spans the reference endpoint by continuity. Finitely many such switches suffice.
+
+\para{Exact mass replacement}
+At fixed $T$, any flight ending at mass $N$ can end at any mass in $[\max(1,n_i-bT/c),N]$ with the same radius history and terminal position and velocity. Increase throttle to $\lambda+\rho(1-\lambda)$ with constant $\rho$ chosen by fuel balance. After the last zero of the mass difference the new thrust acceleration uniformly exceeds the old on compact subintervals. Use the same scalar fields with the new modulus. On short intervals vary two switches $+,-,+$. Varying the first, the second is fixed continuously by matching terminal $w$ through strict scalar order. The extremes lie below and above the reference, so $\int w/x\,dt$ can also be matched. Dyadic intervals accumulating at the last zero join with bounded $\dot w$ (\file{mission/PROJECTION.md}). For $T\le T_B$, a circular coast, rotation and mass replacement realize every earlier exit speed at $T$ under full power.

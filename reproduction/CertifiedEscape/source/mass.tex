@@ -1,0 +1,35 @@
+\pagesec{A lower bound on the trace of a certificate}\label{sec:sep}
+A piecewise affine mass model often assigns one interpolating layer to the low-mass region and a constant value to the rest. The following theorem permits every positive breakpoint distance, as well as a wider class of shapes. It needs only the powered test, with a weak sign.
+
+\begin{theorem}[Uniform mass-interpolation limit]\label{th:limit}
+Let $F$ have the regularity of Lemma~\ref{lem:contact}, allowing the inward switches of Section~\ref{sec:model}. Suppose it covers all reachable states of positive speed from the prescribed launch, including exits. Require $r_1\le0$ on $Y>0$ for every incident formula, including limits from above at dry mass and at a mass breakpoint. For some $h>0$ let $a=\min(h,0.23)$. Set $F_0=F(x,z,1)$, $F_1=F(x,z,1+a)$. Assume
+\begin{align}
+ (F_n)_{1+}&\ge (F_1-F_0)/a &&(z\ge0), \label{eq:secant}\\
+ (F_n)_{(1+h)+}&\ge0 &&(\text{all }z,\ \text{only if }h<0.23). \label{eq:upperD}
+\end{align}
+The conditions apply to each incident formula on the indicated mass side. Then
+\[
+ \boxed{\tr(F)\ \ge\ 1731.007322\ms .}
+\]
+If $0.1\le h\le0.100001$, the lower bound improves to $1731.086650\ms$.
+\end{theorem}
+Concavity in physical mass on the first outgoing layer implies~\eqref{eq:secant}. A constant tail implies~\eqref{eq:upperD}. In particular the spatial representation is arbitrary, as is the incoming mass dependence strictly below the breakpoint.
+
+\begin{proof}
+Compare two energies $E_i$ on one path $(x,z)$ parameterized by arclength $\ell$. On the paths used here transverse speed is positive. Write $Y_i=E_i+2/x$ and resolve vectors in the polar frame along $(z,\sqrt P)$ and $(\sqrt P,-z)$. Use primes for arclength derivatives. Choose auxiliary vectors obeying
+\[
+ x'=z,\qquad z'=P(1/x-1/(x^2Y_i))+\sqrt P\,a_{\perp i}/Y_i,
+ \qquad \|\mathbf a_i\|< b/(1+ia).
+\]
+At $F_i=E_i$, project~\eqref{eq:hjb} onto this vector. The support function strictly exceeds its value in the open disk since the parallel coefficient is 2. Hence, along the fixed-mass trace,
+\begin{equation}
+ F_i'>2a_{\parallel i}+\frac{b(F_n)_{(1+ia)+}}{c\sqrt{Y_i}}. \label{eq:comp}
+\end{equation}
+The full consumption term survives this projection. For $h<0.23$, initialize $E_1\le F_1$ and propagate $E_1'=2a_{\parallel1}$. Equations~\eqref{eq:upperD} and~\eqref{eq:comp} preserve the inequality. For $h\ge0.23$ we obtain $E_1\le F_1$ by reachability of each prefix endpoint instead.
+
+On the outgoing path initialize $E_0\le F_0$ and impose
+\begin{equation}
+ E_0'=2a_{\parallel0}+b(E_1-E_0)/(ca\sqrt{Y_0}). \label{eq:dry}
+\end{equation}
+At equality, \eqref{eq:secant} and $E_1\le F_1$ imply $F_0'>E_0'$. Strict right increments for every incident formula preclude a left endpoint of an interval of violation. A subsequence on one closed piece suffices at a seam. The high test may restart at any independently proved value at the same $(x,z)$, while the dry energy stays continuous. The finite construction on the next page supplies the inequalities and endpoint values.
+\end{proof}

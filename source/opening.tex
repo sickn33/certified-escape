@@ -1,0 +1,15 @@
+\maketitle
+\begin{abstract}
+\noindent
+We bound the supremum of hyperbolic excess speed in a planar two-body escape problem. A feasible flight exceeds $1729.775385$ metres per second. We show how the choice of mass interpolation limits the precision of a class of upper bounds. Under the stated contact and coverage conditions, a graph affine on three intervals of physical mass with fixed breakpoints and a constant tail must report a full dry exit trace above $1729.888986\ms$, regardless of spatial resolution. At a residual margin of $10^{-3}$, this floor rises to $1730.122527\ms$. We combine a neural correction to a fixed grid with analytic bounds on inward motion to obtain $\StrictV\ms$ at that margin. A mass translation and a local angular correction give $\BestV\ms$ under a separate strict-sign test. The flight and the resulting Hamilton--Jacobi barrier certify global near-optimality to within $\GapV\ms$. We document the role of a general-purpose AI model in developing the proofs and the software used to check their numerical premises.
+\end{abstract}
+
+\sectiontitle{How much improvement remains?}
+For Case 319 the published ceiling was $1736.935\ms$~\cite{case}. The inherited finer grid gives $1735.461\ms$. We ask how close a particular flight comes to the supremum $S$ of hyperbolic excess speed over all admissible controls and finite exit times. In the model of Section~\ref{sec:model}, Theorem~\ref{th:result} gives
+\[
+  \boxed{1729.775385\ms < S \le \BestV\ms .}
+\]
+No admissible trajectory improves on our flight by as much as $0.085\ms$. To see why spatial refinement alone can fall short, consider the largest speed a certificate allows across all outward directions at dry mass. This \emph{trace} may include unreachable states. We compare several energies on one path to bound that trace from below, then construct a certificate outside the restricted family.
+\fig{separation}{In A and B arrows start at lower bounds on certificate traces (Theorem~\ref{th:pair}). Diamonds mark certified ceilings for the hybrid trace. Each panel measures differences from its own diamond. Only C brackets a physical optimum.}
+\para{The two AI roles}
+Lucioli reports that he directed Astra 6.3 (OpenAI) in developing the theorems, analytic deductions and verification software. A separate 217-parameter network supplies the nonlinear term in \BestID{}. Section~\ref{sec:free} distinguishes the author's account from the computational record.

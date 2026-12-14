@@ -1,0 +1,16 @@
+REJECT bernstein-join
+REJECT radial-join
+REJECT bernstein-radial
+REJECT radial-radial
+REJECT bernstein-physical
+REJECT radial-physical
+REJECT bernstein-direction
+REJECT radial-direction
+REJECT bernstein-slope
+REJECT radial-slope
+REJECT bernstein-index
+REJECT radial-index
+REJECT grid-tensor
+REJECT grid-substitution
+REJECT readout
+COMPACT_NEGATIVE_PASS 15

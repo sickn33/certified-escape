@@ -1,0 +1,33 @@
+\pagesec{Can three affine mass layers match the learned graph?}\label{sec:mechanism}
+\para{The shape of the first layer}
+By Section~\ref{sec:construct} with $a=0.23$, a trace at most $1730.775385\ms$ requires a dry secant deficit above $0.2225$ on the arc, forcing $F_{nn}>1.9347$ somewhere for $C^2$ graphs. For $h=h_g$ the grid cancels in
+\begin{equation}
+ \mathcal D=\frac{\Delta_\theta(x,z,s(1+h))-\Delta_\theta(x,z,0)}{h}
+       -20\,\partial_s\Delta_\theta(x,z,0). \label{eq:deficit}
+\end{equation}
+Freezing C09 above the hinge preserves the strict ceiling $1730.705\ms$. All 2,996,666 nodes pass, including 49,708 on the new right face. The gain can survive a constant tail.
+
+\fig{mass}{Trace floors by breakpoint distance (left) and enclosures of~\eqref{eq:deficit} for C09 (right). Each segment covers its entire slab.}
+
+\begin{theorem}[Several mass interfaces]\label{th:pair}
+Use the coverage and regularity of Theorem~\ref{th:limit}. Suppose $F$ is affine on consecutive mass intervals from dry mass, then constant. Allow arbitrary fixed breakpoints and spatial coefficients. The dry trace satisfies the following strict lower bounds in m/s.
+\[
+ \begin{array}{c|cc}
+  \text{Affine intervals} & r_1\le0 & r_1\le-0.001\\ \hline
+  2 &1729.972568&1730.217597\\
+  3 &1729.888986&1730.122527
+ \end{array}
+\]
+\end{theorem}
+\begin{proof}
+For three intervals, use four energies on the same path from knot 1560. Truncate the breakpoint excesses at $0.06,0.10,0.23$. At a cap use independent prefix tests as in Section~\ref{sec:construct}. At a true tail $H$ use the zero right derivative. Write $M,N$ for the interior tests and $D$ for a dry test. For ordered excesses $u\le v\le w$ check
+\[
+ M(u)\ge D+q_0u,\quad N(v)\ge M(u)+q_1(v-u),\quad H(w)\ge N(v)+q_2(w-v)
+\]
+and their cap versions. At equality the secants give $F_n\ge q_i$ on the right. Apply~\eqref{eq:comp} from tail to dry, allowing a parallel boost below $0.0005$ in the strict case. Seven dry tests cover seven ranges of the first breakpoint. Each row may restart at a verified launch value or continue below its previous endpoint.
+
+Use $Y=rV$ with $r$ cubic in time and affine on strips of widths $1/400,1/200,1/100$ for $M,N,H$. With charges $q_i\le0$ fixed per strip and time piece the secants reduce to vertices including diagonal cuts. The perpendicular force is affine in mass, the positive parallel force convex by $-q_i/\sqrt r$. On strips of width $\delta$ reduce the endpoint thrust radii by $1-\delta^2/4$, since linear interpolation of $1/n$ overestimates it by a relative factor at most $1+\delta^2/4$. Two exact calculations check 42 initial families and 202,880 tests per margin (\file{cascade/}). Omitting $M$ and starting at knot 2842 gives the two-interval test with 17 families and 60,192 tests (\file{layers/}).
+\end{proof}
+
+\para{A separate control}
+With the incoming comparison, replacing the network by any affine function of radius, direction cosine and compactified mass forces a trace above $1732.350\ms$ under the same positivity and coverage tests. Two calculations exclude the four real coefficients by necessary contact inequalities (\file{affine/}).

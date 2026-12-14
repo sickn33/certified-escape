@@ -1,0 +1,97 @@
+{
+  "c02": {
+    "implied": 9646,
+    "nodes": 2375646,
+    "roots": 1440
+  },
+  "c03": {
+    "implied": 12950,
+    "nodes": 2716002,
+    "roots": 1440
+  },
+  "c04": {
+    "implied": 11860,
+    "nodes": 2792174,
+    "roots": 1440
+  },
+  "c05": {
+    "implied": 15162,
+    "nodes": 2447810,
+    "roots": 1440
+  },
+  "c06": {
+    "implied": 20610,
+    "nodes": 3393980,
+    "roots": 1440
+  },
+  "c07": {
+    "implied": 17025,
+    "nodes": 2344322,
+    "roots": 1440
+  },
+  "c08": {
+    "implied": 18745,
+    "nodes": 2782300,
+    "roots": 1440
+  },
+  "c09": {
+    "implied": 21107,
+    "nodes": 3066904,
+    "roots": 1440
+  },
+  "c10": {
+    "implied": 21962,
+    "nodes": 2870206,
+    "roots": 1440
+  },
+  "c11": {
+    "implied": 21258,
+    "nodes": 3414330,
+    "roots": 1440
+  },
+  "c12": {
+    "implied": 21384,
+    "nodes": 3398184,
+    "roots": 1440
+  },
+  "c13": {
+    "implied": 22406,
+    "nodes": 3324502,
+    "roots": 1440
+  },
+  "c14": {
+    "implied": 39868,
+    "nodes": 3081288,
+    "roots": 1440
+  },
+  "c15": {
+    "implied": 733836,
+    "nodes": 6275592,
+    "roots": 1440
+  },
+  "c16": {
+    "implied": 754473,
+    "nodes": 6755742,
+    "roots": 1440
+  },
+  "c17": {
+    "implied": 2590788,
+    "nodes": 17890020,
+    "roots": 1440
+  },
+  "c18": {
+    "implied": 683646,
+    "nodes": 7146184,
+    "roots": 1440
+  },
+  "c21": {
+    "implied": 536362,
+    "nodes": 6505228,
+    "roots": 1440
+  },
+  "c22": {
+    "implied": 589263,
+    "nodes": 8180524,
+    "roots": 1440
+  }
+}
