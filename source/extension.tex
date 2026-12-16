@@ -1,0 +1,46 @@
+\pagesec{A mass-interpolation limit from short secants}\label{sec:short}
+Why does the limitation in Theorem~\ref{th:pair} persist beyond affine interpolation? The comparison needs a one-sided slope at the left endpoint of each active interval. The graph between the endpoints may even dip below their chord.
+
+\para{The test}
+At each $x\in[R_E/R,1]$ and $z\in[-1,1]$, fix $f(n)=F(x,z,n)$. For $p<q$ write $D_p(u)=(f(u)-f(p))/(u-p)$ and $C_{p,q}=D_p(q)$. Require
+\begin{equation}\label{eq:short}
+ \forall r<C_{p,q}\quad\forall\eta>0\quad
+ \exists u\in\bigl(p,\min\{p+\eta,q\}\bigr)\quad D_p(u)>r .
+\end{equation}
+The witness may depend on the column, $r$ and $\eta$. At a terminal interface $p$ use the same test with threshold zero in place of $C_{p,q}$ and upper endpoint $n_i$. A right local minimum suffices there. The quantifier over every $\eta>0$ is essential. Checking any finite list of masses alone cannot establish this condition.
+
+\para{Which intervals enter}
+For $k=2$ or $3$, fix real excesses $0=a_0<a_1<\cdots<a_k$, independent of $x,z$. Take $(c_1,c_2)=(0.10,0.23)$ or $(c_1,c_2,c_3)=(0.06,0.10,0.23)$, respectively. Starting at $j=1$, apply~\eqref{eq:short} on
+\[
+ [p_j,q_j]=[1+a_{j-1},\,1+\min\{a_j,c_j\}].
+\]
+Stop after the first $j$ with $a_j\ge c_j$, including equality. If every $a_j<c_j$, apply the terminal test at $1+a_k$.
+
+For example, $(a_1,a_2,a_3)=(0.05,0.10,0.20)$ requires the intervals $[1,1.05]$ and $[1.05,1.10]$ only. Equality at the second cap ends the comparison before the third interval or a terminal test is needed.
+
+\begin{theorem}[Short right secants]\label{th:short}
+Assume the coverage and finite closed-piece regularity of Theorem~\ref{th:limit}, with the mass derivative continuous on each piece. Require $r_1\le-\sigma$ on each incident formula attaining the graph at a physical state with $Y>0$. If the tests above hold in every column, then $\tr(F)>L_{k,\sigma}$ with the following values in m/s.
+\[
+ \begin{array}{c|rr}
+ k & \sigma=0 & \sigma=0.001\\ \hline
+ 2 & 1729.972568269 & 1730.217597087\\
+ 3 & 1729.888986776 & 1730.122527596
+ \end{array}
+\]
+\end{theorem}
+\begin{proof}
+Fix a column and $p<n_i$. The secant $D_p$ is continuous to the right of $p$ on the open mass interval. Indeed the inward release of Section~\ref{sec:model} cannot produce a jump at fixed radius. Along any sequence $u\downarrow p$ one can pass to a subsequence on which the same formula $f_i$ is active. Its closed cell contains the endpoint. Continuity in mass gives $f_i(x,z,p)=f(p)$, so the secants on that subsequence converge to $\partial_n f_i(x,z,p)$. There are finitely many such slopes. Two distinct limits would give every intermediate slope along a sequence tending to $p$, by continuity of $D_p$ on the open interval. Thus the right derivative exists and every formula approached this way gives it. Condition~\eqref{eq:short} implies
+\[
+ f'_+(p)\ge C_{p,q}\quad\mbox{on an active interval},\qquad
+ f'_+(p)\ge0\quad\mbox{at a required terminal interface}.
+\]
+
+At a spatial seam take limits of columns for the same cell at fixed $p$. Use
+\[
+ F(x,z,q)\le f_i(x,z,p)+(q-p)\partial_n f_i(x,z,p).
+\] The left side is lower semicontinuous and the right side continuous on the cell. The terminal derivative inequality passes to the limit directly. At contact of the lower test energy $E_p$ with $F(x,z,p)$, the already established inequality $E_q\le F(x,z,q)$ therefore gives
+\[
+ \partial_n f_i(x,z,p)\ge\frac{E_q-E_p}{q-p}.
+\]
+This is the input needed for~\eqref{eq:comp}. Start with the terminal test or the reachable prefix at a cap and repeat the backward comparison of Theorem~\ref{th:pair}. The same force tests and endpoint estimates give the displayed floors before rounding to six decimals.
+\end{proof}

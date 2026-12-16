@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "Please cite the preprint when using these materials. Include the release version when reporting a reproduction."
 type: software
 title: "CertifiedEscape — reproduction software and evidence for AI-Assisted Discovery of a Mass-Interpolation Limit for Certified Low-Thrust Escape"
-version: "1.0.0"
+version: "1.1.0"
+date-released: 2026-12-16
+repository-code: "https://github.com/sickn33/certified-escape"
 authors:
   - family-names: "Lucioli"
     given-names: "Niccolò"
@@ -19,5 +21,6 @@ preferred-citation:
       given-names: "Niccolò"
       orcid: "https://orcid.org/0009-0002-6012-442X"
   year: 2026
-  version: "1.0.0"
-  notes: "Preprint. Accompanied by the CertifiedEscape reproduction archive."
+  version: "1.1.0"
+  url: "https://github.com/sickn33/certified-escape/releases/tag/v1.1.0"
+  notes: "Preprint. Lean 4 supplement available at https://doi.org/10.5281/zenodo.25301474."

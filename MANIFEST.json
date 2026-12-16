@@ -1,6 +1,6 @@
 {
   "title": "AI-Assisted Discovery of a Mass-Interpolation Limit for Certified Low-Thrust Escape",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "paper": "paper.pdf",
   "snapshot_sha256": "6266f4bd41dd51bdb2f81058fabcf7458f7830107c480bbcb2838a52a6565331",
   "scope": "All release files except MANIFEST.json and SHA256SUMS.txt. SHA256SUMS.txt also covers this manifest. The source comparison refers to the historical research snapshot.",
@@ -58,6 +58,18 @@
       "source": "reproduction/CertifiedEscape/source/clock.tex",
       "source_sha256": "827adb9fdcd6769c8c04da7283e500721f148ae88b530b99da9b56822a97c84f",
       "status": "revised"
+    },
+    {
+      "path": "source/extension.tex",
+      "source": null,
+      "source_sha256": null,
+      "status": "added"
+    },
+    {
+      "path": "source/formal.tex",
+      "source": null,
+      "source_sha256": null,
+      "status": "added"
     },
     {
       "path": "source/inlet.tex",
@@ -120,6 +132,12 @@
       "status": "revised"
     },
     {
+      "path": "source/shape.tex",
+      "source": null,
+      "source_sha256": null,
+      "status": "added"
+    },
+    {
       "path": "source/testcurves.tex",
       "source": "reproduction/CertifiedEscape/source/testcurves.tex",
       "source_sha256": "1600830d403ae015fb525e6822fee13f69cb8bea505138b3157d7e22ebe8ca0e",
@@ -138,6 +156,13 @@
       "status": "unchanged"
     }
   ],
+  "formal_supplement": {
+    "doi": "10.5281/zenodo.25301474",
+    "archive_digests": {
+      "CertifiedEscape-Lean-Compilatore.zip": "d16f3b35890dec8a59cd8ae7d108bb03e1c118723342be333c256e67271f5cef",
+      "CertifiedEscape-Lean.zip": "0768981d97e1991356c434ecf0be5bc735173ad4bcd4eff18c337241d0fd554f"
+    }
+  },
   "files": [
     {
       "path": ".gitattributes",
@@ -151,13 +176,13 @@
     },
     {
       "path": ".zenodo.json",
-      "sha256": "48f47aa444b483040612e3a796aaf64ffa9d8fa5234412b5fc1a8fe389e43482",
-      "bytes": 1619
+      "sha256": "1abb0967ea823691cec20e7d595c5cefbbac87e27dde9f79296c8ef807d31d93",
+      "bytes": 1922
     },
     {
       "path": "CITATION.cff",
-      "sha256": "dd16dfbb365fcfdd4620531cbfe3a069b8f13c01c245c9765d23a81ccac580f8",
-      "bytes": 854
+      "sha256": "cde9e37ad1be9dbf17d3b27e36640ff4339518060fb975da01db68233ab6dcdb",
+      "bytes": 1031
     },
     {
       "path": "LICENSE",
@@ -166,13 +191,13 @@
     },
     {
       "path": "LICENSE-CONTENT.md",
-      "sha256": "1a067beaf455e544db85766454f0a61b16a7e4a467895abaccef6a594c595553",
-      "bytes": 713
+      "sha256": "25235d5fb971d0a9551cfba2ba82f32ce922ce946a31811dcd48048e59497e27",
+      "bytes": 717
     },
     {
       "path": "README.md",
-      "sha256": "9e16f4b15b6884562e5ff941b25042ac0db9f20444c40866818bb33ddac09fed",
-      "bytes": 6772
+      "sha256": "f84649b3e448ea923da2efab7043b3444540308f9673340293bf4136013809ce",
+      "bytes": 9175
     },
     {
       "path": "figures/mass.pdf",
@@ -185,9 +210,224 @@
       "bytes": 38073
     },
     {
+      "path": "formal/CertifiedEscape-Lean-Compilatore.zip.sha256",
+      "sha256": "f15210e72ef87c7ee5fd4cee997a4a7aba6d973ce6d5a9f923a4c796864f1627",
+      "bytes": 103
+    },
+    {
+      "path": "formal/CertifiedEscape-Lean.zip.sha256",
+      "sha256": "20fe959bfd4841e29134740990be5d199c24c221a0750815cb5f8b0f6beb041a",
+      "bytes": 91
+    },
+    {
+      "path": "formal/INDEX.md",
+      "sha256": "df6b353833dc213440acd836a70e78f2092c67f0aa7effa3f08dd5f7da8b060c",
+      "bytes": 4035
+    },
+    {
+      "path": "formal/README.md",
+      "sha256": "afa04baadf1aced1a0ae3049620084e9beef64950e5f33ac645f9ad21188176b",
+      "bytes": 6729
+    },
+    {
+      "path": "formal/SHA256SUMS.txt",
+      "sha256": "3099aacde1bfca53ccc8aed8199912e77a868e8066cbb6d3859361d406209615",
+      "bytes": 194
+    },
+    {
+      "path": "formal/Verifica-Colab.ipynb",
+      "sha256": "59e0584a319a57f6f9e1ce512b9fc079d55ee03783153395e8ae731f0a2d2a86",
+      "bytes": 16446
+    },
+    {
+      "path": "formal/Verifica-Compilatore-Colab.ipynb",
+      "sha256": "db10291653fe450e12fd7377c9a2c9dea051e11c9823e81ab31387278cc31ff8",
+      "bytes": 11964
+    },
+    {
+      "path": "formal/axioms.json",
+      "sha256": "df2c7d4d5751bb12a2d987f60ae79a8649e63d6f434e698b8ad8a3e5c0d4bae6",
+      "bytes": 10750
+    },
+    {
+      "path": "formal/reports/JoinFull.log",
+      "sha256": "3a0d79eda5f5a1954e9e23be7a54d1b45cb7248a5635a7a6379e54f86fd84130",
+      "bytes": 2876
+    },
+    {
+      "path": "formal/reports/JoinReduced.log",
+      "sha256": "d575ea4fe57aaf383589eeb5ee480b0140ead400fad938ffb9514cecd280f8aa",
+      "bytes": 2485
+    },
+    {
+      "path": "formal/reports/summary.json",
+      "sha256": "134a4c7761d4827b7501ff1903a2b4829a34154fd08bf98607bd5e51f44279e1",
+      "bytes": 10196
+    },
+    {
+      "path": "formal/statements/Apophis/Charts.lean",
+      "sha256": "c7b273ae6afc32d47e758c406af044fd30f31106299849c70819910b586f1ed1",
+      "bytes": 3674
+    },
+    {
+      "path": "formal/statements/Apophis/DipGraph.lean",
+      "sha256": "993ae294ed628b5aa5a60652792ce09bbc0a72bf6b202f9275779e9d7a56b18a",
+      "bytes": 2149
+    },
+    {
+      "path": "formal/statements/Apophis/ExampleGraph.lean",
+      "sha256": "6c318af3d3d6cb963c06e93bbda8623124fd845b42d730b375dd78ba3b4c00ef",
+      "bytes": 2495
+    },
+    {
+      "path": "formal/statements/Apophis/Flight.lean",
+      "sha256": "7714fda13860fad6421d2767f122471be0df9f2fcdf7847362e7c67895f5e142",
+      "bytes": 2803
+    },
+    {
+      "path": "formal/statements/Apophis/LocalTests.lean",
+      "sha256": "cab34db43218a49a475aeb7ed954dc23ea3fd03c3c03f160acc6d3439fac34aa",
+      "bytes": 3798
+    },
+    {
+      "path": "formal/statements/Apophis/MassDerivative.lean",
+      "sha256": "52964e69458c6fb82fc72e462c01fc7d73aa44f9344e61f6750d0fe82b041c8c",
+      "bytes": 3929
+    },
+    {
+      "path": "formal/statements/Apophis/Prescribed.lean",
+      "sha256": "e5916b59d2bf4f8e53c77a88ec08364e2f68a071099e69616c3a117afb7f56f6",
+      "bytes": 2568
+    },
+    {
+      "path": "formal/statements/Apophis/RightSamples.lean",
+      "sha256": "2888b3b9c275f68e4528ca1eefb00b5df7f2b458e0d84a3de9ca2a9351204af0",
+      "bytes": 4898
+    },
+    {
+      "path": "formal/statements/Apophis/SampledLayers.lean",
+      "sha256": "9d2315bde6a25dcfc64d9a7a4d44cc16f3f603100c47f6d3fdb423d5499adbfb",
+      "bytes": 4477
+    },
+    {
+      "path": "formal/statements/Apophis/SlopeCriterion.lean",
+      "sha256": "f0b0912ef9fcca4b05078463dbd5be73c44e7d7790b9da44e85ee80d4af41de8",
+      "bytes": 2961
+    },
+    {
+      "path": "formal/statements/Certificates/Article.lean",
+      "sha256": "6fac1f2bcbb39cda908fac23c7cfc9c46bd1709b05c330f7d79cf9a72150f75a",
+      "bytes": 3923
+    },
+    {
+      "path": "formal/statements/Certificates/CompleteSpeed.lean",
+      "sha256": "44b19559d874fab5e4421bd44df8cd53cea6a8ed92a23e50c9747ab5dc563d1b",
+      "bytes": 2610
+    },
+    {
+      "path": "formal/statements/Certificates/Horizon.lean",
+      "sha256": "d9d69a8844142401b07e264e79005a058c30b7cf1c064274d8e61d9b2a4767e9",
+      "bytes": 2570
+    },
+    {
+      "path": "formal/statements/Certificates/Numerics.lean",
+      "sha256": "de22a3fe8a7d7ad4f16d45d35b9627cd56aa301422c2a89a4b0df16c055d732d",
+      "bytes": 2473
+    },
+    {
+      "path": "formal/statements/Certificates/RightChange.lean",
+      "sha256": "26d94deb24dba4da462297d4c86af475056125cbfbb14227cf67cf7fcf261c31",
+      "bytes": 2029
+    },
+    {
+      "path": "formal/statements/Certificates/SampledBounds.lean",
+      "sha256": "c248233a83a836ca937ef6e03b5c2be65eb2308e9fe6927a706b1b86c8eed2c7",
+      "bytes": 3508
+    },
+    {
+      "path": "formal/statements/Certificates/SampledExample.lean",
+      "sha256": "a30d3ee723a97a8182944b5bc255832e2dfbfe1337dafe70514adcb132a6d344",
+      "bytes": 917
+    },
+    {
+      "path": "formal/statements/Certificates/Sharp2.lean",
+      "sha256": "5d69c5465c2339eaa56b29111b2349ee5e9ad1c34a1957fbf40439e6423eeff1",
+      "bytes": 1426
+    },
+    {
+      "path": "formal/statements/Certificates/Sharp5.lean",
+      "sha256": "55ba1241f2bc59ebd4ed4ccb45048b476cea4416cbcd1cf50414a1286549c59e",
+      "bytes": 1567
+    },
+    {
+      "path": "formal/statements/Certificates/Synthesis.lean",
+      "sha256": "e992e83d0e52ffb35645abcbb87475d8d482c042d3522d830f2215f5b2efb603",
+      "bytes": 504
+    },
+    {
+      "path": "formal/statements/Certificates/Theorem2.lean",
+      "sha256": "83fcb52701930a65866bde13c939e9b4fb299cc49ba8a5f9c8ccd4b95b212a21",
+      "bytes": 1161
+    },
+    {
+      "path": "formal/statements/Certificates/Theorem4.lean",
+      "sha256": "7402f2d4d73a3836b3ae5643799dc9b6f775fa3c4c7e2863f7433e97d845a6a3",
+      "bytes": 2544
+    },
+    {
+      "path": "formal/statements/Certificates/Theorem5.lean",
+      "sha256": "53edc06696b99ed85a22f05a098d027535cb4eb679547b6e39ebe938f3ad9fb7",
+      "bytes": 1963
+    },
+    {
+      "path": "formal/statements/Certificates/Theorem6.lean",
+      "sha256": "04122d621bab676ac4f65cda84a00b4f3f94b758e24afbd20c67bac53c3edff6",
+      "bytes": 2414
+    },
+    {
+      "path": "formal/statements/Certificates/TrackReduction.lean",
+      "sha256": "366b9405b944e2315c9a128df66b0ec3454b1ead0c7ac54f698b620f76667743",
+      "bytes": 1759
+    },
+    {
+      "path": "formal/statements/Certificates/Tradeoff.lean",
+      "sha256": "4ffdb8e052a17123e78b24bdea351b091847530e79f8c6723025ce3ab741c79c",
+      "bytes": 3126
+    },
+    {
+      "path": "formal/statements/Compiled/Extra.lean",
+      "sha256": "b99f3795f86d67ffaac81438f64d5dbf8843116fe8d7a67e8fcb852660e22ec6",
+      "bytes": 419
+    },
+    {
+      "path": "formal/statements/Compiled/Free.lean",
+      "sha256": "ed3c3fffb271739452350a8ebf060e045a1751d5fb1084f478d8e8aa6fb3fecc",
+      "bytes": 614
+    },
+    {
+      "path": "formal/statements/Compiled/Full.lean",
+      "sha256": "7627fbd9c6927eaa0c0bd1b2ab17deef6bf34ecbb0ffed2c09348bd0c07a4937",
+      "bytes": 1587
+    },
+    {
+      "path": "formal/statements/Compiled/Main.lean",
+      "sha256": "fdd5cfc438e51e8e71ed6627f4795aa2dcdccc18d05dd1a2ac56755cfef0faf0",
+      "bytes": 417
+    },
+    {
+      "path": "formal/statements/Compiled/Overlay.lean",
+      "sha256": "9be57b565f9a0e4f2cf1dbb07c9d9e4b12fd2d815ee116a43101f7f180e471ee",
+      "bytes": 399
+    },
+    {
+      "path": "formal/statements/Compiled/Reduced.lean",
+      "sha256": "52b1bf8ed363d4745fb492903bbc4aec14ea026b8228b168ddccd1fa2fe7517c",
+      "bytes": 1112
+    },
+    {
       "path": "notes/Evidence.md",
-      "sha256": "ac7cfaa0a6a5d4c695683b6eaa18110ecc65a763f8b8337b57a038e54231ad94",
-      "bytes": 6300
+      "sha256": "315f96bd3c549a7a741f87bb55b7d9f71059973682805f1b62798cd3765224c6",
+      "bytes": 7909
     },
     {
       "path": "notes/Log-excerpts.md",
@@ -196,18 +436,18 @@
     },
     {
       "path": "notes/Research-record.md",
-      "sha256": "0bbf113034ba2859901232c4a029467a7790ccb91a8e69516b0c25dfc5713f9f",
-      "bytes": 5247
+      "sha256": "ff4f9fc981c8c0dfc980b6ae6d9ee9d56bb896be0a0d103806e2733cc9d6b478",
+      "bytes": 5965
     },
     {
       "path": "paper.pdf",
-      "sha256": "01a60d3b59b51c05fc7b346a10fece836d6be6d89c42766e319e2b7b706f2556",
-      "bytes": 267542
+      "sha256": "5c3ac75529aae3e8059e61157ee1f645d9777fd0d718e7e9ad153b9a8467907a",
+      "bytes": 286316
     },
     {
       "path": "paper.tex",
-      "sha256": "c20883c2bb9543a62bad2b0f61802d187dc9c9e802cc7716e949b07cda191ea3",
-      "bytes": 3978
+      "sha256": "e359f3279ebe3025d1e07c8dcba89bdd8bb15c5431715ca2ce033088d68f4028",
+      "bytes": 4053
     },
     {
       "path": "reproduction/CertifiedEscape/README.md",
@@ -6920,6 +7160,16 @@
       "bytes": 3277
     },
     {
+      "path": "source/extension.tex",
+      "sha256": "93eb9c58894060261a18ee95c39cbb8f2e67bf7396979a739afdc296d4e45b30",
+      "bytes": 3743
+    },
+    {
+      "path": "source/formal.tex",
+      "sha256": "b4162b71667c63b8c679365d0f6d00136e0a2c7ec5c7edc9b3e1885530066ef8",
+      "bytes": 4135
+    },
+    {
       "path": "source/inlet.tex",
       "sha256": "23437746e5e7a8e69d8efd398b67bc60fc4c78f4fba763ad42923846a8177061",
       "bytes": 3966
@@ -6946,8 +7196,8 @@
     },
     {
       "path": "source/opening.tex",
-      "sha256": "d17dad2a9e39fad89c8580f8e9a7f6f72ac89f8323660d3e4c06e9aab18289e2",
-      "bytes": 2454
+      "sha256": "7f0ef5b61c51cc7f8f318f170ff4939d83be9b9469598b11fa2292b5349f50a7",
+      "bytes": 2346
     },
     {
       "path": "source/outcome.tex",
@@ -6961,13 +7211,18 @@
     },
     {
       "path": "source/references.tex",
-      "sha256": "ced1769fcbf33c3edfde2a4fa5c24e9d266d6df11d24242c98730ef504084a02",
-      "bytes": 4434
+      "sha256": "3d7f4c689a7fe05c51e96851daaec373676c9dce593f32720531b697c02dbd9b",
+      "bytes": 4455
     },
     {
       "path": "source/review.tex",
-      "sha256": "44122da210389e74ed1cf9d4ac67f247315a2d5a45ff0c1eb9f4c200647e0975",
-      "bytes": 4448
+      "sha256": "f4d7d00c3768150ea89cc5e2990e34e344c788d0c90aa7239a84078e8a2c3279",
+      "bytes": 4552
+    },
+    {
+      "path": "source/shape.tex",
+      "sha256": "dd10aff70d864f29579ba95bf5cd1e520d5060ccbfa8b6c4b1d1bcbafafda841",
+      "bytes": 3594
     },
     {
       "path": "source/testcurves.tex",
@@ -6985,9 +7240,14 @@
       "bytes": 1064
     },
     {
+      "path": "tools/check_formal.py",
+      "sha256": "193219c16c220c3a6aef969a838a8dda14fd5ba638d7e02a590abb1f010471c9",
+      "bytes": 6606
+    },
+    {
       "path": "tools/check_release.py",
-      "sha256": "4caed46d8d7be73637834054b880e2918c345a163c15554389bd2eaae8932326",
-      "bytes": 5837
+      "sha256": "1b73376a6cf043620ae7391c01e34b6813f3b1636329ff9800a3237b9cbf6505",
+      "bytes": 5886
     },
     {
       "path": "tools/fonts/Barlow-Bold.ttf",
@@ -7016,7 +7276,7 @@
     },
     {
       "path": "tools/rebuild.py",
-      "sha256": "665158ec083f7c075ba4a4c69da13dbcbe126a748024b8a141791b4c4f7a7923",
+      "sha256": "d29949a64b5a13ff42225324e5641eeed56656a7ef0108bce7b083f5f339042d",
       "bytes": 2325
     },
     {

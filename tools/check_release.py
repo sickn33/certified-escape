@@ -123,6 +123,8 @@ def compare():
 
 
 if __name__ == '__main__':
+    from check_formal import verify
     files()
     compare()
+    verify()
     print('RELEASE_CHECK_PASS')

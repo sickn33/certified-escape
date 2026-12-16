@@ -1,0 +1,34 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+52b1bf8ed363d4745fb492903bbc4aec14ea026b8228b168ddccd1fa2fe7517c  .work/compiler/Compiled/Reduced.lean
+NATIVE_INPUT Extra 5f8b4e9ace6758645ba9ac2ba6e9952fcd8ec864f5aa9902ccd23b083d9b11c7 f24deda88e7d895175f7a83d7b0cfbe302d624ff7caf881a4515524b7b1b3b7b
+NATIVE_INPUT Free a801633460b392f379859c55e796572a1b1a39a27335c9bcccc9fd00942bb9ee 78afd7b98809ea8c0414ef1acd8eb2b7b8c9ed4f75623994f83e0957db7a5cd6
+NATIVE_INPUT Main 74a45cf0aba86ec10e67f21536c2b290dc2573222864c9eae33ba1839e24bbeb d17ab73c02db30a3f97fc7211fa544215b10f8755aa04976e3100313ce124fb1
+NATIVE_INPUT Overlay 5beadba0c17a016a9817ae71fdbb04d9ca2e522b42ac1b596f212e8bdc11747b 0bd5f0c099a4b05b09485fcade1c1f298b5ee840908d3760681169725b5aae44
+COMPILING Compiled/Reduced.lean 52b1bf8ed363d4745fb492903bbc4aec14ea026b8228b168ddccd1fa2fe7517c
+'Compiled.all_claims_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Extra.0.Compiled.byCompilerExtra._native.native_decide.ax_1_1,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1]
+'Compiled.four_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Extra.0.Compiled.byCompilerExtra._native.native_decide.ax_1_1,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1]
+'Compiled.compiler_results_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Extra.0.Compiled.byCompilerExtra._native.native_decide.ax_1_1,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1]
+'Compiled.by_tracks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1]
+NATIVE_LINK Reduced 399b1d8390c0a3c5007420350d7502901bf6a48ef7c4a3f6a1090f63eaf50068

@@ -1,5 +1,9 @@
 # How the result was developed
 
+## Scope of the revision
+
+The account below concerns the original [version 1.0.0](https://doi.org/10.5281/zenodo.25190586). Under Niccolò Lucioli’s direction, OpenAI Codex assisted in developing the Lean 4 formalization, identifying and proving the short-secant extension, preparing the revised text and assembling the verification records. The 217-parameter network remains a fixed numerical input to the escape certificate. It did not supply the formal proofs. The [claim index](../formal/INDEX.md) links to the statements and distinguishes explicit premises from native evaluations. The formalization does not establish historical priority for the extension or authenticate the account of the research process.
+
 ## Roles and evidence
 
 **Author's account.** Niccolò Lucioli reports that he directed Astra 6.3 (OpenAI) in developing the scientific and technical work. He attributes the theorem formulations, analytic deductions, search code, verification programs and manuscript draft to the model under his direction. The project instructions identify several choices made by Lucioli. He kept the preceding paper separate, fixed the benchmark and inherited grid, requested a small hybrid network with a zero readout, specified a margin check before lowering the ceiling and reserved at least one quarter of training samples for boundary faces. He requested a certified width below 1 m/s before extending the problem to four coordinates.

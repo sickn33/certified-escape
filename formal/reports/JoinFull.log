@@ -1,0 +1,40 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+7627fbd9c6927eaa0c0bd1b2ab17deef6bf34ecbb0ffed2c09348bd0c07a4937  .work/compiler/Compiled/Full.lean
+NATIVE_INPUT Extra 5f8b4e9ace6758645ba9ac2ba6e9952fcd8ec864f5aa9902ccd23b083d9b11c7 f24deda88e7d895175f7a83d7b0cfbe302d624ff7caf881a4515524b7b1b3b7b
+NATIVE_INPUT Free a801633460b392f379859c55e796572a1b1a39a27335c9bcccc9fd00942bb9ee 78afd7b98809ea8c0414ef1acd8eb2b7b8c9ed4f75623994f83e0957db7a5cd6
+NATIVE_INPUT Main 74a45cf0aba86ec10e67f21536c2b290dc2573222864c9eae33ba1839e24bbeb d17ab73c02db30a3f97fc7211fa544215b10f8755aa04976e3100313ce124fb1
+NATIVE_INPUT Overlay 5beadba0c17a016a9817ae71fdbb04d9ca2e522b42ac1b596f212e8bdc11747b 0bd5f0c099a4b05b09485fcade1c1f298b5ee840908d3760681169725b5aae44
+NATIVE_INPUT Window c7edbf08594ee63086657bec66f45beb941d47e9fdef154a8254f5e07277a10c b219e199725dbb2700a6c87ab62445fe2e6ddf936c17778b98a218cc097f25ae
+COMPILING Compiled/Full.lean 7627fbd9c6927eaa0c0bd1b2ab17deef6bf34ecbb0ffed2c09348bd0c07a4937
+'Compiled.finite_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Extra.0.Compiled.byCompilerExtra._native.native_decide.ax_1_1,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1,
+ _private.Compiled.Window.0.Compiled.byCompilerWindow._native.native_decide.ax_1_1]
+'Compiled.compiler_results' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Extra.0.Compiled.byCompilerExtra._native.native_decide.ax_1_1,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1,
+ _private.Compiled.Window.0.Compiled.byCompilerWindow._native.native_decide.ax_1_1]
+'Compiled.speed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1]
+'Compiled.deadline_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Overlay.0.Compiled.byCompilerOverlay._native.native_decide.ax_1_1]
+'Compiled.continuous_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Compiled.Free.0.Compiled.byCompilerFree._native.native_decide.ax_1_1,
+ _private.Compiled.Main.0.Compiled.byCompilerMain._native.native_decide.ax_1_1,
+ _private.Compiled.Window.0.Compiled.byCompilerWindow._native.native_decide.ax_1_1]
+NATIVE_LINK Full b861ec80d3e023d1932ac22ef9c836eba4a5c17a93cf283d46ca42f2c0516c69

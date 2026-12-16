@@ -17,7 +17,7 @@ def main():
         for area,pattern in [('source','*.tex'),('figures','*.pdf'),('results','*.tex')]:
             (d/area).mkdir()
             for f in (ROOT/area).glob(pattern):shutil.copyfile(f,d/area/f.name)
-        env=dict(os.environ,SOURCE_DATE_EPOCH='1797206400',TZ='UTC')
+        env=dict(os.environ,SOURCE_DATE_EPOCH='1797379200',TZ='UTC')
         engine=['tectonic','--keep-logs']
         if opt.offline:engine.append('--only-cached')
         subprocess.run(engine+['paper.tex'],cwd=d,env=env,check=True)
@@ -26,8 +26,8 @@ def main():
         ref=ROOT/'paper.pdf';built=d/'paper.pdf'
         if shutil.which('pdfinfo'):
             info=subprocess.check_output(['pdfinfo',built],text=True,env={**env,'LC_ALL':'C'})
-            assert re.search(r'(?m)^Pages:\s+14\s*$',info)
-            print('PAGES 14')
+            assert re.search(r'(?m)^Pages:\s+17\s*$',info)
+            print('PAGES 17')
         if shutil.which('qpdf'):subprocess.run(['qpdf','--check',built],check=True)
         if shutil.which('pdftotext'):
             def body(p):return subprocess.check_output(['pdftotext','-layout',p,'-'])

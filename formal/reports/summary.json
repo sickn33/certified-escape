@@ -1,0 +1,233 @@
+{
+  "additional_recompiled": 145,
+  "article_dependencies": 19060,
+  "article_replayed": 19060,
+  "c09_arc_segments": 1254,
+  "checked_cases": 83,
+  "checked_shared": 83,
+  "clock4_nodes": 3281832,
+  "clock_replay_nodes": 5530114,
+  "clock_tasks_matched": 22538,
+  "combined_reduced": {
+    "commitment": "4cb203ed144f4747db99714eaedeff166aa9795702477dcff8fa05d2f8432443",
+    "generated": 17411,
+    "missing": 0,
+    "total": 23638
+  },
+  "compiled_decisions": [
+    "scheduled22",
+    "Bands.C22.deadlineTests",
+    "parallel .principal",
+    "parallel .secondary",
+    "parallel .continuum"
+  ],
+  "compiled_nodes": 8021566,
+  "complete": true,
+  "direct_matches": 10620,
+  "duration_kernel_jobs": 8162,
+  "duration_kernel_nodes": 132978,
+  "duration_nodes": 132978,
+  "duration_replay": {
+    "firstjoins": {
+      "command": "firstjoins-36efe94067",
+      "ledger": "5713dd461ffe3ba9e59d593c1aee8880d8032de5798f3ee436d8af037466be1f",
+      "manifest": "33849296bc68ead81bd94b340f2bd0e3e1beba810c10a0bfb36074665e6cfba5",
+      "objects": {
+        "Certificates.Horizon16": "d37eb70c1320ff740c530a505a5ffc9981e63d926b5132b551fec1c47bf29ad5",
+        "Certificates.Horizon21": "dee876bf93bf61624d0347a334dd45a715f827499901bd1c8a0385cad7627582",
+        "Certificates.Horizon5": "a9f18db531d702e82718fca014ed4292c95f3f0c9f809a7ba6cd49fa7d31bc53",
+        "Replay.Tracks22": "71db25c599d934252aacf48c78ea53de3c01ad29d33ad0a267204106ae82b538",
+        "Replay.Tracks24": "eb3e3cfe908377bb1031709775b233ce9a04664f5b219e7777b4d6e38a959b83",
+        "Replay.Tracks25": "e02b29859cb94683e512841fd012f6c31400ff83710e138f46010228e8bd5168",
+        "Replay.Tracks26": "af497dec7d9663bc046c9358e5bc44b6609755917188e7f1d5b9347bd13e7aeb",
+        "Replay.Tracks27": "5054ef213f75dc549501bd887115b55c9ab3842d949b2503a716640cbc3820d4",
+        "Replay.Tracks28": "a8381f49bf124befd3e3fdbb7f3341291fb71225b1bab49a68b1de12dce4fb79",
+        "Replay.Tracks29": "798206cc222be215aa0199434ae7c4d6e9c6f1e326ef586a5564b1d45dd61895",
+        "Replay.Tracks30": "5febf9a51e97922bee241121914782d094ec9687997c5b69498afe2cd31f734f",
+        "Replay.Tracks31": "3bb7ac0afeb35d2d502c0acc5d531b45a32d41e6c337b02f10c4803c8ecdcb46",
+        "Replay.Tracks32": "9b05c780781ee8672a53c025c7dfbac79830c01efe99bbb88dddb3850a227287",
+        "Replay.Tracks33": "5d3d999f18014341d74fefb5ffafc87eddf6d5639922e795bad86b1e9d096c63",
+        "Replay.Tracks34": "0e1ee2d018245ec931cb32a1adc1554f0c0a080f79610759afbf97ee9014dc76",
+        "Replay.Tracks35": "e3e680c30b7f5d64243eebea1e415a241ecbdc84cb22664be9c2cc9d2624a076",
+        "Replay.Tracks36": "c1bd1d2d0f1620d39b37d22cdab15984f712f66db33ed998520013192874d8f6",
+        "Replay.Tracks37": "a73b143d3d223657d075ba5273cc1815728fddad7b5d7439dab0dc6211d0b340",
+        "Replay.Tracks38": "1ea98ff29cb0b25acc5b59a78d76a6894aaedfd083a715037e15ba9931387313",
+        "Replay.Tracks39": "e18796a41d49213adf126cc99748b515ec05806e370503ed2d721371f086a636",
+        "Replay.Tracks44": "c3be071fd1597248ec018a25f3a3ff3bac5e314b857bd4ecbbba9192150c5ed8",
+        "Replay.Tracks45": "41b0ba763aae825403f113263b4a4c9dd94a94342c324c4a4cb2e7350551663c",
+        "Replay.Tracks46": "f720dde9c598b4eaccc5162596276a6ee1145dbfe914902e6a84f3e37942f23b",
+        "Replay.Tracks47": "90e2edf63e4c879b1597c63183d0194d5c059083c7f431a26292bc8f93387281"
+      }
+    },
+    "lastjoins": {
+      "command": "lastjoins-91da8c53fb",
+      "ledger": "4f41b9b7fe9582a67390b388b29c46921adf4fc180683391a9df212f7405b2f6",
+      "manifest": "b814aeb392557551d8a0c47ce06e46875d09aac534a05520598c49df846ff48f",
+      "objects": {
+        "Certificates.Horizon": "8394fdd7f138715ddd5bfa6e742f353dbbbf4bc94f7129a6e46b94c096c84234",
+        "Certificates.Synthesis": "be6f823b6542b8a28a3522d7810a2e5b645741344eb98f39743f3f6437cc628e",
+        "Replay.Tracks20": "044f117a8b5f33303fb94625621c37bf36f710c539cafb882bf2b329c37362e3",
+        "Replay.Tracks21": "55209ec140b0c705d07d960621c32c395b0bb34a77b944547b1f7071efa20a7a",
+        "Replay.Tracks23": "775cae2c38eecd01e1a8f8c679560cc23f4430880a41ce134634867313737c83",
+        "Replay.Tracks40": "12e2bfd3c83ae7afe432bb744e25bb97ee348c9e504ef1680586d31bbd881923",
+        "Replay.Tracks41": "1b94ca10d35be747c86d72a98588e5b790270ceaa1196ef6dba3ea7be447d649",
+        "Replay.Tracks42": "97108c5b752076ef87db70ea7af919e4f37019159aafa023ae590a5b3212d1c9",
+        "Replay.Tracks43": "ba651690dd7561a096ada460511b220b9ebc697cf5064b7914343303d707f3ff"
+      }
+    }
+  },
+  "first_pass_complete": true,
+  "kernel_all22": false,
+  "kernel_duration_complete": true,
+  "kernel_duration_ids": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "kernel_overlay": false,
+  "kernel_residuals": [
+    "1732.350",
+    "1735.400"
+  ],
+  "kernel_segments": 966,
+  "layer_tests_per_margin": {
+    "three": 202880,
+    "two": 60192
+  },
+  "localized_profiles": 384,
+  "manual_premises": {
+    "Additional deadline bounds": [
+      "scheduled22",
+      "deadlineTests"
+    ],
+    "C09, local slope gaps and first-layer curvature": [],
+    "Certificates.Horizon.all_results": [
+      "scheduled22",
+      "C22.deadlineTests",
+      "parallel .principal",
+      "parallel .secondary"
+    ],
+    "Certificates.Horizon.window": [
+      "scheduled22",
+      "parallel .principal"
+    ],
+    "Certificates.article_of_four": [
+      "scheduled22",
+      "C22.deadlineTests",
+      "parallel .principal",
+      "parallel .secondary"
+    ],
+    "Certificates.numerical_results": [
+      "scheduled22",
+      "C22.deadlineTests",
+      "parallel .principal",
+      "parallel .secondary",
+      "parallel .continuum"
+    ],
+    "Other unshifted results": [
+      "scheduled22",
+      "checkFlow (P and R)",
+      "otherTest (16 additional nonlinear models)"
+    ],
+    "Right derivative growth on outgoing columns and interior curvature": [],
+    "Sampled slopes and necessary interval deficits": [],
+    "Section 9, four real coefficients": [],
+    "Table 2 and Table 3": [
+      "scheduled22",
+      "checkFlow (P05, P08, P10, P12)"
+    ],
+    "Theorem 4": [
+      "scheduled22"
+    ],
+    "Theorem 6, work list": [
+      "scheduled22",
+      "parallel .principal",
+      "parallel .continuum"
+    ],
+    "Theorems 2, 5 and chord extension": []
+  },
+  "nodes": 213353950,
+  "nodes_shared": 213353950,
+  "open": [],
+  "panel_nodes": 2115304,
+  "paper_theorems_2_and_5": true,
+  "proposition3_recompiled": 9,
+  "publication": "0c5f05fa916658d54ba88b1808ed045d827958fbe273051d62de14aade3ff5eb",
+  "published_pdf": "01a60d3b59b51c05fc7b346a10fece836d6be6d89c42766e319e2b7b706f2556",
+  "registered_sources": 29397,
+  "repeat_goal": 24823,
+  "repeat_total": 24823,
+  "reports": {
+    "additional": "5fd10eb98fe1f8b790434b69f2bcb67d98d4b442e953cb90a60203093d9bb472",
+    "amplitude": "406d1f0973e66b7ac810c446441f570261445f72a0ad7f9dc39e76cc9437c9d0",
+    "analytical": "21cba5cc6a80287f99892c98f005448d94c3a8bc9164f840f32615fc735c86fd",
+    "arc": "0f78e587a0f2934e29038be91b66c5c50e71643b7cd92bfd0d9a196f46e30bc2",
+    "article": "ccd03660e31891e5cc3e82c5e19dff830669af99e20df4ea71a4ed26f6aac888",
+    "batch": "fccba8a11ae249391479a0d327e286d9ea5b0a0a635c54ab7d64f1e1906f1c12",
+    "clock4": "878780a14a53bc73b0cf89dbdec333bc05ae7a68846f552362d31118de6ac386",
+    "clocks": "afa16c9323830e196e01bc434eedc7b56e4fe8e2a964b93f3b2aee4895f67c18",
+    "continuum": "acc56334eebc184f273b20e4ade440a0ba56390bee74e36f0aa8525735ec31fc",
+    "coverage": "e3d6a2b364825c4741ad2c7936ac07eab8dfb7c0a286f8a176837509a2261203",
+    "decisions": "4d193d9fef79951ba510059e7a0f27a592821412b1fa5d836d95e4e41c8580a5",
+    "direct": "c2a05a0e975e3ec91141c7f9727a379d0e0ba610a1d07db0a8a1901f96327330",
+    "durations": "f937717f3b3b007fa3386166363cf2ce03bdef970e7be350c3f3f1e4f996f071",
+    "fresh": "d4e74943baa00ddbed66dca03aa3d68c859a86c88b40cea4ae6a04b284575068",
+    "guides": "5d960703184db003356b330a831a8c37c1716a89e4ced5536b276a3c4b0b1c4d",
+    "hulls": "6263be085cabc281b409b0f7a64d1f1b0a99341ba6e15ae5573b1d54786ad99b",
+    "isolated": "4cc8ec56bdc011ea1a7f124009b0554bd9ed8573e9a6d269cc2c8a757a2c6008",
+    "kernel": "4f03689e1fa41718b2f249c3ef490a851bc62d51fc134cf88be090f9ddb9fe48",
+    "modules.tsv": "caa7ae5e306c1e2ded4660bf3e25177d146dc3d190f17767848cc1146c3b792d",
+    "numerical": "076db4a49aaf2f0854d670aa87b07050b8aaa2e2d974b88fccde6ad06dd58cdf",
+    "overlays": "0bb007be846de0de925095b6e821aaf289a0c2e036b079d85896f54e36dc9662",
+    "panel": "ca85aeb58ab294416b4568bf992255f2f0000ad243d0bd1e0e7fc40ccc216539",
+    "parallel": "23f69d145061da0cb7b74c7f5697f25f7a27e7251159d92a53be22444cdad897",
+    "rates": "f20965621da8659f5ceb83024fd2d4cd58832f5b645293936e0333603f46cf5e",
+    "rejoined": "82f95eb11855281559ed58f29b1ed1496d67e17f75eeed257315cf2b59c40a7b",
+    "rejoinedmargin": "586077b10d160330d8338829978e32deab8b724cf57eba061d5cff272541a858",
+    "rejoinedstable": "9df8fa6ec402c4d5caaf5f0ea7fcf108904f3b9d3dae10fee5593385ecb55840",
+    "rejoinedtwo": "a2c833168a1767f5e5e929bbb1ac69f54955b929b5e4bb8c0d89a8d255655747",
+    "release": "a030215d98af3d0164e9050618c7de96d729547d2f187931797bdebed1252648",
+    "repeat": "66269f9b5baec20c9b60abda78801d8e8e05341f742ddf9734dcd4c1994915d3",
+    "residual": "0cab5325ffe473d6691cc633c2e98f5036cf436ac652764e2da87fd1b445d130",
+    "resume": "665bfd5c34c6fceb6d9760500e987544efab0723d9fba7d8cd2338df2a7c357e",
+    "second": "687a706cebde058396ba427a2bb13b8317309d5c08e991ddf996b9ed7deaa350",
+    "shared": "fb7639d7e154c82efa417ccc38631b43d873401233210cdf5d6d1b97bb6718c8",
+    "tables": "61f6f5ed4dbfee0bc778c3452d8da91d8c6f1d9d68f6107a159fc58376db5b1b"
+  },
+  "scope": "Audit of evidence. A compiled evaluation, an external interval replay and a kernel proof are distinct.",
+  "second_pass": 22804,
+  "secondary_certificate_replay": 73,
+  "sources": 29397,
+  "stability_recompiled": 85,
+  "theorem2_pool": 9878,
+  "theorem2_recompiled": 170,
+  "theorem5_recompiled": 25,
+  "theorem5_verified_objects": 4440,
+  "total_layer_tests": 526144,
+  "verified_lean_hjb": 2491452
+}

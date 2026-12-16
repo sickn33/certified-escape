@@ -1,0 +1,42 @@
+\pagesec{What the Lean verification establishes}\label{sec:lean}
+The formalization separates three questions. Does the comparison follow for every graph satisfying its hypotheses? Do the finite certificates cover all parameter values? Which concrete interval computations enter the physical bounds? We use Lean and Mathlib 4.36.0. The displayed decimal bounds in the statements denote exact rationals embedded in the reals.
+
+\para{Interpolation bounds}
+The proofs of Theorems~\ref{th:limit}, \ref{th:pair} and~\ref{th:short} use only the standard axioms \file{propext}, \file{Classical.choice} and \file{Quot.sound}. The hypotheses about graphs, regularity and coverage remain explicit. Breakpoints range over ordered positive reals. For each fixed set of breakpoints the comparison applies to arbitrary spatial coefficients satisfying those hypotheses.
+
+The two-interval comparison has $1,254$ pieces and $48$ rows per piece. The three-interval comparison has $2,536$ pieces and $80$ rows per piece. For each of the two margins the kernel checks $60,192+202,880$ rows, hence $526,144$ in all. A row certifies inequalities throughout its interval. The joining and coverage proofs connect the rows to the real parameters in the theorem. The extension reuses the same certificates. The kernel also checks the example and the slope and curvature conclusions of Section~\ref{sec:geometry}.
+
+\para{Numerical bounds}
+The feasible full-power flight gives $S>1729.775385283\ms$ without a compiled decision. For the upper bound Lean proves an implication from an explicit finite check on C22. A separate module discharges the check by \file{native\_decide}. The resulting proof relies on the Lean compiler and runtime in addition to the kernel. The tighter bounds obtained from the same data are
+\[
+ 1729.775385283\ms < S \le 1729.859989341\ms,\qquad
+ S-S_{\rm full}<0.084604058\ms ,
+\]
+where $S_{\rm full}$ denotes the supremum for the prescribed full-power family at $T_B$. The rounded bounds of Theorem~\ref{th:result} are unchanged.
+
+\para{Dependencies}
+The same distinction applies to the timed models. The table counts distinct compiled decisions in the indicated derivations. A repeated name denotes the same calculation.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Conclusion & Compiled decisions & Count\\
+\midrule
+Theorems 2, 5 and 7, feasible flight & None & 0\\
+Theorem 4, free-time enclosure & C22 & 1\\
+Theorem 6, interval and four horizons & C22, principal models & 2\\
+Whole-flight deadline bounds & C22, deadline tests & 2\\
+Joint numerical result & All above and secondary models & 4\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Theorem~\ref{th:clock} covers every real $T$ in the stated interval. The kernel checks all 28 interpolation bands, including 966 flow segments. This removes a fifth compiled decision from the joint result. The earlier proof also calls the compiled check for the continuous family. In the reduced proof \file{Horizon.full\_traces} supplies those results directly. The \href{https://lean-lang.org/doc/reference/latest/ValidatingProofs/}{axiom reports} distinguish the two proofs.
+
+\para{Reproduction}
+The \href{https://doi.org/10.5281/zenodo.25301474}{Lean supplement} includes the proof sources, certificates, logs and two notebooks. The guide \file{formal/README.md} maps claims to declarations and distinguishes inspection of records from a fresh build. The separate scientific replay covers 83 numerical cases in 19 groups. The audit uses the \href{https://doi.org/10.5281/zenodo.25190586}{original version 1.0.0} as a fixed numerical reference. Node counts depend on the subdivision algorithm. The source of a bound is its proof or the verified calculation on which that proof depends.
+
+\para{Attribution and scope}
+Under Lucioli's direction, OpenAI Codex assisted with the Lean development, the extension and the preparation of this revision. These checks concern the stated model, definitions and coefficients. They do not establish priority, an exact optimizer or a performance bound in a perturbed force field.

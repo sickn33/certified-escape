@@ -1,6 +1,6 @@
 {
   "title": "AI-Assisted Discovery of a Mass-Interpolation Limit for Certified Low-Thrust Escape",
-  "description": "<p>For the planar two-body escape benchmark Case 319, a feasible flight and a Hamilton–Jacobi barrier enclose the supremum of hyperbolic excess speed in an interval of width 0.084615 m/s. Under the stated contact and coverage conditions, certificates affine on three intervals of physical mass with fixed breakpoints and a constant tail have a lower limit on their full dry exit trace, independent of spatial resolution. A hybrid construction crosses this limit under two matched tests. Separate results cover whole-flight deadlines and a clock on the last outward leg.</p><p>The preprint distinguishes the author’s account of AI-assisted research from the archived computations. The release includes the manuscript, figure sources, coefficients, proof programs and verification records. The manuscript and data use CC BY 4.0. Code uses MIT and bundled Barlow fonts use SIL OFL 1.1.</p>",
+  "description": "<p>A feasible flight and a Hamilton–Jacobi barrier enclose the supremum of hyperbolic excess speed for the planar two-body benchmark Case 319 within 0.084615 m/s. Theorem 5 limits how closely certificates with two or three affine mass intervals, fixed breakpoints and a constant tail can bound this speed. Theorem 7 extends the same trace floors to profiles satisfying short right-secant tests. A smooth example shows that the extension is strict. We also obtain necessary changes in mass slope and curvature.</p><p>Lean 4 verifies the interpolation results, including 526,144 finite tests, using only standard axioms. The speed and timing enclosures additionally use compiled decisions. Section 16 specifies the dependencies. The release includes the manuscript, source, numerical records and a guide to the <a href=\"https://doi.org/10.5281/zenodo.25301474\">separate Lean supplement</a>. The manuscript and data use CC BY 4.0, code uses MIT and bundled Barlow fonts retain SIL OFL 1.1.</p>",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
@@ -9,7 +9,7 @@
       "orcid": "0009-0002-6012-442X"
     }
   ],
-  "version": "1.0.0",
+  "version": "1.1.0",
   "access_right": "open",
   "license": "cc-by-4.0",
   "keywords": [
@@ -19,12 +19,20 @@
     "optimal control",
     "interval arithmetic",
     "neural certificates",
-    "AI-assisted research"
+    "AI-assisted research",
+    "Lean 4",
+    "formal verification",
+    "mass interpolation"
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24650146",
       "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25301474",
+      "relation": "isSupplementedBy",
       "resource_type": "software"
     }
   ]

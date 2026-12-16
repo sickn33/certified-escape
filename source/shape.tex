@@ -1,0 +1,46 @@
+\pagesec{Which changes in the mass profile matter?}\label{sec:geometry}
+\para{A strict extension}
+An affine layer satisfies~\eqref{eq:short} with constant secants. A graph above the endpoint chord also passes. Neither property is necessary. For example, put
+\[
+ B(n)=\bigl[(n-1)(n-1.05)(n-1.09)(n-1.20)\bigr]^2,\qquad
+ F(x,z,n)=1000+32xz+\bigl(1-B(n)/2\bigr)^2 .
+\]
+At the four roots, the values in a fixed column coincide and the mass derivatives vanish. Thus the tests hold for excesses $(0.05,0.09,0.20)$ and also for $(0.05,0.20)$. Yet $f(1.025)$ lies strictly below the first chord and $f$ decreases immediately to the right of $1.20$.
+
+This example also meets the physical hypotheses. Each factor in the product has modulus at most one on $[1,n_i]$, so $0\le B\le1$ and $|F_n|\le8$. We have $Y\ge968$, $xY\ge2$ and
+\[
+ r_0=-32+\frac{32P}{xY}\le-16,\qquad
+ r_1\le -16+2.1\sqrt{4+(32/968)^2}+\frac{2.1\cdot8}{60\sqrt{968}}<-0.001 .
+\]
+Here $b<2.1$, $c>60$, and the circular launch lies strictly below the graph. Lemma~\ref{lem:contact} gives coverage. The large constant makes coverage easy to check. The example separates the two shape classes and has a deliberately loose exit bound.
+
+\para{A necessary local deficit}
+Retain the coverage, regularity, powered test, cuts and any required terminal test of Theorem~\ref{th:short}. To reach $\tr(F)\le L_{k,\sigma}$, at least one active interval $[p,q]$ must admit a fixed column and numbers $\varepsilon>0$, $p<s<q$ with
+\[
+ D_p(u)+\varepsilon<C_{p,q}\qquad(p<u<s).
+\]
+Indeed, failure of~\eqref{eq:short} supplies a common upper bound $r<C_{p,q}$ for all sufficiently short secants. Take half the difference as $\varepsilon$. A dip at a single mass need not suffice.
+
+\para{How much slope change is needed?}
+Assume the same regularity and coverage and $r_1\le0$, without prescribing layers or a tail. Put $h=0.23$ and $d(n)=f'_+(n)$. Each row below forces a column with $z>0$ and $C_{1,1+h}>d(1)+\varepsilon$.
+\[
+ \begin{array}{c|cc}
+ \mbox{Trace at most (m/s)} &\varepsilon & 2\varepsilon/h\\ \hline
+ 1730.775385 &63343/284600 &63343/32729\\
+ 1730.380600 &1/2 &100/23
+ \end{array}
+\]
+To prove this claim, suppose that $d(1)\ge C_{1,1+h}-\varepsilon$ in every strictly outgoing column. Pass to limiting incident cells as in Theorem~\ref{th:short}. The secant estimate of Section~\ref{sec:construct} on the outgoing arc gives
+\[
+ \tr(F)>(1731.092100-1.423\varepsilon)\ms.
+\]
+The right side equals the chosen threshold. In fact there is a point of the comparison arc in the closure of the columns with a deficit exceeding $\varepsilon$. Otherwise the same argument applies in a neighborhood of each point of the arc. At a seam this distinction matters because a neighboring column can use a different active formula.
+
+In a column with that deficit, some possibly distinct $n,m\in(1,1+h)$ satisfy
+\[
+ d(n)-d(1)>\varepsilon,\qquad
+ \frac{d(m)-d(1)}{m-1}>\frac{2\varepsilon}{h}.
+\]
+For the first inequality compare $f$ with the line through $(1,f(1))$ of slope $d(1)+\varepsilon$. For the second use $f(1)+d(1)(u-1)+\varepsilon(u-1)^2/h$. If either conclusion failed, the difference from the corresponding comparison function would have nonpositive right derivative throughout $[1,1+h)$. By continuity it could never exceed its initial value, contradicting the long secant.
+
+If $f$ is twice differentiable in the open interval, $f''>2\varepsilon/h$ somewhere inside. Otherwise subtracting the quadratic would leave a concave function with right derivative zero at $1$, giving the same contradiction. The two endpoints need no second derivatives.
